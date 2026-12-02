@@ -16,7 +16,8 @@ html,body{margin:0;word-break:keep-all;overflow-wrap:anywhere;background:var(--p
 body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;min-height:64px;padding-top:12px;padding-bottom:12px}
+header nav{display:flex;flex-wrap:wrap}
 .logo{font-weight:700;font-size:18px;text-decoration:none;color:inherit}
 .logo span{background:linear-gradient(transparent 58%,var(--marker) 58%)}
 header nav a{font-size:16px;color:var(--ink-soft);text-decoration:none;padding:8px 10px;border-radius:8px}
@@ -54,7 +55,7 @@ h1{font-size:clamp(38px,5.6vw,64px);line-height:1.14;letter-spacing:-.035em;marg
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="./"><span>test-arena</span></a><nav><a href="browse.html?subj=math">수학</a><a href="browse.html?subj=sci">과학</a><a href="browse.html?subj=info">정보</a><a href="browse.html?subj=hum">인문·사회</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="./"><span>test-arena</span></a><nav><a href="browse.html?subj=math">수학</a><a href="browse.html?subj=sci">과학</a><a href="browse.html?subj=info">정보</a><a href="browse.html?subj=hum">인문·사회</a><a href="toeic-grammar.html">토익 문법</a></nav></div></header>
 <main class="wrap">
   <section class="hero">
     <div>

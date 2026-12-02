@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · test-arena</title>
+  <meta name="description" content="토익 문법 개념, 출제 유형, 정답 판단 과정과 연습 문제를 담은 무료 교재">
+  <style>
+    :root{color-scheme:light;--paper:#fafbfd;--ink:#172033;--muted:#4a5670;--accent:#7a1f3d;--line:#dce4f0;--soft:#f6e8ee}
+    *{box-sizing:border-box}
+    html{background:var(--paper);color:var(--ink);font:16px/1.75 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;scroll-padding-top:1rem}
+    body{margin:0}
+    a{color:var(--accent);text-underline-offset:.2em}
+    a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+    .wrap{width:min(100% - 2rem,49rem);margin-inline:auto}
+    header{background:#fff;border-bottom:1px solid var(--line)}
+    nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem 1rem;padding-block:.65rem}
+    .brand{color:var(--ink);font-weight:700;text-decoration:none;background:linear-gradient(transparent 61%,#ffd84d 61%)}
+    main{padding-block:2rem 4rem}
+    h1,h2,h3,h4{line-height:1.35}
+    h1{margin:0 0 1rem;font-size:clamp(2.3rem,7vw,3.8rem);letter-spacing:-.04em}
+    h2{border-top:1px solid var(--line);padding-top:1.3rem;margin:2.65rem 0 1rem;font-size:clamp(1.65rem,4vw,2.1rem)}
+    h3{margin:1.6rem 0 .65rem;font-size:1.3rem}
+    h4{margin:1.4rem 0 .5rem}
+    p,ul,ol{margin:.55rem 0 .95rem}
+    li+li{margin-top:.22rem}
+    p:has(+ul),p:has(+ol){margin-bottom:.25rem}
+    blockquote{margin:1rem 0;padding:.6rem 1rem;border-left:3px solid var(--accent);background:var(--soft)}
+    blockquote p{margin:.15rem 0}
+    footer{border-top:1px solid var(--line);padding-block:1rem;color:var(--muted)}
+    @media print{header,footer{display:none}.wrap{width:100%}h2,h3{break-after:avoid}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="교재 메뉴">
+      <a class="brand" href="./">test-arena</a>
+      <div><a href="#contents">목차</a> · <a href="#answers">정답과 해설</a></div>
+    </nav>
+  </header>
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer class="wrap"><a href="#contents">목차로 돌아가기</a></footer>
+</body>
+</html>
