@@ -12,11 +12,28 @@
     body{margin:0}
     a{color:var(--accent);text-underline-offset:.2em}
     a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-    .wrap{width:min(100% - 2rem,49rem);margin-inline:auto}
+    .wrap{width:min(100% - 2rem,73rem);margin-inline:auto}
     header{background:#fff;border-bottom:1px solid var(--line)}
-    nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem 1rem;padding-block:.65rem}
+    .header-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem 1rem;padding-block:.65rem}
     .brand{color:var(--ink);font-weight:700;text-decoration:none;background:linear-gradient(transparent 61%,#ffd84d 61%)}
-    main{padding-block:2rem 4rem}
+    .study-layout{display:grid;grid-template-columns:minmax(15rem,18rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start;padding-block:1.5rem 4rem}
+    .sidebar{position:sticky;top:1rem;min-width:0}
+    .sidebar-panel{margin:0;padding:0;max-height:calc(100vh - 2rem);overflow-y:auto;scrollbar-width:thin}
+    .sidebar-panel>summary{padding:.7rem .85rem;background:var(--soft)}
+    .sidebar-panel[open]>summary{margin-bottom:0}
+    .lesson-nav{padding:.45rem .55rem .6rem}
+    .lesson-nav a{display:block;border-radius:.3rem;padding:.27rem .5rem;text-decoration:none;color:var(--ink)}
+    .lesson-nav a:hover{background:var(--soft);text-decoration:underline}
+    .lesson-nav a[aria-current="page"]{background:var(--accent);color:#fff;font-weight:700}
+    .lesson-nav ul{list-style:none;margin:.25rem 0 .55rem;padding:0}
+    .lesson-nav li+li{margin-top:.1rem}
+    .lesson-nav .drill-links{margin-left:.7rem;padding-left:.35rem;border-left:2px solid var(--line)}
+    .lesson-nav .drill-links a{font-size:.9rem}
+    .nav-label{margin:.65rem .5rem .15rem;color:var(--muted);font-size:.9rem;font-weight:700}
+    main{width:100%;max-width:49rem;min-width:0}
+    main:focus{outline:none}
+    .skip-link{position:absolute;inset:.4rem auto auto .5rem;z-index:1;padding:.4rem .7rem;background:#fff;transform:translateY(-150%)}
+    .skip-link:focus{transform:none}
     h1,h2,h3,h4{line-height:1.35}
     h1{margin:0 0 1rem;font-size:clamp(2.3rem,7vw,3.8rem);letter-spacing:-.04em}
     h2{border-top:1px solid var(--line);padding-top:1.3rem;margin:2.65rem 0 1rem;font-size:clamp(1.65rem,4vw,2.1rem)}
@@ -35,19 +52,69 @@
     .bank-question h4{font-size:1rem}
     .bank-question code{font-size:inherit}
     footer{border-top:1px solid var(--line);padding-block:1rem;color:var(--muted)}
-    @media print{header,footer{display:none}.wrap{width:100%}h2,h3{break-after:avoid}}
+    @media(max-width:760px){
+      .study-layout{grid-template-columns:minmax(0,1fr);gap:1.3rem;padding-top:1rem}
+      .sidebar{position:static}
+      .sidebar-panel{max-height:none}
+    }
+    @media print{header,footer,.sidebar,.skip-link{display:none}.study-layout{display:block;padding:0}.wrap,main{width:100%;max-width:none}h2,h3{break-after:avoid}}
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#learning-content">학습 내용으로 건너뛰기</a>
   <header>
-    <nav class="wrap" aria-label="교재 메뉴">
+    <nav class="wrap header-nav" aria-label="상위 메뉴">
       <a class="brand" href="/">test-arena</a>
-      <div><a href="/toeic-grammar.html">토익 문법</a> · <a href="/toeic-grammar.html#contents">목차</a></div>
+      <a href="/toeic-grammar.html">토익 문법</a>
     </nav>
   </header>
-  <main class="wrap">
-    {{ content }}
-  </main>
+  {% assign pages = site.pages | sort: "url" %}
+  {% assign active_number = page.url | remove: "/toeic/chapter-" | remove: "/toeic/drill-" | slice: 0, 2 %}
+  <div class="wrap study-layout">
+    <aside class="sidebar" aria-label="토익 문법 교재 탐색">
+      <details class="sidebar-panel" id="lesson-menu" open>
+        <summary>학습 메뉴</summary>
+        <nav class="lesson-nav" aria-label="단원 및 연습">
+          <a href="/toeic-grammar.html"{% if page.url == "/toeic-grammar.html" %} aria-current="page"{% endif %}>교재 안내</a>
+          <p class="nav-label">문법 단원</p>
+          <ul>
+            {% for lesson in pages %}
+              {% unless lesson.url contains "/toeic/chapter-" %}{% continue %}{% endunless %}
+              {% assign number = lesson.url | remove: "/toeic/chapter-" | slice: 0, 2 %}
+              <li>
+                <a href="{{ lesson.url }}"{% if page.url == lesson.url %} aria-current="page"{% endif %}>{{ lesson.title | escape }}</a>
+                {% if number == active_number %}
+                  {% assign drill_prefix = "/toeic/drill-" | append: number | append: "-" %}
+                  <ul class="drill-links">
+                    {% for drill in pages %}
+                      {% unless drill.url contains drill_prefix %}{% continue %}{% endunless %}
+                      <li><a href="{{ drill.url }}"{% if page.url == drill.url %} aria-current="page"{% endif %}>{{ drill.title | split: " · " | last | escape }}</a></li>
+                    {% endfor %}
+                  </ul>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+          <p class="nav-label">종합 실전</p>
+          <ul>
+            <li><a href="/toeic/practice-sentences.html"{% if page.url == "/toeic/practice-sentences.html" %} aria-current="page"{% endif %}>문장 완성</a></li>
+            <li><a href="/toeic/practice-passages.html"{% if page.url == "/toeic/practice-passages.html" %} aria-current="page"{% endif %}>지문 완성</a></li>
+          </ul>
+        </nav>
+      </details>
+    </aside>
+    <main id="learning-content" tabindex="-1">
+      {{ content }}
+    </main>
+  </div>
   <footer class="wrap"><a href="/toeic-grammar.html#contents">교재 목차</a></footer>
+  <script>
+    const lessonMenu = document.getElementById('lesson-menu');
+    const compactLayout = window.matchMedia('(max-width: 760px)');
+    if (compactLayout.matches) lessonMenu.open = false;
+    compactLayout.addEventListener('change', event => {
+      lessonMenu.open = !event.matches;
+    });
+  </script>
 </body>
 </html>
