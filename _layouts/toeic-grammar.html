@@ -18,9 +18,10 @@
     .brand{color:var(--ink);font-weight:700;text-decoration:none;background:linear-gradient(transparent 61%,#ffd84d 61%)}
     .study-layout{display:grid;grid-template-columns:minmax(15rem,18rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start;padding-block:1.5rem 4rem}
     .sidebar{position:sticky;top:1rem;min-width:0}
-    .sidebar-panel{margin:0;padding:0;max-height:calc(100vh - 2rem);overflow-y:auto;scrollbar-width:thin}
-    .sidebar-panel>summary{padding:.7rem .85rem;background:var(--soft)}
-    .sidebar-panel[open]>summary{margin-bottom:0}
+    .sidebar-panel{border:1px solid var(--line);border-radius:.5rem;background:#fff;max-height:calc(100vh - 2rem);overflow-y:auto;scrollbar-width:thin}
+    .sidebar-heading,.menu-toggle{margin:0;padding:.7rem .85rem;background:var(--soft);color:var(--accent);font-weight:700}
+    .menu-toggle{display:none;width:100%;text-align:left;border:0;cursor:pointer;font:inherit;font-weight:700}
+    .menu-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
     .lesson-nav{padding:.45rem .55rem .6rem}
     .lesson-nav a{display:block;border-radius:.3rem;padding:.27rem .5rem;text-decoration:none;color:var(--ink)}
     .lesson-nav a:hover{background:var(--soft);text-decoration:underline}
@@ -56,6 +57,9 @@
       .study-layout{grid-template-columns:minmax(0,1fr);gap:1.3rem;padding-top:1rem}
       .sidebar{position:static}
       .sidebar-panel{max-height:none}
+      .sidebar-panel.has-menu-toggle .sidebar-heading{display:none}
+      .sidebar-panel.has-menu-toggle .menu-toggle{display:block}
+      .sidebar-panel.has-menu-toggle .menu-toggle[aria-expanded="false"]+.lesson-nav{display:none}
     }
     @media print{header,footer,.sidebar,.skip-link{display:none}.study-layout{display:block;padding:0}.wrap,main{width:100%;max-width:none}h2,h3{break-after:avoid}}
   </style>
@@ -65,16 +69,17 @@
   <header>
     <nav class="wrap header-nav" aria-label="상위 메뉴">
       <a class="brand" href="/">test-arena</a>
-      <a href="/toeic-grammar.html">토익 문법</a>
+      <a href="/toeic-grammar.html?view=study">토익 문법</a>
     </nav>
   </header>
   {% assign pages = site.pages | sort: "url" %}
   {% assign active_number = page.url | remove: "/toeic/chapter-" | remove: "/toeic/drill-" | slice: 0, 2 %}
   <div class="wrap study-layout">
     <aside class="sidebar" aria-label="토익 문법 교재 탐색">
-      <details class="sidebar-panel" id="lesson-menu" open>
-        <summary>학습 메뉴</summary>
-        <nav class="lesson-nav" aria-label="단원 및 연습">
+      <div class="sidebar-panel" id="lesson-menu">
+        <p class="sidebar-heading">학습 메뉴</p>
+        <button type="button" class="menu-toggle" aria-controls="lesson-navigation" aria-expanded="false">학습 메뉴 펼치기</button>
+        <nav class="lesson-nav" id="lesson-navigation" aria-label="단원 및 연습">
           <a href="/toeic-grammar.html"{% if page.url == "/toeic-grammar.html" %} aria-current="page"{% endif %}>교재 안내</a>
           <p class="nav-label">문법 단원</p>
           <ul>
@@ -101,7 +106,7 @@
             <li><a href="/toeic/practice-passages.html"{% if page.url == "/toeic/practice-passages.html" %} aria-current="page"{% endif %}>지문 완성</a></li>
           </ul>
         </nav>
-      </details>
+      </div>
     </aside>
     <main id="learning-content" tabindex="-1">
       {{ content }}
@@ -110,11 +115,13 @@
   <footer class="wrap"><a href="/toeic-grammar.html#contents">교재 목차</a></footer>
   <script>
     const lessonMenu = document.getElementById('lesson-menu');
-    const compactLayout = window.matchMedia('(max-width: 760px)');
-    if (compactLayout.matches) lessonMenu.open = false;
-    compactLayout.addEventListener('change', event => {
-      lessonMenu.open = !event.matches;
+    const menuToggle = lessonMenu.querySelector('.menu-toggle');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      menuToggle.textContent = expanded ? '학습 메뉴 펼치기' : '학습 메뉴 접기';
     });
+    lessonMenu.classList.add('has-menu-toggle');
   </script>
 </body>
 </html>
