@@ -27,6 +27,13 @@
     p:has(+ul),p:has(+ol){margin-bottom:.25rem}
     blockquote{margin:1rem 0;padding:.6rem 1rem;border-left:3px solid var(--accent);background:var(--soft)}
     blockquote p{margin:.15rem 0}
+    details{margin:.65rem 0 1.45rem;padding:.55rem .75rem;border:1px solid var(--line);border-radius:.5rem;background:#fff}
+    summary{cursor:pointer;color:var(--accent);font-weight:700}
+    details[open] summary{margin-bottom:.45rem}
+    .bank-question{margin-block:1.4rem;border-top:1px solid var(--line)}
+    .bank-question ol{list-style-type:upper-alpha}
+    .bank-question h4{font-size:1rem}
+    .bank-question code{font-size:inherit}
     footer{border-top:1px solid var(--line);padding-block:1rem;color:var(--muted)}
     @media print{header,footer{display:none}.wrap{width:100%}h2,h3{break-after:avoid}}
   </style>
@@ -34,13 +41,13 @@
 <body>
   <header>
     <nav class="wrap" aria-label="교재 메뉴">
-      <a class="brand" href="./">test-arena</a>
-      <div><a href="#contents">목차</a> · <a href="#answers">정답과 해설</a></div>
+      <a class="brand" href="/">test-arena</a>
+      <div><a href="/toeic-grammar.html">토익 문법</a> · <a href="/toeic-grammar.html#contents">목차</a></div>
     </nav>
   </header>
   <main class="wrap">
     {{ content }}
   </main>
-  <footer class="wrap"><a href="#contents">목차로 돌아가기</a></footer>
+  <footer class="wrap"><a href="/toeic-grammar.html#contents">교재 목차</a></footer>
 </body>
 </html>
