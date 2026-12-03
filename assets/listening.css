@@ -7,6 +7,13 @@
 .lc-photo-tr .lc-photo{top:0;right:0}
 .lc-photo-bl .lc-photo{bottom:0;left:0}
 .lc-photo-br .lc-photo{bottom:0;right:0}
+.lc-photo-sheet-four .lc-photo{height:400%}
+.lc-photo-s0 .lc-photo,.lc-photo-s2 .lc-photo,.lc-photo-s4 .lc-photo,.lc-photo-s6 .lc-photo{left:0}
+.lc-photo-s1 .lc-photo,.lc-photo-s3 .lc-photo,.lc-photo-s5 .lc-photo,.lc-photo-s7 .lc-photo{right:0}
+.lc-photo-s0 .lc-photo,.lc-photo-s1 .lc-photo{top:0}
+.lc-photo-s2 .lc-photo,.lc-photo-s3 .lc-photo{top:-100%}
+.lc-photo-s4 .lc-photo,.lc-photo-s5 .lc-photo{top:-200%}
+.lc-photo-s6 .lc-photo,.lc-photo-s7 .lc-photo{top:-300%}
 .lc-jumps a[aria-current="page"],.lesson-nav a[aria-current="location"]{background:var(--accent);color:#fff;font-weight:700}
 .lc-page-links{margin-block:2rem 1rem}
 .lc-set audio{display:block;width:min(100%,32rem);margin:1rem 0}

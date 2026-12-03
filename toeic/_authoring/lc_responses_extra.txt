@@ -1,0 +1,41 @@
+# Prompt | Response | 2 distractors | Korean rationale
+Where can I pick up my badge for the {event}?|At the registration table outside {room}.|I sent a reminder on {day}.|Badges must be returned by {time}.|where는 배지를 받는 장소를 묻는다. 등록대 위치를 고른다.
+What should I bring to the {event}?|A printed copy of the {doc}.|It starts in {room}.|{person} sent the invitations.|what should I bring에 준비물로 답한다. 장소와 담당자는 별개다.
+Which entrance should I use for the {event}?|The side door near {room}.|I can welcome the first group.|The office opens at {time}.|which entrance는 출입구 선택이다. 옆문을 지정하는 답이 맞다.
+When will {person} be back from lunch?|In about twenty minutes.|The cafe is on the ground floor.|I ordered a sandwich.|when에는 남은 시간을 말해도 된다. 식당 위치나 메뉴는 답이 아니다.
+What is holding up the {doc}?|We still need numbers from the {dept}.|I'll hold the door for you.|There are {count} pages in it.|hold up은 여기서 지연시키다라는 뜻이다. 부족한 수치가 지연 원인이다.
+How soon can {person} get here?|They can be here by {time}.|It's at {room}.|They've worked here for two years.|도착 가능한 시점을 묻는다. 근무 기간과 장소를 구분한다.
+Should I abbreviate the name on the {doc}?|Please write it exactly as it appears on the ID.|The name tag is in {room}.|The name was announced at {time}.|이름을 줄여 써도 되는지 묻는다. 신분증과 똑같이 쓰라는 답이 맞다.
+How much time should I allow for the {event}?|Set aside about an hour.|The fee is fifty dollars.|There were {count} attendees.|how much time은 소요 시간을 묻는다. 금액과 인원은 오답이다.
+Which page of the {doc} needs my signature?|The last one, at the bottom.|The manager signed it yesterday.|You can use the pen in {room}.|서명해야 할 쪽과 위치를 지정하는 응답을 찾는다.
+Who's taking notes at the {event}?|{person} volunteered to do that.|I'll take the elevator.|The notes are on the shared drive.|who는 회의록을 작성할 사람을 묻는다. take의 다른 의미를 구분한다.
+Did the {dept} receive all {count} boxes?|One was delivered to the wrong floor.|I filled out the {doc}.|The courier works until {time}.|한 상자가 다른 층으로 갔으므로 모두 받지는 못했다는 간접 응답이다.
+Is it all right if I leave the {event} early?|Yes. Please let the organizer know first.|The door is on the left.|It began early on {day}.|일찍 떠나도 되는지 묻는 허가 요청이다. 허용과 조건을 함께 제시한다.
+Would you like me to collect the {tool}?|Thanks, that would save me a trip.|I collect stamps on weekends.|It takes about {count} minutes to turn on.|대신 가져다주겠다는 제안을 받아들이는 말이다.
+Didn't you say the {event} would be in {room}?|I did, but the location has since changed.|I haven't entered the attendance figures.|{person} will give a presentation.|이전에 말한 장소를 확인하고 변경된 사실을 덧붙인다.
+Can we use the {tool} without installing software?|Yes, it works as soon as you plug it in.|The installation team left at {time}.|We ordered {count} of them.|plug it in만 하면 된다는 답이 설치 없이 가능한지를 설명한다.
+Have we set a deadline for the {doc}?|Yes, everyone needs to sign by {day}.|I downloaded it from the portal.|The timeline is printed in small type.|문서 제출 기한을 확인한다. by {day}가 시한이다.
+How many people are on the waiting list for the {event}?|There are {count} so far.|It was well attended last time.|The waiting area is in {room}.|on the waiting list는 대기 명단이다. 현재 인원수를 답한다.
+Would it be possible to get the {doc} in a different format?|I can send you a PDF instead.|The paper tray is empty.|The format of the {event} has changed.|문서 파일 형식을 바꿀 수 있는지 묻는다. PDF라는 대안을 고른다.
+Did {person} leave any instructions?|Yes. There's a note attached to the {doc}.|I left at {time} yesterday.|The new branch is difficult to find.|남겨 둔 지시 사항을 묻는다. 첨부 메모가 지시를 확인할 곳이다.
+Could you check whether {room} is locked?|I'll try the door on my way upstairs.|It has {count} windows.|The lock is made of metal.|문이 잠겼는지 확인해 달라는 요청이다. 직접 확인하겠다는 응답이 맞다.
+Who else needs to see the {doc}?|Please forward it to {person} as well.|We can see {room} from the window.|I'll see you at {time}.|문서를 추가로 받을 사람을 묻는다. as well도 추가라는 단서다.
+Why did the {dept} request another copy of the {doc}?|Their copy was missing a page.|It's on the desk in {room}.|I can make {count} copies.|추가 요청의 이유는 기존 사본에서 한 페이지가 빠졌기 때문이다.
+Can you explain what this symbol on the {tool} means?|It shows that the battery is low.|The tool belongs to {person}.|They delivered it on {day}.|기호의 의미를 설명하는 답을 고른다. 소유와 배송 사실은 관련이 없다.
+Why is the {event} starting later than usual?|The first speaker's train was delayed.|The last one ended at {time}.|{room} can hold {count} people.|늦어지는 이유를 묻는다. 첫 발표자의 열차 지연이 원인이다.
+How will the {dept} notify us about the {event}?|You'll get a message through the staff portal.|I heard about it from {person}.|We met in {room} last time.|앞으로 공지할 방법을 묻는다. 과거에 소식을 들은 경로와 구별한다.
+Could I take a short break before the {event}?|Of course. Be back by {time}.|I took the {doc} to {room}.|The printer broke on {day}.|휴식 허가를 요청한다. 복귀 시각을 덧붙인 허용이 자연스럽다.
+Are you sure this is the latest {doc}?|Yes, I downloaded it just now.|The download took {count} minutes.|I will be late on {day}.|최신본을 확인하는 질문이다. 방금 다운로드했다는 근거가 직접 이어진다.
+I can't find a free seat in {room}.|There are a few chairs in the back row.|Admission is free today.|The window is open.|free seat은 비어 있는 자리다. 무료 입장이라는 뜻과 구분한다.
+I've been asked to lead the {event}.|Congratulations. Do you need help preparing?|I left the key with {person}.|We can lead the visitors out this way.|진행을 맡았다는 소식에 도움을 제안하는 응답이 자연스럽다.
+My copy of the {doc} has someone's notes on it.|I'll get you a clean copy.|I took notes at {time}.|The notes application needs an update.|메모가 있는 사본의 문제를 해결할 깨끗한 사본을 제공한다.
+We only have {count} minutes until the {event} starts.|I'll take you straight to {room}.|It lasted twenty minutes last time.|The event last month was popular.|시간이 얼마 남지 않았다는 말에 바로 장소로 안내하는 응답이 이어진다.
+The {tool} won't fit in its case.|Try turning it sideways.|They won the contract on {day}.|The case was discussed in {room}.|케이스에 맞지 않는 문제에 방향을 바꿔 넣어 보라는 해결책을 제시한다.
+I haven't seen {person} all morning.|They're working from home today.|The morning meeting was canceled.|I saw the new {doc} yesterday.|사람을 볼 수 없었던 이유를 알려 주는 응답이다.
+The notice for the {event} has the wrong date.|I'll correct it before anyone else sees it.|The notice board is next to {room}.|I noticed the door was locked.|잘못 기재된 날짜를 바로잡겠다고 응답한다. notice의 뜻 차이를 구별한다.
+I need a longer cable for the {tool}.|There's a spare in the storage cabinet.|The cable news was on at {time}.|The battery lasts {count} hours.|더 긴 케이블이 필요하다는 요청에 예비 케이블의 위치를 알려 준다.
+We shouldn't send the {doc} until it's reviewed.|I agree. Let's ask {person} to look at it first.|It was delivered by the afternoon courier.|I sent copies to the {dept}.|검토를 먼저 하자는 제안에 동의하고 담당자를 제안한다.
+Could I see an example before the {event}?|There's a sample attached to the confirmation email.|Examples were hard to hear from the back.|The organizer returned to {room}.|행사 전에 미리 볼 예시를 달라는 요청이다. 첨부된 샘플이 답이다.
+Will you be using {room} all afternoon?|Just until {later}. You can have it afterward.|It was painted last {day}.|I have {count} folders in my bag.|방을 언제까지 사용하는지 답하고 그 이후 이용 가능하다고 알려 준다.
+What seems to be the problem with the {tool}?|It turns on, but the screen stays blank.|We finished the task on {day}.|I put it next to the {doc}.|기기에 나타나는 증상을 묻는다. 전원은 켜지지만 화면이 안 나온다는 설명이 답이다.
+Do you still need me to bring the {doc}?|No, {person} has already brought a copy.|Document delivery costs extra.|I brought that up in {room} yesterday.|아직 필요하냐는 질문에 다른 사람이 이미 가져왔다는 말로 이유를 덧붙인다.

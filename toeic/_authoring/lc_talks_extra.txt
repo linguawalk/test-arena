@@ -1,0 +1,50 @@
+# 개관 안내
+Zira|Welcome to our open house on {day}. The reception desk is in {room}, where you can pick up the {doc} and a visitor badge. The first guided tour leaves at {time}. If you miss it, there is another one at {later}. Please stay with your guide while on the tour, since some work areas are still active. At the end of the visit, return your badge to {person} at the reception desk.
+? Where can visitors get a badge?|In {room}|At the loading area|From a tour bus driver|In a work area|안내 데스크 위치가 곧 배지 수령 장소다.
+? When does the first guided tour leave?|At {time}|At {later}|At midnight|Before the reception desk opens|첫 투어와 다음 투어의 시간 표현을 구별한다.
+? What are visitors asked to do at the end?|Return their badge|Pick up more documents|Leave a payment|Meet the guide again|at the end가 지정하는 행동은 배지 반납이다.
+# 회의실 이용 안내
+David|This is a message for the group booked into {room} for the {event}. The room will be unlocked thirty minutes before your start time of {time}. You can use the {tool} on the side table. However, please do not disconnect any of the other equipment, because the next group will need it immediately after you. At the end of the session, switch off the lights and give the room key to {person} in the {dept}.
+? When will the room be unlocked?|Half an hour before the start|At the end of the session|Exactly at {time}|Only after the next group arrives|thirty minutes before your start time이면 시작 30분 전이다.
+? What are listeners asked to avoid doing?|Disconnecting some equipment|Using the side table|Turning off lights afterward|Returning the key|다음 팀이 바로 쓰는 장비의 연결을 해제하지 말라는 요청이다.
+? To whom should the room key be given?|{person}|The last person to leave|The next group leader|A visitor at the side table|give the room key to {person}이 열쇠 반납 대상이다.
+# 주문 확인 음성 메시지
+Mark|Hello. This is the {dept} calling about the {doc} you submitted. We can supply all {count} items, but the color shown on the order won't be available until next month. If you are willing to accept the same model in black, we can send it out on {day}. Please call us by {time} to tell us which option you prefer. There's no price difference between the two colors.
+? What is unavailable until next month?|An item in the requested color|The requested quantity|The shipping service|A new model|주문량은 맞출 수 있고, 주문서에 표시된 색만 다음 달까지 기다려야 한다.
+? What can be shipped on {day}?|The same model in black|A different model at a lower price|A single sample item|A revised price list|검은색을 받아들이면 같은 모델을 먼저 발송할 수 있다.
+? What should the listener do by {time}?|Call to state a preference|Pay an additional fee|Send the items back|Choose a different number of items|시각까지 전화해 어느 옵션을 원하는지 알려 달라는 요청이다.
+# 시스템 전환
+Zira|Beginning on {day}, the {dept} will use a new system to submit the {doc}. Your existing work account will still let you sign in, so you do not need to set up a new account. The new form lets you save unfinished entries. If you would like to see a demonstration, {person} will run one in {room} at {time}. A recording will be posted on the staff portal afterward.
+? What is changing on {day}?|The system for submitting a document|The location of the personnel office|The account password requirements|The regular closing time|새 시스템으로 제출 절차가 바뀌는 내용이다.
+? What can workers continue to use?|Their existing work accounts|The old submission form|A temporary password|A paper time card|existing work account로 계속 로그인할 수 있다.
+? What will be posted after the demonstration?|A recording|An attendance list|A new password|A bill|시연이 끝난 뒤 사내 포털에 녹화본을 게시한다.
+# 시설 이용과 우회
+Mark|We are resurfacing the walkway outside {room} on {day}. To reach the {event}, please use the temporary path marked with blue signs. It takes about five extra minutes from the main gate. The temporary path is suitable for wheelchairs. If you have a delivery that cannot use the path, contact {person} by {time} so we can arrange access through the service entrance.
+? Why is a different route being used?|A walkway is being resurfaced.|The main gate has been removed.|A shuttle bus is out of service.|A meeting room is too small.|resurfacing the walkway가 우회 원인이다.
+? How much extra time does the temporary route take?|About five minutes|About twenty minutes|Half an hour|An hour|five extra minutes가 추가 소요 시간이다.
+? What should people with a delivery that cannot use the route do?|Contact {person}|Leave it at the main gate|Wait until the next day|Use the path without restrictions|서비스 출입구를 별도로 조율할 수 있게 연락하라고 한다.
+# 간접 표현과 발행 보류
+David|I'd like to discuss the {doc} before we present it at the {event}. The results from the first group look strong, but we still haven't heard from the other branches. Let's hold off on sending the document. {person} will collect the missing responses on {day}. If you have already written a summary for your team, keep it in your drafts until we have reviewed the full results.
+? Why does the speaker have reservations about the document?|Some branches have not responded.|The figures were entered in the wrong format.|The first group did not complete the task.|The document has been sent to the wrong team.|other branches의 답변이 아직 없으므로 결과가 완전하지 않다.
+? What does “hold off on sending the document” mean here?|Delay sending it.|Destroy all copies of it.|Send it to only one branch.|Ask every team to submit it.|hold off on은 잠시 미루다라는 의미다.
+? What should listeners do with any summary they have prepared?|Keep it as a draft|Publish it immediately|Send it to the first group|Print it for the event|전체 결과를 검토할 때까지 작성 중인 상태로 보관한다.
+# 운행표와 차량 안내
+Zira|This announcement is for passengers going to the West Annex on {day}. If you're carrying large luggage, take the afternoon shuttle that accepts large items. Morning vehicles have already left. The transport table lists the destination and luggage rule for each service. After selecting your vehicle, collect a boarding code from {person} at the information desk before you go to the pickup area.
+? What is the speaker explaining?|How to choose a shuttle|How to return an item|How to buy an admission ticket|How to change an appointment|목적지와 수하물 조건을 보고 셔틀을 고르는 안내다.
+? Look at the graphic. Which service should the passengers choose?|{fit}|{early_room}|{no_screen}|{wrong_day}|오후, West Annex, 큰 짐 허용 조건을 표에서 함께 적용한다.
+? What should passengers collect before going to the pickup area?|A boarding code|A luggage cart|A printed map|A travel receipt|픽업 구역에 가기 전에 안내 데스크에서 탑승 코드를 받아야 한다.
+# 계정 비용 환급
+Mark|Employees attending the {event} can apply for reimbursement for public transportation. To submit a claim, complete the {doc} and attach a clear picture of the original ticket. We cannot accept a screenshot of your credit card statement instead of a ticket. Please submit the form before {later} on {day}. Claims received after that time will be processed the following month. Send any questions to the {dept}.
+? What cost may employees claim?|Public transportation|Hotel room service|Replacement equipment|Meals for guests|환급 범위는 대중교통 비용이다.
+? What must accompany the form?|A photo of the original ticket|A copy of the credit card statement|A picture of the meeting room|A list of the staff attending|원본 승차권 사진을 첨부해야 한다. 카드 명세서는 대체 자료가 아니다.
+? What happens to claims received after the deadline?|They are processed the following month.|They are automatically rejected.|They are paid the same day.|They require a telephone interview.|기한이 지나면 다음 달에 처리한다.
+# 박람회 출품 준비
+David|A message for exhibitors at the {event}. Please have your display set up in {room} by {time} on {day}. Name cards and table numbers will be available beside the main doors. You may use the loading area for twenty minutes, but after unloading please move your vehicle to the public lot. If you need power for a {tool}, ask {person} before connecting it so we can check the power supply.
+? Who is the intended audience?|Exhibitors at an event|Passengers on a shuttle|Customers waiting for a repair|A group of new employees|message for exhibitors와 display set up이 청중의 역할을 알려 준다.
+? What should listeners do after unloading?|Move their vehicle to the public lot|Ask for an extra table|Check the entrance schedule|Wait outside for twenty minutes|하역 뒤 공용 주차장으로 차량을 이동하라고 한다.
+? When should exhibitors speak with {person}?|Before connecting equipment to power|After returning a name card|Before parking in the public lot|After the exhibition closes|전원 연결 전에 전력 공급을 확인할 수 있도록 요청해야 한다.
+# 고객 서비스 안내
+Zira|Thank you for calling the {dept}. Our phone lines will open at {later} on {day}, later than usual, because the team is attending the {event}. If you need a copy of a {doc}, you can download it from your account at any time. For urgent requests that cannot wait until the lines open, use the support form and select urgent from the menu. We will review those requests during the session break at {time}.
+? Why will the phone lines open late?|The team is attending an event.|A new phone system is being installed.|The office is moving to a different floor.|The staff are conducting interviews.|늦게 전화 연결이 시작되는 이유는 팀의 행사 참석이다.
+? How can callers get a copy of a document?|Download it from their account|Collect it at a branch|Request it by postal mail|Visit the training room|계정에서 시간에 관계없이 다운로드할 수 있다.
+? What should callers do about an urgent request?|Use the support form and mark it urgent|Call again several times|Wait until the next day|Bring it to the event|지원 양식에서 urgent를 선택하면 휴식 시간에 검토한다.

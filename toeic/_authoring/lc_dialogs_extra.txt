@@ -1,0 +1,80 @@
+# 케이터링 주문
+Zira|Hi, this is {person} from the {dept}. For the {event} on {day}, could you deliver lunch to {room} instead of the lobby? We won't be able to leave the session.
+David|Certainly. I'll ask our driver to bring everything upstairs at {time}. The order currently shows {count} meals. Do you need to change the number?
+Zira|No, that's correct. Could you put labels on the vegetarian meals? Last time we had to open every box to check.
+David|Of course. I'll attach a label to the side of each vegetarian box.
+? What is the woman asking to change?|The delivery location|The delivery date|The number of meals|The choice of caterer|instead of the lobby가 배송 장소 변경의 단서다.
+? How many meals are in the order?|{count}|Twenty-three|Thirty|Forty|남성이 확인한 수량은 {count}이고 여성은 그대로 두겠다고 답한다.
+? What will the man do to help identify certain meals?|Put labels on the boxes|Separate them onto a different cart|Print a list of guests|Ask the driver to open the boxes|채식 도시락 한 상자마다 표지를 붙여 구분한다.
+# 수리 견적
+David|The {tool} in {room} won't start. Have you heard back from the repair shop?
+Zira|Yes. They can replace the power supply by {day}, but it will cost almost as much as a new unit.
+David|Then let's buy a new one. Does the {dept} need anything from me?
+Zira|Please send the {doc} to {person} so the purchase can be approved.
+? What is the problem with the equipment?|It does not start.|It was delivered to another office.|A screen is scratched.|Some accessories are missing.|won't start는 전원이 켜지지 않는 문제를 말한다.
+? Why does the man prefer to buy a new unit?|Repairing the old one would be expensive.|Replacement parts are unavailable.|A supplier has offered a free trial.|The repair shop is too far away.|수리와 신규 구매 비용 차이가 작다는 점에서 구매를 선택한다.
+? What does the woman ask the man to send?|The {doc}|A photo of the unit|A copy of the repair bill|A list of suppliers|승인을 위해 {person}에게 해당 문서를 보내 달라고 요청한다.
+# 일정 충돌
+Zira|The {dept} just scheduled a briefing at {time} on {day}. That's exactly when you and I planned to review the {doc}.
+David|I could meet later at {later}, but {room} won't be free by then.
+Zira|We can have a video call instead. I only need to confirm two numbers with you.
+David|Good. I'll update the invitation and add a link.
+? Why do the speakers need to change their plans?|Two activities are scheduled at the same time.|A document is missing.|A participant is ill.|A room is being repaired.|두 일정이 정확히 같은 시간이라는 점을 잡는다.
+? How will they review the document?|Over a video call|By exchanging printed copies|At a different office|By attending the briefing together|회의실을 쓸 수 없어 화상 통화로 바꾼다.
+? What will the man do?|Revise the meeting invitation|Submit the document|Reserve a larger room|Contact a repair technician|마지막 발화에서 초대장을 수정하고 링크를 넣겠다고 한다.
+# 교대 인수인계
+David|I'm taking over the front desk at {time}. Is there anything I should know about the {event}?
+Zira|A few guests may arrive early. Give them a badge, but ask them to wait here until {person} comes to escort them to {room}.
+Mark|I can bring a printed guest list from the {dept}. The electronic copy is hard to read on this screen.
+David|That would help. I'll check names against your list.
+? What is the first man preparing to do?|Take over the front desk|Lead the event|Make repairs to a computer|Design new badges|taking over the front desk에서 업무 인수인계를 알 수 있다.
+? What should early guests do after collecting a badge?|Wait at the desk for an escort.|Go directly to {room}.|Print their own invitation.|Return at the end of the event.|안내 담당자가 올 때까지 대기해야 한다.
+? What does the second man offer to bring?|A printed guest list|Extra badges|A replacement monitor|A copy of the program|전자 파일을 보기 어려워 인쇄 명단을 가져오겠다고 한다.
+# 청구서 오류
+Zira|I received the bill for the {event}, but it includes a charge for the {tool}. We supplied our own.
+David|Let me check the {doc}. You're right. The charge was carried over from an old estimate.
+Zira|Could you send a corrected bill to the {dept} by {day}? That's when we process payments.
+David|Yes. I'll remove the charge and email the new bill today.
+? Why does the woman contact the man?|A bill contains an incorrect charge.|A payment is overdue.|A piece of equipment was lost.|An estimate is missing a date.|자체 장비를 썼는데 사용료가 포함되었다.
+? Where did the incorrect charge come from?|An older estimate|A handwritten note|A separate event booking|A late payment fee|carried over from an old estimate는 이전 견적에서 그대로 넘어왔다는 뜻이다.
+? What will the man do today?|Email a corrected bill|Send replacement equipment|Process the payment|Print an event schedule|비용 항목을 삭제해 수정 청구서를 당일 이메일로 보낸다.
+# 파일 버전 확인
+David|Did you review the {doc} I sent at {time}? I realized afterward that it was the draft with the old figures.
+Zira|I haven't had time to open it yet. Should I wait for another email?
+David|I put the correct version on the shared drive. Look for the file with {day} in the name.
+Zira|Found it. I'll use that version at the {event}.
+? What mistake does the man report?|He sent an outdated draft.|He deleted the shared folder.|He used the wrong email address.|He left out an attachment entirely.|old figures가 담긴 초안의 잘못된 버전을 보냈다.
+? How can the woman identify the correct file?|By the day in its name|By the size of the attachment|By the name of the sender|By the number of pages|파일명에 {day}가 있는 것을 찾으라고 안내한다.
+? When will the woman use the file?|At the {event}|During a train journey|After the building closes|At tomorrow's repair visit|마지막 발화가 파일을 사용할 상황을 명시한다.
+# 발언 의도와 일정
+Zira|We could print a set of programs for everyone at the {event}. The {dept} sent me their list of participants.
+David|Have you checked our paper supply? There are only a few sheets left in {room}, and the next delivery isn't until {day}.
+Zira|In that case, I'll put the program on the staff portal. Guests can download it before they arrive.
+David|Good. I can add a link to the reminder message.
+? What does the woman initially suggest doing?|Printing programs|Changing the guest list|Delaying an order|Moving the event outdoors|print a set of programs가 처음 제안한 행동이다.
+? What does the man imply by asking about the paper supply?|There is not enough paper to print all the programs.|He wants the woman to order a new printer.|The list of participants is unfinished.|The programs need a different paper size.|남은 종이가 적고 배송이 나중이라는 정보로 인쇄가 어렵다고 알린다.
+? What does the man offer to add?|A link in a reminder message|An extra delivery address|The date to a printed program|A new name to the guest list|온라인 프로그램의 링크를 알림에 넣겠다고 한다.
+# 셔틀 표와 교통편
+David|I'm going to the {event} on {day}. I need an afternoon shuttle to the West Annex, and I have to take a folding cart with me.
+Zira|The shuttle list shows which vehicles accept large items. People can take a small bag on any shuttle, but the cart counts as large luggage.
+David|I'll book the departure that meets all the conditions. Can I pay the driver?
+Zira|No, reserve it on the transport page. That's where you'll receive the boarding code.
+? What is the man planning to take with him?|A folding cart|A toolbox|A small suitcase|A presentation screen|folding cart가 들고 갈 물품이다.
+? Look at the graphic. Which service should he reserve?|{fit}|{early_room}|{no_screen}|{wrong_day}|오후, West Annex 도착, large luggage 허용을 모두 만족하는 행을 찾는다.
+? Where will he receive the boarding code?|On the transport page|At the reception desk|From the shuttle driver|On a printed timetable|온라인 예약 페이지에서 탑승 코드를 받는다.
+# 지점 간 이동
+Zira|I tried to reach {person} at the {dept}, but no one answered. Do you know if they're in today?
+David|They're at the branch office until {later}. I can take a message if you like.
+Zira|Thanks. Please tell them that the {doc} is ready in {room}. I need their comments before I send it out.
+David|I'll pass that on as soon as they return.
+? Why was the woman unable to reach the person?|They were at another branch.|The telephone was broken.|The office had closed for a holiday.|The woman used the wrong extension.|branch office 근무 중이라는 응답이 부재 이유다.
+? Where is the document?|In {room}|At the branch office|On a separate train|In a courier's bag|문서가 준비된 장소는 {room}이다.
+? What will the man do when the person returns?|Relay the woman's message|Approve the document himself|Check the phone line|Visit the other branch|pass that on은 전달하겠다는 뜻이다.
+# 추가 근무 선택
+David|We've been asked to stay after the {event} to pack the equipment. {person} is putting together a list of people who can help.
+Zira|I can stay until {later}, but I can't lift anything heavy. Is there another task?
+David|You could count the cables and tick the boxes on the {doc}. I'll ask someone else to move the stands.
+Zira|That works. I'll pick up the checklist from {room} before the event.
+? What are the speakers discussing?|How to help after an event|Which equipment to purchase|Whether to cancel a meeting|How to transport guests|행사 이후 장비 정리를 도울 업무를 배분하고 있다.
+? What does the woman say she cannot do?|Lift heavy items|Stay until {later}|Read the checklist|Count the cables|can't lift anything heavy가 제한 사항이다.
+? What will the woman do first?|Pick up the checklist|Move the stands|Carry the heavy equipment|Contact the courier|행사 전에 체크리스트를 가져오겠다고 한다.

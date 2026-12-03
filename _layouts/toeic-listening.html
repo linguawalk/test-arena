@@ -32,8 +32,8 @@ layout: toeic-grammar
 <section class="lc-set" id="{{ set.id }}" aria-labelledby="{{ set.id }}-title">
   <h2 id="{{ set.id }}-title">{{ set.title | escape }}</h2>
   {% if set.image %}
-    {% if set.image.region %}<div class="lc-photo-region lc-photo-{{ set.image.region }}">{% endif %}
-      <img class="lc-photo" src="{{ media }}{{ set.image.file }}" alt="{{ set.image.alt | escape }}" width="1536" height="1024" loading="lazy">
+    {% if set.image.region %}<div class="lc-photo-region lc-photo-{{ set.image.region }}{% if set.image.sheet_rows == 4 %} lc-photo-sheet-four{% endif %}">{% endif %}
+      <img class="lc-photo" src="{{ media }}{{ set.image.file }}" alt="{{ set.image.alt | escape }}" {% if set.image.sheet_rows == 4 %}width="1086" height="1448"{% else %}width="1536" height="1024"{% endif %} loading="lazy">
     {% if set.image.region %}</div>{% endif %}
   {% endif %}
   {% if set.graphic %}
