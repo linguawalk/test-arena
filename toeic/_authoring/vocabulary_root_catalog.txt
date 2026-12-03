@@ -1,0 +1,238 @@
+# 그룹 식별자 | 그룹 이름
+# 파일 식별자 | 어근과 변형 | 기본 뜻 | 뜻의 변화 | 단어~뜻 네 개 이상
+@ motion | 이동과 방향
+mov | mov / mot | 움직이다 | 물리적 움직임에서 일의 진척이나 행동을 일으키는 힘까지 이어집니다. | move~움직이다 | motion~움직임 | promote~승진시키다 | motive~행동의 동기
+grad | grad / gress | 걷다, 나아가다 | 한 걸음씩 옮기는 이미지가 단계와 진전, 이전 상태로의 후퇴를 나타냅니다. | gradual~점진적인 | progress~진전 | regress~이전 상태로 퇴행하다 | graduation~졸업
+cur | curr / curs | 달리다, 흐르다 | 앞으로 흐르는 것, 다시 달려오는 일, 달려가는 경로를 비교합니다. | current~흐름, 현재의 | recur~다시 일어나다 | cursor~화면에서 위치를 가리키는 표시 | excursion~짧은 여행
+ven | ven / vent | 오다 | 여러 사람이 함께 오는 상황은 모임이 되고, 사이에 오는 행동은 개입이 됩니다. | convene~소집하다 | convention~총회, 관례 | intervene~사이에 개입하다 | prevent~발생을 막다
+vad | vad / vas | 가다, 나아가다 | 안으로 들어감과 밖으로 벗어남을 대조하세요. | invade~침입하다 | invasion~침입 | evade~피하다 | evasive~직접 답변을 피하는
+migr | migr | 옮겨 가다 | 이동의 방향을 나타내는 접두사에 따라 이민을 오는 쪽과 떠나는 쪽이 갈립니다. | migrate~이동하다 | immigrant~들어온 이민자 | emigrate~다른 나라로 이주해 나가다 | migration~이동 과정
+vert | vert / vers | 돌다, 돌리다 | 돌리는 방향이 전환, 뒤집기, 다른 쪽으로 돌리기처럼 다른 결과를 만듭니다. | convert~변환하다 | reverse~뒤집다 | divert~다른 방향으로 돌리다 | invert~위아래를 거꾸로 놓다
+volv | volv / volut | 굴리다, 감다 | 둘러 말거나 풀어 펼치는 이미지는 관여와 발전을 설명하는 단서가 됩니다. | revolve~회전하다 | involve~관련시키다 | evolve~점차 발전하다 | revolution~혁명, 한 바퀴 회전
+flex | flect / flex | 굽히다 | 물체가 굽는 것과 빛이나 물체의 방향이 꺾이는 것을 연결합니다. | flexible~유연한 | reflect~빛을 반사하다 | deflect~진로를 빗나가게 하다 | inflection~목소리의 높낮이 변화
+pend | pend / pens | 매달다, 달아 보다 | 매단 상태는 계속 걸려 있거나 다른 것에 의존하는 뜻으로 이어집니다. | depend~의존하다 | suspend~일시 중단하다 | pendant~목걸이의 늘어진 장식 | suspension~정지, 매달기
+sed | sed / sid / sess | 앉다 | 일정한 곳에 자리를 잡거나 주재하는 뜻으로 확장됩니다. | reside~거주하다 | preside~회의를 주재하다 | session~회의나 활동의 한 회차 | sedentary~주로 앉아서 지내는
+sta | sta / stat / stit | 서다, 세우다 | 서 있는 상태, 지위, 제도처럼 일정하게 유지되는 것을 가리킵니다. | stable~안정된 | station~정거장, 배치하다 | status~상태, 지위 | constitute~구성하다
+scend | scend / scens | 오르다 | 접두사를 살피면 올라가거나 내려가거나 기존 한계를 넘어서는 방향이 보입니다. | ascend~올라가다 | descend~내려가다 | transcend~한계를 초월하다 | ascent~상승, 오름
+sal | sal / sil / sult | 뛰다 | 넘어 들어가거나 다시 튀어 오르는 동작이 공격과 회복의 표현으로 이어집니다. | assault~공격하다 | resilient~충격에서 회복하는 | resilience~회복력 | salient~눈에 두드러지는
+ambul | ambul | 걷다 | 걸어서 이동하는 능력이나 장소를 옮겨 다니는 것을 나타냅니다. | ambulatory~걸을 수 있는, 외래의 | ambulance~구급차 | ambulate~걸어 다니다 | perambulate~이리저리 거닐다
+
+@ make | 만들기와 변화
+fac | fac / fec / fic / fact | 만들다, 행하다 | 행동한 결과와 무엇을 가능하게 하는 능력까지 뜻이 넓어집니다. | factory~공장 | effect~효과, 결과 | efficient~효율적인 | manufacture~제조하다
+gen | gen / gener | 낳다, 생기게 하다 | 생겨나는 과정에서 세대와 기원, 새로운 것의 생성으로 이어집니다. | generate~만들어 내다 | generation~세대 | genesis~기원, 발생 | regenerate~재생하다
+cre | cre / creat | 만들다, 자라게 하다 | 새로운 것을 생겨나게 하는 행위와 그 능력을 구분합니다. | create~창조하다 | creation~창조, 창작물 | creative~창의적인 | recreate~다시 만들어 내다
+cresc | cresc / cret | 자라다, 늘어나다 | 점진적으로 자라거나 세기가 강해지는 모양을 나타냅니다. | crescent~초승달 모양 | crescendo~점차 커지는 소리 | increase~증가하다 | accretion~조금씩 더해져 늘어남
+nov | nov | 새롭다 | 새것을 도입하거나 오래된 것을 다시 새롭게 하는 행동을 비교합니다. | novel~새로운, 참신한 | innovate~혁신하다 | renovate~개조하다 | novelty~새로움, 신기한 것
+mut | mut | 바꾸다 | 형태나 특성이 바뀌는 현상과 바꿀 수 없는 성질을 대조합니다. | mutate~변이하다 | mutation~변이 | immutable~변경할 수 없는 | transmute~다른 형태로 변환하다
+fin | fin | 끝, 한계 | 시간이나 공간의 끝에서 완료와 범위 설정의 뜻으로 이어집니다. | final~마지막의 | finish~끝내다 | finite~유한한 | define~범위나 의미를 정하다
+termin | termin | 경계, 끝 | 경계를 정하는 곳과 시간적으로 끝나는 지점을 가리킵니다. | terminal~종착역, 끝의 | terminate~종료하다 | termination~종료 | interminable~끝날 것 같지 않은
+rupt | rupt | 깨뜨리다 | 물리적으로 터지는 데서 하던 일이 끊기거나 체계가 교란되는 뜻까지 포함합니다. | erupt~분출하다 | interrupt~중간에 끊다 | disrupt~혼란을 일으켜 방해하다 | rupture~파열
+fract | frag / fract | 깨뜨리다 | 깨진 조각, 쉽게 깨지는 상태, 전체를 나눈 부분으로 뜻이 이어집니다. | fragment~조각 | fragile~깨지기 쉬운 | fracture~골절, 균열 | fraction~분수, 일부
+solv | solv / solut | 풀다, 느슨하게 하다 | 얽힌 문제를 풀거나 물질을 녹여 분리하는 데 쓰입니다. | solve~해결하다 | dissolve~녹다, 해산하다 | solvent~용매, 지급 능력이 있는 | solution~해결책, 용액
+lig | lig | 묶다 | 물리적 연결에서 사회적 의무를 지는 뜻으로 이어집니다. | ligament~인대 | ligature~결찰사, 합자 | oblige~의무를 지우다 | obligation~의무
+nect | nect / nex | 잇다, 묶다 | 두 대상을 서로 잇거나 관계를 끊는 동작을 비교합니다. | connect~연결하다 | disconnect~연결을 끊다 | nexus~연결 관계 | annex~덧붙이다, 부속 건물
+clus | clud / clus | 닫다 | 경계를 닫으면 무엇을 안에 넣거나 밖에 두게 됩니다. | include~포함하다 | exclude~제외하다 | conclude~끝맺다, 결론짓다 | enclosure~둘러싼 공간, 동봉물
+
+@ mind | 생각과 판단
+cogn | cogn / gnos | 알다 | 아는 과정에서 다시 알아봄, 인지, 전문적인 진단으로 이어집니다. | cognizant~알고 있는 | cognition~인지 | recognize~알아보다 | diagnosis~진단
+cred | cred | 믿다 | 믿을 수 있다는 판단, 신용, 선뜻 믿는 성향을 비교합니다. | credible~믿을 만한 | credit~신용, 공로 | credential~자격을 입증하는 서류 | credulous~쉽게 믿는
+fid | fid | 믿다, 신뢰하다 | 신뢰를 주는 태도, 충실함, 상대에게 믿고 털어놓는 행동과 관련됩니다. | confident~자신 있는 | confide~믿고 털어놓다 | fidelity~충실성 | fiduciary~신임 관계상의, 수탁자
+put | put | 헤아리다, 계산하다 | 계산하는 뜻에서 어떤 사람에게 공로나 잘못을 돌리는 뜻도 나옵니다. | compute~계산하다 | computation~계산 과정 | impute~귀속시키다 | dispute~이의를 제기하다
+rat | rat / ratio | 계산하다, 판단하다 | 계산에 따른 비율, 이성적 판단, 이미 결정된 것의 승인으로 이어집니다. | ratio~비율 | rational~이성적인 | rationalize~합리화하다 | ratify~비준하다
+ment | ment / mens | 마음, 생각 | 정신과 기억을 나타냅니다. 명사를 만드는 접미사 -ment와 철자가 같아도 어원은 다릅니다. | mental~정신의 | mentality~사고방식 | mention~언급하다 | dementia~치매
+sens | sent / sens | 느끼다, 판단하다 | 몸의 감각에서 타인의 의견에 동의하거나 이의를 제기하는 뜻까지 이어집니다. | sense~감각, 감지하다 | sensitive~민감한 | consent~동의하다 | dissent~이의를 표하다
+memor | memor | 기억하다 | 기억을 남기는 글이나 행사, 기억할 만한 성질에 쓰입니다. | memory~기억 | memorable~기억에 남는 | memorial~기념물 | commemorate~기념하다
+mon | mon / monit | 일깨우다, 경고하다 | 무엇을 알리거나 경고하기 위해 관찰하고 주의를 주는 흐름을 살핍니다. | monitor~관찰하다 | admonish~훈계하다 | admonition~경고, 훈계 | premonition~불길한 예감
+doc | doc / doct | 가르치다 | 가르치는 지식에서 교리와 기록된 증거, 배운 사람의 칭호로 발전합니다. | document~문서 | doctrine~교리, 원칙 | doctor~의사, 박사 | docile~순순히 따르는
+stud | stud | 열중하다, 힘쓰다 | 관심을 기울이는 데서 진지한 학습의 뜻으로 이어집니다. | study~공부하다, 연구 | student~학생 | studious~공부를 열심히 하는 | studio~작업실
+scien | sci / scient | 알다 | 체계적으로 아는 데서 과학과 여러 형태의 지식을 가리킵니다. | science~과학 | scientist~과학자 | scientific~과학적인 | omniscient~모든 것을 아는
+sap | sap / sip | 맛보다, 분별하다 | 맛을 구별하는 일이 지혜나 판단 능력의 의미와 연결됩니다. | sapient~지혜로운 | sapience~지혜 | insipid~맛이 없고 밋밋한 | insipidity~밋밋함
+cert | cert | 확실하다, 정해지다 | 확실한 것을 확인하고 그 사실을 문서로 증명하는 표현을 비교합니다. | certain~확실한 | certainty~확실성 | certify~인증하다 | ascertain~확인하여 알아내다
+theor | theor | 바라보다, 숙고하다 | 관찰과 숙고에서 현상을 설명하는 체계적 생각을 뜻하게 됩니다. | theory~이론 | theoretical~이론적인 | theorize~이론을 세우다 | theorist~이론가
+
+@ language | 말과 기록
+voc | voc / vok | 부르다, 목소리 | 부르는 방향에 따라 불러일으키기, 철회하기, 누군가를 대신해 말하기로 뜻이 바뀝니다. | vocal~목소리의 | invoke~원칙을 인용하다, 호소하다 | evoke~기억을 불러일으키다 | revoke~허가를 취소하다
+locut | loqu / locut | 말하다 | 말하는 방식과 여러 사람이 주고받는 말을 구분합니다. | eloquent~웅변의, 표현이 뛰어난 | colloquial~구어체의 | loquacious~말이 많은 | interlocutor~대화 상대
+phon | phon | 소리, 음성 | 소리를 전달하는 장치, 말소리를 연구하는 학문, 음악의 구조로 뻗습니다. | telephone~전화 | phonetics~음성학 | phoneme~음소 | symphony~교향곡
+graph | graph / gram | 쓰다, 그리다, 기록 | 손으로 쓰는 것에서 빛이나 기호로 기록한 결과까지 해당합니다. | autograph~친필 서명 | photograph~사진 | diagram~도식 | telegram~전보
+liter | liter / litter | 글자 | 글자 읽기에서 글로 표현한 작품과 글자 그대로의 의미로 퍼집니다. | literate~읽고 쓸 줄 아는 | literacy~문해력 | literature~문학 | literal~문자 그대로의
+nomin | nom / nomin | 이름 | 이름을 붙이거나 후보를 지명하는 행동에 나타납니다. | nominate~후보로 지명하다 | nominee~지명된 사람 | nominal~명목상의 | denomination~명칭, 화폐의 액면 단위
+onym | onym | 이름 | 익명, 필명, 동의어처럼 이름이나 낱말 사이 관계를 나타냅니다. | anonymous~익명의 | pseudonym~가명 | synonym~동의어 | antonym~반의어
+lingu | lingu | 혀, 언어 | 말하기에 쓰는 혀에서 언어와 언어 사용으로 넓어집니다. | linguistic~언어의 | linguist~언어학자 | bilingual~두 언어를 사용하는 | multilingual~여러 언어를 사용하는
+lex | lex / lexis | 말, 낱말 | 그리스어 계열로, 낱말 목록과 어휘의 성질을 나타냅니다. | lexicon~어휘 목록, 사전 | lexical~어휘의 | lexicography~사전 편찬 | lexicographer~사전 편찬자
+verbo | verb | 말, 단어 | 말이나 글을 쓰는 데서 말의 양과 문자 그대로의 재현까지 이어집니다. | verb~동사 | verbal~말로 하는 | verbatim~말 그대로 | verbose~말이 지나치게 많은
+text | text | 짜다 | 여러 요소를 엮어 만든 직물이나 글이라는 의미로 발전합니다. | text~본문 | textile~직물 | texture~질감 | context~문맥
+typ | typ | 자국, 본, 모형 | 찍힌 무늬에서 유형, 활자, 대표적인 본보기까지 뜻이 넓어집니다. | type~유형 | typical~전형적인 | prototype~원형, 시제품 | typography~활자 배열
+sign | sign | 표시, 표지 | 뜻을 알려 주는 표시에서 서명과 의미 전달의 뜻이 나옵니다. | sign~표시, 서명하다 | signature~서명 | signify~의미하다 | signal~신호
+fess | fat / fess | 말하다, 인정하다 | 공개적으로 인정하거나 말하는 뜻에서 고백과 직업의 뜻까지 관련됩니다. | confess~고백하다 | confession~고백 | profess~공개적으로 표명하다 | profession~전문직, 공언
+or | or / orat | 말하다, 청하다 | 공식적으로 말하는 행위에서 연설과 말솜씨로 이어집니다. | oral~구두의 | orator~연설가 | oration~격식 있는 연설 | oratory~연설술
+
+@ social | 사회와 제도
+soc | soc / soci | 동료, 함께함 | 함께하는 사람에서 사회와 집단 관계로 이어집니다. | society~사회 | social~사회의 | associate~동료, 관련시키다 | sociology~사회학
+popul | popul | 사람들, 대중 | 지역에 사는 사람들의 수와 대중에게 널리 알려진 성질을 연결합니다. | population~인구 | popular~인기 있는 | populate~사람들이 거주하게 하다 | populous~인구가 많은
+dem | dem | 사람들, 민중 | 누가 통치하는지, 인구를 어떻게 분류하는지에 관한 단어에 쓰입니다. | democracy~민주주의 | democratic~민주적인 | demographic~인구 통계의 | demagogue~대중을 선동하는 지도자
+civ | civ | 시민 | 시민과 시민 생활에서 예의와 문명의 뜻이 발달했습니다. | civic~시민의 | civilian~민간인 | civilization~문명 | civility~예의 바름
+pol | pol / polis | 도시, 국가 | 도시 국가의 조직과 통치에서 정책과 시민의 관계로 넓어집니다. | politics~정치 | policy~정책 | metropolis~대도시 | cosmopolitan~세계 여러 문화에 익숙한
+arch | arch | 통치하다, 우두머리 | 누가 지배하는지와 권한의 위계가 중요합니다. | monarchy~군주제 | oligarchy~과두 정치 | hierarchy~위계 | anarchy~무정부 상태
+crat | crat / cracy | 권력, 통치 | 권력을 행사하는 사람이 누구인지에 따라 통치 방식이 달라집니다. | democrat~민주주의 지지자 | aristocracy~귀족 정치 | autocracy~독재 정치 | bureaucracy~관료제
+reg | reg / rect | 똑바로 이끌다, 다스리다 | 곧게 인도하는 이미지가 규칙, 통치, 방향 지정으로 이어집니다. | regulate~규제하다 | regal~왕의, 위엄 있는 | direct~지도하다, 방향을 잡다 | correct~바로잡다, 올바른
+jur | jur / jus | 법, 권리 | 법적 권한과 정의, 법을 판단하는 사람을 구분합니다. | judicial~사법의 | jurisdiction~관할권 | justice~정의, 사법 | jury~배심원단
+leg-law | leg / legis | 법 | 어떤 규칙이 법에 맞는지, 법을 제정하는 과정인지에 주목합니다. | legal~합법의 | legislation~입법, 법률 | legislator~입법자 | legitimate~정당한, 적법한
+equ | equ | 같다 | 양이 같거나 기준상 동등하다는 판단에서 평등과 공평의 뜻이 나옵니다. | equal~동등한 | equality~평등 | equivalent~동등한 가치의 | equity~공평, 자본
+pac | pac | 평화 | 갈등이 없는 상태와 갈등을 누그러뜨리는 행동을 구분합니다. | pacify~진정시키다 | pacific~평화로운 | pacifist~평화주의자 | pacifism~평화주의
+bell | bell | 전쟁 | 전쟁 상태와 싸움을 좋아하는 태도에 관한 라틴어 계열입니다. | belligerent~호전적인, 교전 중인 | bellicose~싸우기를 좋아하는 | antebellum~전쟁 이전의 | rebel~반란을 일으키다
+serv | serv | 섬기다, 맡아 하다 | 다른 이를 위해 일하는 뜻에서 서비스와 복종의 의미가 발달했습니다. | serve~봉사하다 | service~서비스 | servant~하인, 공무원 | servile~지나치게 굽실거리는
+serv-keep | serv | 지키다, 보존하다 | 섬기다의 serv와 구분되는 라틴어 계열입니다. 보존과 관찰, 따로 남겨 두는 뜻을 살핍니다. | conserve~보존하다 | preserve~원래 상태를 유지하다 | observe~관찰하다, 규칙을 지키다 | reserve~예약하다, 따로 남겨 두다
+
+@ value | 거래와 평가
+val | val | 가치가 있다, 힘이 있다 | 값어치를 판단하거나 규칙이 효력을 갖는 상태를 나타냅니다. | value~가치 | valid~유효한 | evaluate~평가하다 | invalidate~무효로 하다
+preti | preti / pric | 값, 대가 | 물건의 값에서 가치의 인정과 값이 떨어지는 현상으로 이어집니다. | price~가격 | precious~귀중한 | appreciate~가치를 알아보다, 오르다 | depreciate~가치가 떨어지다
+merc | merc | 상품, 거래 | 상품과 이를 사고파는 사람의 활동을 함께 나타냅니다. | merchant~상인 | merchandise~상품 | commerce~상거래 | commercial~상업적인
+vend | vend | 팔다 | 파는 행위와 그 주체, 물건을 판매하는 장치로 퍼집니다. | vend~판매하다 | vendor~판매업자 | vending~자동 판매 | vendible~판매할 수 있는
+empt | em / empt | 사다, 취하다 | 라틴어 emere 계열입니다. 물건을 사는 데서 돈을 주고 되찾거나 적용 대상에서 빼는 뜻으로 이어집니다. | redeem~상환하다, 되찾다 | redemption~상환, 구원 | exempt~면제하다 | exemption~면제
+tribut | tribut | 나누어 주다 | 무엇을 나누어 주는지, 누구에게 공이나 원인을 돌리는지 비교합니다. | distribute~분배하다 | contribute~기여하다 | attribute~원인이나 공로로 돌리다 | tribute~찬사, 공물
+don | don | 주다 | 대가 없이 주는 행위에서 기부 물품과 기부자가 파생됩니다. | donate~기부하다 | donation~기부, 기부금 | donor~기부자 | donee~증여를 받는 사람
+deb | deb / debit | 빚지다, 의무가 있다 | 빚을 진 상태와 회계상 금액을 기입하는 뜻으로 이어집니다. | debt~빚 | debtor~채무자 | debit~차변에 기입하다 | indebted~빚을 진, 신세를 진
+lucr | lucr | 이익 | 이익을 남기거나 돈을 많이 벌 수 있는 상태를 가리킵니다. | lucrative~수익성 높은 | lucratively~수익성 있게 | lucrativeness~수익성이 높음 | lucre~금전적 이득
+capit | capit / capt | 머리 | 머리를 뜻하는 라틴어 계열입니다. 책임자와 중심지 또는 근간 자산을 가리킵니다. | capital~수도, 자본 | captain~선장, 대장 | capitalize~자본화하다, 활용하다 | decapitate~머리를 베다
+fisc | fisc | 국고, 공공 자금 | 자금이 어디에 속하는지, 국가가 재산을 거두는 상황과 연결됩니다. | fiscal~재정의 | fiscally~재정적으로 | fisc~국고 | confiscate~몰수하다
+tax | tax | 평가하다, 세금을 매기다 | 납부할 금액을 정하는 데서 과세의 뜻이 발달합니다. | tax~세금, 과세하다 | taxation~과세 | taxable~과세 대상인 | taxpayer~납세자
+bon | bon | 좋다 | 좋다는 뜻이 보너스, 진정성, 친근한 태도 등에서 나타납니다. | bonus~보너스 | bon mot~재치 있는 한마디 | bona fide~진실한, 진정한 | bonhomie~온화하고 친근한 태도
+
+@ measure | 수량과 측정
+uni | uni | 하나 | 여러 요소를 하나로 합치거나 한쪽에만 해당하는 뜻을 표현합니다. | unite~결합하다 | uniform~균일한 | unilateral~한쪽만의 | unison~한목소리
+bi | bi | 둘 | 양쪽, 두 번, 두 언어처럼 두 요소가 있는 구조를 표현합니다. | bilateral~양쪽의 | bilingual~두 언어를 사용하는 | bimonthly~두 달에 한 번 또는 한 달에 두 번의 | bisect~둘로 나누다
+tri | tri | 셋 | 세 부분, 세 번, 세 개의 모양을 표현합니다. | triangle~삼각형 | trilogy~삼부작 | trilingual~세 언어를 사용하는 | triple~세 배의
+quadr | quadr | 넷 | 네 요소나 네 방향 또는 네 배가 되는 뜻을 표현합니다. | quadrant~사분면 | quadrilateral~사변형 | quadruple~네 배로 하다 | quadruped~네발 동물
+quin | quin / quint | 다섯 | 다섯 단위의 수량과 순서를 나타냅니다. | quintet~오중주 | quintuple~다섯 배의 | quintillion~백경, 10의 18제곱 | quintessential~가장 전형적인
+cent | cent | 백 | 백 년, 백분율, 화폐 단위로 뜻이 나뉩니다. | century~한 세기 | percent~백분율 단위 | cent~화폐의 백분의 일 단위 | centennial~백 주년
+mill | mill / milli | 천 | 천 년의 기간과 천분의 일 단위를 대조하세요. | millennium~천 년 | millennial~천 년의, 밀레니얼 세대의 | millimeter~천분의 일 미터 | millisecond~천분의 일 초
+numer | numer | 수, 세다 | 수를 헤아리거나 분수의 어떤 수를 나타내는지 살핍니다. | numeral~숫자 기호 | numerous~수많은 | enumerate~차례로 열거하다 | numerator~분자
+metr | metr / meter | 재다, 측정 | 측정 행위, 단위, 재는 도구를 나타냅니다. | metric~측정 기준 | diameter~지름 | thermometer~온도계 | symmetry~대칭
+mens | mens / mensur | 재다 | 어떤 양을 재는 데서 서로 비교할 수 있는 관계와 공간의 크기로 이어집니다. | measure~재다 | measurement~측정값 | dimension~치수, 차원 | commensurate~비례하는, 걸맞은
+quant | quant | 얼마만큼 | 양의 단위, 양을 수치화하는 동작, 수량의 관점을 나타냅니다. | quantity~수량 | quantify~수량화하다 | quantitative~정량적인 | quantum~양자, 일정량
+multi | multi | 많다 | 다양한 부분이 포함되거나 여러 개로 늘어남을 가리킵니다. | multiple~복수의 | multiply~곱하다, 늘리다 | multimedia~멀티미디어 | multicultural~다문화의
+plur | plur | 더 많다 | 하나 이상이라는 뜻과, 여러 관점이 공존하는 의미를 살핍니다. | plural~복수의 | plurality~다수, 최다득표 | pluralism~다원주의 | pluralize~복수형으로 만들다
+min | min | 작다, 줄다 | 더 작은 크기나 최소 단위, 규모를 줄이는 행동으로 뜻이 이어집니다. | minor~작은, 덜 중요한 | minimum~최소 | diminish~감소하다 | miniature~축소 모형
+magn | magn | 크다 | 물리적 크기와 중요성, 규모를 크게 보이게 하는 행동을 연결합니다. | magnify~확대하다 | magnitude~규모, 크기 | magnificent~웅장한 | magnanimous~도량이 넓은
+
+@ time | 시간과 순서
+chron | chron | 시간 | 시간을 따라 배열하거나 오래 지속되는 상태를 나타냅니다. | chronology~연대 순서 | chronic~만성적인 | synchronize~동시에 맞추다 | chronicle~연대기
+tempor | tempor | 시간 | 짧은 기간의 성질이나 같은 시대, 미리 준비할 시간이 없는 상황에 쓰입니다. | temporary~일시적인 | temporal~시간의 | contemporary~동시대의, 현대의 | extemporaneous~즉석에서 하는
+ann | ann / enn | 해, 한 해 | 해마다 반복되거나 여러 해 동안 지속되는 시간을 가리킵니다. | annual~해마다의 | anniversary~기념일 | biennial~2년마다의 | perennial~다년생의, 지속적인
+mens-month | mens / mes | 달, 한 달 | 날짜를 재는 한 달과 월 단위의 주기에 쓰입니다. | semester~한 학기 | trimester~3개월의 기간 | menstruation~월경 | menstrual~월경의
+diurn | diurn / journ | 낮, 하루 | 하루의 활동과 날마다 남기는 기록에서 쓰입니다. | diurnal~낮에 활동하는 | journal~일지, 학술지 | journey~여정 | adjourn~회의를 중단하다
+noct | noct | 밤 | 밤에 일어나는 행동과 밤의 정취를 나타냅니다. | nocturnal~밤에 활동하는 | nocturne~야상곡 | nocturnally~야간에 | nocturia~야간뇨
+prim | prim | 첫째 | 순서나 중요도에서 첫째인 대상을 나타냅니다. | primary~주된, 최초의 | primitive~원시적인 | prime~가장 중요한 | primacy~으뜸, 우위
+secund | second / secund | 뒤따르는, 둘째 | 첫 번째를 따라오는 순서와 이에 딸린 성질을 보여 줍니다. | second~두 번째의 | secondary~부수적인, 두 번째의 | secondly~두 번째로 | secondhand~중고의, 간접적인
+ultim | ultim / ultra | 가장 먼, 마지막 | 끝에 도달하거나 통상적인 범위를 넘어가는 뜻을 비교합니다. | ultimate~최종적인 | ultimatum~최후통첩 | penultimate~끝에서 두 번째의 | ultra~극단적인
+prot | proto | 처음, 최초 | 시작 단계의 모형과 처음 등장한 형태를 뜻합니다. | prototype~시제품, 원형 | prototypical~전형적인 | protostar~원시별 | protohistoric~원사 시대의
+ne | neo | 새롭다, 최근의 | 새로 등장한 유형과 이전 사상을 새롭게 받아들인 흐름을 가리킵니다. | neonatal~신생아의 | neologism~신조어 | neoclassical~신고전주의의 | neophyte~초심자
+paleo | paleo / palaeo | 오래된, 옛 | 선사 시대나 오랜 과거의 생물·환경 연구에 쓰입니다. | Paleolithic~구석기 시대의 | paleontology~고생물학 | paleoclimatology~고기후학 | paleography~고문자학
+quies | quies / quiet | 가만히 있다, 쉬다 | 움직임과 소란이 없는 상태에서 안식의 의미로 넓어집니다. | quiet~조용한 | quietude~고요함 | quiescent~활동이 멈춘 | requiem~진혼곡
+
+oct | oct | 여덟 | 여덟 부분이나 요소를 가진 구조를 가리킵니다. | octagon~팔각형 | octave~옥타브 | octopus~문어 | octet~팔중주
+
+@ world | 공간과 자연
+locus | loc | 장소 | 위치, 위치를 정하는 행동, 특정 장소로 옮기는 행동이 한 계열입니다. | local~지역의 | locate~위치를 찾다 | relocation~이전 | dislocate~원래 위치에서 벗어나게 하다
+terr-earth | terr | 땅 | 육지나 지면에서 영토와 지형의 뜻으로 넓어집니다. | terrain~지형 | territory~영토 | terrestrial~지구의, 육상에 사는 | subterranean~지하의
+geo | geo | 땅, 지구 | 지구의 공간, 물질, 환경을 연구하거나 표현하는 분야에 붙습니다. | geography~지리학 | geology~지질학 | geothermal~지열의 | geocentric~지구 중심의
+urb | urb | 도시 | 도심과 바깥 주거지, 도시화의 뜻을 비교합니다. | urban~도시의 | suburb~교외 | urbanize~도시화하다 | suburban~교외의
+dom | dom | 집 | 집에 딸린 생활, 정착 주소, 길들인 동물에 관한 뜻으로 발전합니다. | domestic~가정의, 국내의 | domicile~주소지 | domesticate~길들이다 | domesticity~가정생활
+mar | mar / marin | 바다 | 바다와 관련된 활동이나 바다 아래에 있는 대상을 구분합니다. | marine~해양의 | maritime~해상의 | submarine~잠수함 | mariner~선원
+aqu | aqu | 물 | 물이 전달되는 시설, 물에서 사는 대상, 물의 성질을 가리킵니다. | aquatic~수생의 | aquarium~수족관 | aqueduct~송수로 | aqueous~수성의, 물을 함유한
+hydr | hydr | 물 | 물과 결합하거나 물을 제거하는 작용, 물의 힘을 쓰는 장치에서 나타납니다. | hydrate~수분을 공급하다 | dehydrate~수분을 제거하다 | hydraulic~수압으로 작동하는 | hydroelectric~수력 발전의
+fluv | fluv | 강 | 강에서 생기는 지형과 두 강 사이에 놓인 공간을 표현합니다. | fluvial~강의, 하천 작용의 | fluviatile~강에 사는 | fluviology~하천학 | interfluvial~두 하천 사이의
+flu | flu / flux | 흐르다 | 액체의 움직임, 매끄러운 말, 유입과 변동을 뜻합니다. | fluid~유체, 유동적인 | fluent~유창한 | influx~유입 | fluctuate~오르내리다
+aer | aer | 공기 | 공기 중의 이동이나 산소가 필요한 활동을 가리킵니다. | aerial~공중의 | aerate~공기를 통하게 하다 | aerobic~산소를 사용하는 | aerodynamics~공기역학
+ign | ign | 불 | 불이 붙는 과정이나 불을 붙이는 데 쓰이는 장치에서 나타납니다. | ignite~불을 붙이다 | ignition~점화 | igniter~점화 장치 | ignitable~불이 붙기 쉬운
+pyr | pyr | 불 | 불꽃, 불을 다루는 기술, 열에 의한 분해를 다룹니다. | pyrotechnics~불꽃 기술 | pyromania~방화 충동 | pyrolysis~열분해 | pyrometer~고온계
+therm | therm | 열 | 열을 측정하거나 온도를 조절하는 장치와 열의 성질을 나타냅니다. | thermal~열의 | thermostat~온도 조절기 | thermodynamics~열역학 | hypothermia~저체온증
+
+@ light | 빛·색·모양
+luc | luc | 빛, 밝다 | 빛이 통하는 상태뿐 아니라 생각이나 설명이 분명한 상태를 가리킵니다. | lucid~명료한 | elucidate~명확히 설명하다 | translucent~반투명한 | lucidity~명료함
+lumin | lumin | 빛 | 빛을 띠거나 어떤 대상을 비추는 동작을 구별합니다. | illuminate~비추다 | luminous~빛나는 | luminescence~발광 | luminary~저명인사, 발광체
+phot | phot | 빛 | 빛을 이용한 기록과 빛에 반응하는 작용으로 이어집니다. | photon~광자 | photograph~사진 | photosynthesis~광합성 | photosensitive~빛에 민감한
+chrom | chrom | 색 | 색의 수, 색의 정도, 색과 관련된 물질에 나타납니다. | monochrome~단색의 | polychrome~여러 색의 | chromatic~색채의 | chromosome~염색체
+alb | alb | 희다 | 하얀색, 희게 변함, 색소가 적은 상태를 표현합니다. | albino~백색증 개체 | albinism~백색증 | albumen~달걀 흰자 | albescence~희게 변함
+rub | rub / rubr | 붉다 | 라틴어의 붉은색 계열로 보석, 병명, 문서의 머리말 등에서 보입니다. | ruby~루비 | rubella~풍진 | rubric~평가 기준표, 표제 | rubicund~얼굴이 불그스레한
+melan | melan | 검다, 어둡다 | 짙은 색과 관련된 색소와 그 색소를 만드는 세포를 뜻합니다. | melanin~멜라닌 색소 | melanocyte~멜라닌 세포 | melanoma~흑색종 | melanism~흑화
+morph | morph | 형태 | 형태가 바뀌거나 다른 형태를 취하는 과정을 가리킵니다. | morphology~형태학 | metamorphosis~변태, 큰 변화 | amorphous~일정한 형태가 없는 | polymorphic~여러 형태를 띠는
+fig | fig / fict | 빚다, 모양을 만들다 | 눈에 보이는 모양과 상상으로 빚어낸 이야기를 연결합니다. | figure~모양, 수치 | configuration~구성, 배치 | fiction~허구 | fictitious~꾸며 낸
+plan | plan | 평평하다 | 평평한 면이나 펼쳐 놓은 도면에서 계획이라는 뜻이 발달했습니다. | plane~평면 | planar~평면의 | plan~계획, 도면 | esplanade~넓고 평평한 산책로
+cycl | cycl | 원, 바퀴 | 바퀴의 수, 되풀이되는 과정, 원형으로 움직이는 현상과 관련됩니다. | cycle~순환, 주기 | bicycle~자전거 | cyclone~회오리성 폭풍 | cyclical~주기적으로 반복되는
+spher | spher | 공, 구 | 구형의 공간이나 구를 이루는 영역을 가리킵니다. | sphere~구, 영역 | spherical~구형의 | hemisphere~반구 | atmosphere~대기
+gon | gon | 각 | 각의 수나 기하학적 관계를 나타내는 말에 쓰입니다. | polygon~다각형 | pentagon~오각형 | hexagon~육각형 | diagonal~대각선의
+orth | orth | 곧다, 바르다 | 곧은 각도에서 표준 철자나 바른 교리의 뜻으로도 넓어집니다. | orthogonal~직교하는 | orthography~정서법 | orthodox~정통의 | orthodontics~치열 교정학
+line | line | 줄, 선 | 공간상의 선부터 정렬과 계통의 관계를 나타냅니다. | line~선, 줄 | linear~선형의 | align~일렬로 맞추다 | lineage~계보
+
+@ life | 생명과 몸
+bio | bio | 생명, 삶 | 생물의 삶과 생물학을 응용하는 학문에 쓰입니다. | biology~생물학 | biography~전기 | biodiversity~생물 다양성 | biodegradable~생분해성의
+vit | vit / viv | 살다, 생명 | 살아 있는 상태, 활력, 다시 살아나는 동작으로 나뉩니다. | vital~필수적인, 생명의 | vitality~활력 | vivid~생생한 | revive~되살리다
+mort | mort | 죽다 | 죽음, 죽을 가능성, 시신을 다루는 장소나 직업으로 이어집니다. | mortal~죽을 운명의 | mortality~사망률 | immortal~불멸의 | mortuary~영안실
+corpor | corpor / corp | 몸, 신체 | 한 몸을 뜻하는 데서 여러 사람을 하나의 법인이나 단체로 묶는 의미가 나옵니다. | corporal~신체의 | corporation~법인 | incorporate~편입하다, 법인으로 만들다 | corpse~시신
+somat | soma / somat | 몸 | 신체와 관련된 세포나 심리 상태가 신체에 나타나는 경우를 가리킵니다. | somatic~신체의 | psychosomatic~정신 신체의 | somatotype~체형의 유형 | somatization~신체화
+derm | derm / dermat | 피부 | 피부를 연구하거나 피부의 층과 위치를 가리키는 말에 쓰입니다. | dermatology~피부과학 | epidermis~표피 | hypodermic~피하의 | dermatitis~피부염
+oste | oste | 뼈 | 뼈의 조직과 상태, 관련 질환을 나타냅니다. | osteoporosis~골다공증 | osteology~골학 | osteoarthritis~골관절염 | osteoblast~조골세포
+cardi | cardi | 심장 | 심장의 기능과 이를 검사하거나 연구하는 분야를 뜻합니다. | cardiac~심장의 | cardiology~심장학 | cardiovascular~심혈관의 | electrocardiogram~심전도
+capill | capill | 털, 머리카락 | 머리카락처럼 가는 구조에서 아주 작은 혈관의 뜻이 발달했습니다. | capillary~모세혈관, 모세관의 | capillarity~모세관 현상 | capillaceous~머리카락처럼 가는 | capillaroscopy~모세혈관 검사법
+neur | neur | 신경 | 신경계와 신경을 연구하는 분야, 신경의 기본 세포에 쓰입니다. | neuron~신경세포 | neurological~신경학의 | neurology~신경학 | neuroscience~신경과학
+psych | psych | 마음, 정신 | 마음의 작용과 행동을 연구하거나 진료하는 분야에서 보입니다. | psychology~심리학 | psychiatrist~정신건강의학과 의사 | psyche~정신, 마음 | psychotherapy~심리치료
+cephal | cephal | 머리 | 머리의 위치나 머리가 있는 생물의 구조를 연구할 때 쓰입니다. | cephalic~머리의 | encephalitis~뇌염 | hydrocephalus~수두증 | cephalopod~두족류
+ped | ped / pod | 발 | 라틴어와 그리스어에서 각각 이어진 발 관련 형태입니다. 걷는 생각에서 받침대와 지지점도 파생됩니다. | pedal~발판 | pedestrian~보행자 | pedicure~발 관리 | tripod~삼각대
+manu | manu | 손 | 손으로 쓰거나 다루는 행동과 손으로 만드는 과정에 나타납니다. | manual~손으로 하는, 설명서 | manuscript~원고 | manipulate~조작하다 | manufacture~제조하다
+digit | digit | 손가락, 발가락 | 손가락으로 세는 일에서 개별 숫자와 디지털 표기로 의미가 넓어집니다. | digit~숫자 하나, 손발가락 | digital~디지털의 | digitize~디지털화하다 | digitization~디지털화 과정
+
+@ senses | 감각과 감정
+aud | aud | 듣다 | 듣는 사람과 들을 수 있는 상태, 들으면서 평가하는 자리를 나타냅니다. | audible~들을 수 있는 | audience~청중 | audio~음성의 | audition~오디션
+son | son | 소리 | 울림과 소리의 속도, 소리의 강도를 나타냅니다. | sonic~음파의 | sound~소리 | resonate~울려 퍼지다 | consonant~자음
+opt | opt / ops | 보다, 눈 | 눈과 시각의 계열입니다. 선택하다라는 뜻의 opt는 다른 어원입니다. | optical~시각의, 광학의 | optics~광학 | optician~안경사 | optometry~검안
+ocul | ocul | 눈 | 눈 자체나 두 눈으로 보는 장비에 쓰이는 라틴어 계열입니다. | ocular~눈의 | binocular~두 눈을 사용하는 | monocular~한 눈의 | oculomotor~안구 운동의
+tact | tang / tact / tig | 닿다 | 직접 접촉하거나 건드리는 이미지에서 관련성, 온전한 상태를 나타냅니다. | contact~접촉 | tangible~만질 수 있는 | intact~온전한 | contingent~조건에 달린
+gust | gust | 맛, 맛보다 | 맛을 즐기거나 입맛에 맞지 않는 데서 호감과 혐오의 뜻이 나옵니다. | gustatory~미각의 | gusto~열의, 즐거움 | disgust~혐오감 | disgusting~혐오스러운
+odor | odor | 냄새 | 냄새를 풍기는 상태와 이를 제거하는 물건을 구별합니다. | odor~냄새 | odorless~냄새가 없는 | odorous~냄새가 나는 | deodorant~탈취제
+spir | spir | 숨 쉬다 | 숨을 들이마시고 내쉬는 것에서 영감, 열망, 공동 모의의 뜻으로 뻗습니다. | respiration~호흡 | inspire~영감을 주다 | aspire~열망하다 | conspire~공모하다
+path | path | 겪다, 느끼다 | 다른 사람의 감정을 느끼거나 아무 관심이 없는 상태를 대조합니다. | sympathy~공감, 동정 | empathy~감정 이입 | apathy~무관심 | pathetic~측은한
+anim | anim | 숨, 생명, 마음 | 생명과 생동감, 기분을 나타내며 격려나 적대감의 표현에도 쓰입니다. | animal~동물 | animate~생기를 불어넣다 | animation~애니메이션, 활기 | animosity~적대감
+am-love | am / amor | 사랑하다 | 애정과 좋아하는 마음의 성격을 표현합니다. | amiable~상냥한 | amorous~연애 감정을 드러내는 | enamored~매료된 | amateur~아마추어
+phil | phil | 좋아하다, 사랑하다 | 무엇을 아끼거나 사랑하는지에 따라 학문이나 태도의 이름이 달라집니다. | philosophy~철학 | philanthropy~박애, 자선 | bibliophile~책 애호가 | philology~문헌학
+phob | phob | 두려워하다 | 두려움이나 강한 회피를 나타내는 단어에 붙습니다. | phobia~공포증 | claustrophobia~폐소공포증 | agoraphobia~광장공포증 | xenophobia~외국인 혐오
+terr-fear | terr | 두려워하다 | 공포를 느끼게 만드는 행동과 그 감정에서 발달한 표현을 묶습니다. | terror~공포 | terrify~겁에 질리게 하다 | terrible~끔찍한 | terrific~굉장한
+dol | dol | 아파하다, 슬퍼하다 | 아픔과 슬픔, 다른 이의 슬픔에 함께하는 뜻으로 이어집니다. | condolences~조의 | condole~조의를 표하다 | dolorous~비통한 | doleful~슬픔이 가득한
+
+@ action | 행동과 관계
+act | act / ag | 행하다, 몰다 | 행동하는 주체와 그 행동이 일으킨 작용이나 반응을 구별합니다. | action~행동 | agency~대행 기관, 행위 능력 | react~반응하다 | transact~거래하다
+cap-take | cap / cip / cept | 잡다, 받다 | 잡는 방향과 대상에 따라 받아들이기, 제외하기, 인지하기가 갈립니다. | capture~붙잡다 | accept~받아들이다 | receive~받다 | perceive~인지하다
+prehend | prehend / prens | 붙잡다 | 손으로 잡는 뜻에서 의미를 파악하거나 상대에게 잘못을 지적하는 행동으로 퍼집니다. | apprehend~체포하다, 이해하다 | comprehend~이해하다 | reprehensible~비난받을 만한 | comprehensive~포괄적인
+ten | ten / tain / tent | 붙들다, 유지하다 | 무엇을 잡아서 계속 두는지, 늘 유지하는지, 안에 담는지 비교합니다. | retain~유지하다 | contain~담고 있다 | maintain~계속 유지하다 | detention~구금
+hab | hab / hib | 가지다, 유지하다 | 소유하고 머무는 뜻에서 습관, 제시하거나 금하는 동작까지 넓어집니다. | habit~습관 | inhabit~살다, 거주하다 | exhibit~전시하다 | prohibit~금지하다
+pet | pet / petit | 구하다, 향하다 | 원하는 대상을 향해 가는 데서 요청이나 경쟁의 의미가 나옵니다. | petition~청원 | compete~경쟁하다 | appetite~식욕, 욕구 | repetitive~반복하는
+quer | quer / quir / quis | 찾다, 묻다 | 정보나 대상을 찾아 묻는 뜻에서 질문과 획득의 뜻이 나옵니다. | query~문의 | inquire~문의하다 | acquire~획득하다 | requisite~필요한 조건
+rog | rog | 묻다, 요청하다 | 질문을 가하거나 권리를 요구하는 움직임과 관련됩니다. | interrogate~심문하다 | interrogation~심문 | prerogative~특권 | derogatory~경멸하는
+leg-read | leg / lect | 고르다, 읽다 | 하나씩 골라 모으거나 읽는 뜻이 선택, 모음, 지적 판단으로 발전했습니다. | elect~선출하다 | collect~모으다 | select~선택하다 | lecture~강의
+leg-send | leg / legat | 위임하다, 보내다 | 대표로 보내거나 특정 일을 맡기는 뜻이 들어 있습니다. | delegate~위임하다, 대표 | delegation~대표단, 위임 | legate~특사 | legacy~유산
+mand | mand | 명하다, 맡기다 | 명령을 내리거나 무엇을 요구하는 행동을 비교합니다. | command~명령하다 | mandate~위임, 명령 | mandatory~의무적인 | demand~요구하다
+cur-care | cur | 돌보다 | 돌봄과 관리를 뜻하는 라틴어 cura 계열입니다. 달리다의 curr와 구분하세요. | cure~치료하다 | curator~큐레이터, 관리자 | curative~치료의 | curate~골라 전시하다, 구성하다
+med | med / medic | 치료하다 | 병을 돌보거나 치료에 쓰는 물질과 활동을 나타냅니다. | medicine~의학, 약 | medical~의학의 | medic~의료 요원 | medication~약물, 약물 치료
+san | san | 건강하다 | 건강에 좋은 상태나 위생을 유지하는 행동으로 퍼집니다. | sanitary~위생적인 | sanitation~위생 관리 | sanitize~살균하다, 청결하게 하다 | sanatorium~요양원
+lev | lev | 가볍다, 들어 올리다 | 들어 올리는 동작이나 부담을 가볍게 하는 동작을 비교합니다. | elevate~높이다 | elevator~엘리베이터 | alleviate~완화하다 | levity~가벼운 태도
+
+sum | sum / sumpt | 취하다 | 미리 취한 판단에서 가정의 뜻이, 써서 없애는 동작에서 소비의 뜻이 발달했습니다. | assume~가정하다, 떠맡다 | presume~추정하다 | consume~소비하다 | consumption~소비
+mid | medi | 가운데 | 공간·시간의 가운데에서 두 당사자 사이를 조정하는 뜻으로 이어집니다. | medium~중간, 매체 | median~중앙값 | mediate~중재하다 | intermediary~중개자
+
+@ tools | 도구와 물질
+techn | techn | 기술, 솜씨 | 만드는 기술에서 기술을 적용하는 방법과 담당자까지 뜻이 넓어집니다. | technique~기법 | technology~기술 | technical~기술적인 | technician~기술자
+mech | mech | 기계, 장치 | 기계적 작용, 기계를 다루는 사람, 일을 기계로 처리하는 과정을 가리킵니다. | machine~기계 | mechanic~정비사 | mechanism~작동 원리, 기구 | mechanize~기계화하다
+tele | tele | 멀리 | 멀리 있는 대상을 보거나 소리를 전하거나 떨어진 곳에서 일하는 뜻을 만듭니다. | telescope~망원경 | telephone~전화 | television~텔레비전 | telework~원격 근무
+scop | scop / scope | 살피다, 보다 | 무엇을 살펴보는가에 따라 관측 도구의 이름이 달라집니다. | microscope~현미경 | telescope~망원경 | endoscope~내시경 | periscope~잠망경
+micro | micro | 매우 작다 | 작은 규모의 분석, 미세한 생물, 작은 회로나 기구를 뜻합니다. | microorganism~미생물 | microchip~마이크로칩 | microscopy~현미경 관찰 | microeconomics~미시경제학
+macro | macro | 크다, 전체 규모 | 넓은 규모에서 경제나 구조, 영양의 주요 요소를 다루는 말에 쓰입니다. | macroeconomics~거시경제학 | macroeconomic~거시경제의 | macroscopic~육안으로 볼 수 있는 | macronutrient~다량 영양소
+electr | electr | 전기 | 전기를 만들거나 이용하는 행동과 장치, 전하를 띤 입자에 쓰입니다. | electricity~전기 | electric~전기로 움직이는 | electrify~전력을 공급하다 | electron~전자
+magnet | magnet | 자석 | 끌어당기는 성질에서 물리적 자성과 사람을 끄는 성격을 표현합니다. | magnet~자석 | magnetic~자기적인, 매력적인 | magnetism~자기, 매력 | magnetize~자성을 띠게 하다
+ferr | ferr | 철 | 철이 들어 있는 물질이나 철의 산화 상태를 다루는 말에 나타납니다. | ferrous~철을 함유한, 철(II)의 | ferric~철(III)의 | ferrite~페라이트 | ferritin~철을 저장하는 단백질
+lith | lith | 돌 | 돌을 재료로 쓰는 기술, 돌 같은 물질이나 암석권을 나타냅니다. | lithography~석판 인쇄술 | monolith~하나의 큰 돌기둥 | Neolithic~신석기 시대의 | lithosphere~암석권
+metall | metall | 금속 | 금속의 성질과 금속을 다루는 기술을 나타냅니다. | metal~금속 | metallic~금속의 | metallurgy~금속 공학 | metalloid~준금속
+plast | plast | 빚다, 성형하다 | 모양을 바꿀 수 있는 물질이나 몸의 형태를 복원하는 분야를 가리킵니다. | plastic~플라스틱, 성형 가능한 | plasticity~가소성 | plaster~석고, 회반죽 | rhinoplasty~코 성형술
+cryst | cryst / crystall | 얼음, 결정 | 투명한 얼음 같은 모습에서 결정과 결정화 현상을 나타냅니다. | crystal~결정 | crystalline~결정질의 | crystallize~결정화하다 | crystallography~결정학
+calc | calc | 석회, 작은 돌 | 석회와 칼슘 화합물, 작은 돌을 써서 세던 계산의 어원으로 이어집니다. | calcium~칼슘 | calcify~석회화하다 | calculus~미적분, 결석 | calculate~계산하다
+fus | fund / fus | 붓다, 녹이다 | 액체를 붓거나 섞는 물리적 동작에서 결합, 흩어짐, 혼동까지 나타냅니다. | fuse~녹여 결합하다 | fusion~융합 | diffuse~확산시키다 | confuse~혼란스럽게 하다

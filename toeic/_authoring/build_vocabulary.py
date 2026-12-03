@@ -6,6 +6,8 @@ from html import escape
 from pathlib import Path
 from random import Random
 
+from vocabulary_roots import AFFIX_BODY, group_roots, read_roots, root_file, root_questions, root_study
+
 
 TOEIC = Path(__file__).resolve().parents[1]
 SOURCE = Path(__file__).with_name("vocabulary_families.txt")
@@ -72,28 +74,52 @@ def english(value):
     return f'<span lang="en">{escape(value)}</span>'
 
 
-def chapter_file(number):
-    return f"chapter-{number:02}.html"
+CHAPTER_SECTIONS = {
+    "study": ("", "파생어 학습"),
+    "sentences": ("-sentences", "문장 빈칸"),
+    "phrases": ("-phrases", "결합 표현"),
+}
 
 
-def sidebar(units, chapter=None):
-    prefix = "../" if chapter else ""
-    guide_current = ' aria-current="page"' if chapter is None else ""
+def chapter_file(number, section="study"):
+    suffix, _ = CHAPTER_SECTIONS[section]
+    return f"chapter-{number:02}{suffix}.html"
+
+
+def group_file(group):
+    return "basic-roots.html" if group == "core" else f"roots-{group}.html"
+
+
+def sidebar(units, roots, chapter=None, section=None, root_slug=None):
+    prefix = "../" if chapter or root_slug else ""
+    guide_current = ' aria-current="page"' if not (chapter or root_slug or section) else ""
+    root_prefix = "" if prefix else "vocabulary/"
+    affix_current = ' aria-current="page"' if root_slug == "affixes" else ""
+    root_groups = []
+    for group, (title, members) in group_roots(roots).items():
+        group_current = ' aria-current="page"' if root_slug == f"group-{group}" else ""
+        children = ""
+        if group_current or any(root.slug == root_slug for root in members):
+            links = []
+            for root in members:
+                current = ' aria-current="page"' if root.slug == root_slug else ""
+                links.append(f'<li><a href="{root_file(root)}"{current}>{english(root.forms)}</a></li>')
+            children = f'<ul class="drill-links">{"".join(links)}</ul>'
+        root_groups.append(
+            f'<li><a href="{root_prefix}{group_file(group)}"{group_current}>{escape(title)}</a>{children}</li>'
+        )
     chapter_links = []
     for number, unit in enumerate(units, 1):
-        href = chapter_file(number) if chapter else f"vocabulary/{chapter_file(number)}"
-        current = ' aria-current="page"' if number == chapter else ""
+        href = root_prefix + chapter_file(number)
         children = ""
         if number == chapter:
-            children = (
-                '<ul class="drill-links">'
-                '<li><a href="#study">파생어 학습</a></li>'
-                '<li><a href="#quiz">문장 빈칸</a></li>'
-                '<li><a href="#phrase-quiz">결합 표현</a></li>'
-                '<li><a href="#grade">채점</a></li></ul>'
-            )
+            links = []
+            for key, (_, label) in CHAPTER_SECTIONS.items():
+                current = ' aria-current="page"' if key == section else ""
+                links.append(f'<li><a href="{chapter_file(number, key)}"{current}>{label}</a></li>')
+            children = f'<ul class="drill-links">{"".join(links)}</ul>'
         chapter_links.append(
-            f'<li><a href="{href}"{current}>{number:02} {escape(unit.title)}</a>{children}</li>'
+            f'<li><a href="{href}">{number:02} {escape(unit.title)}</a>{children}</li>'
         )
     return f"""<aside class="sidebar" aria-label="토익 어휘 교재 탐색">
 <div class="sidebar-panel" id="lesson-menu">
@@ -101,17 +127,33 @@ def sidebar(units, chapter=None):
 <button type="button" class="menu-toggle" aria-controls="lesson-navigation" aria-expanded="false">학습 메뉴 펼치기</button>
 <nav class="lesson-nav" id="lesson-navigation" aria-label="단원 및 연습">
 <a href="{prefix}vocabulary.html"{guide_current}>교재 안내</a>
-<p class="nav-label">어휘 단원</p>
+<ul>{''.join(root_groups)}</ul>
+<p class="nav-label">접두사·접미사</p>
+<ul><li><a href="{root_prefix}affixes.html"{affix_current}>접사로 단어 만들기</a></li></ul>
+<p class="nav-label">TOEIC 상황별 응용</p>
 <ul>{''.join(chapter_links)}</ul>
 <p class="nav-label">보충 학습</p>
-<ul><li><a href="{prefix}vocabulary-context.html">업무 상황별 표현과 실전 연습</a></li></ul>
+<ul><li><a href="{prefix}vocabulary-context.html"{' aria-current="page"' if section == 'supplement' else ''}>업무 상황별 표현과 실전 연습</a></li></ul>
 </nav>
 </div>
 </aside>"""
 
 
-def shell(title, description, body, units, chapter=None):
-    prefix = "../" if chapter else ""
+def shell(title, description, body, units, roots, chapter=None, section=None, root_slug=None):
+    prefix = "../" if chapter or root_slug else ""
+    practice_script = '<script src="../practice.js"></script>' if section in ("sentences", "phrases", "root") else ""
+    layout = f"""<header><nav class="wrap header-nav" aria-label="상위 메뉴">
+<a class="brand" href="{prefix}../">test-arena</a>
+<a href="{prefix}vocabulary.html">토익 어휘</a>
+</nav></header>
+<div class="wrap study-layout">
+{sidebar(units, roots, chapter, section, root_slug)}
+<main id="learning-content" tabindex="-1">
+{body}
+</main>
+</div>
+<footer class="wrap"><a href="{prefix}vocabulary.html#contents">교재 목차</a></footer>
+<script src="{prefix}study-menu.js"></script>"""
     return f"""<!doctype html>
 <html lang="ko">
 <head>
@@ -125,25 +167,20 @@ def shell(title, description, body, units, chapter=None):
 </head>
 <body>
 <a class="skip-link" href="#learning-content">학습 내용으로 건너뛰기</a>
-<header><nav class="wrap header-nav" aria-label="상위 메뉴">
-<a class="brand" href="{prefix}../">test-arena</a>
-<a href="{prefix}vocabulary.html">토익 어휘</a>
-</nav></header>
-<div class="wrap study-layout">
-{sidebar(units, chapter)}
-<main id="learning-content" tabindex="-1">
-{body}
-</main>
-</div>
-<footer class="wrap"><a href="{prefix}vocabulary.html#contents">교재 목차</a></footer>
-<script src="{prefix}study-menu.js"></script>
-{'<script src="../practice.js"></script>' if chapter else ''}
+{layout}
+{practice_script}
 </body>
 </html>
 """
 
 
-def index_page(units):
+def index_page(units, roots):
+    root_groups = []
+    for group, (title, members) in group_roots(roots).items():
+        root_groups.append(
+            f'<li id="roots-{group}"><a href="vocabulary/{group_file(group)}">{escape(title)}</a>'
+            f' · 어근 {len(members)}개</li>'
+        )
     unit_links = []
     for number, unit in enumerate(units, 1):
         families = " · ".join(english(family.head) for family in unit.families)
@@ -155,9 +192,15 @@ def index_page(units):
         )
     return shell(
         "TOEIC Vocabulary",
-        "TOEIC 업무 어휘를 파생어군과 품사, 결합 표현, 문맥으로 익히는 12개 단원 교재.",
+        "주요 어근의 기본 뜻과 의미 변화, 접두사와 접미사, TOEIC 어휘 응용을 함께 학습하는 교재.",
         f"""<h1>TOEIC Vocabulary</h1>
-<p>기본형 하나에서 시작해 파생어의 품사와 뜻을 비교하세요. 12개 단원에서 120개 어휘군을 다룹니다. 결합 표현 360개와 문장 예문 360개를 읽고, 문장 빈칸 360문항과 결합 표현 120문항을 풀 수 있습니다.</p>
+<p><span lang="en">port</span>가 ‘나르다’라면, <span lang="en">import</span>는 안으로, <span lang="en">export</span>는 밖으로 나르는 뜻에서 출발합니다. 주요 어근 {len(roots)}개와 단어 예시 {sum(len(root.entries) for root in roots)}개를 통해 의미가 어떻게 갈라지는지 살펴보고, 접두사와 접미사가 하는 일을 익힙니다.</p>
+<section aria-labelledby="contents">
+<h2 id="contents">어근 목차</h2>
+<p>어근을 선택하면 기본 뜻, 관련 단어, 확인 문제가 한 페이지에 나옵니다. 고전 어근과 그리스어 결합형, 현대 영어에서 파생어와 합성어를 만드는 기본형을 묶어 비교합니다.</p>
+<ul>{chr(10).join(root_groups)}</ul>
+<p><a href="vocabulary/affixes.html">접사로 단어 만들기</a>에서 <span lang="en">-ment</span>를 비롯한 주요 접미사와 접두사를 비교하세요.</p>
+</section>
 <section aria-labelledby="how-to">
 <h2 id="how-to">파생어를 고르는 순서</h2>
 <ol class="step-list">
@@ -187,14 +230,16 @@ def index_page(units):
 <dd><span lang="en">refund the fee</span>에서 <span lang="en">refund</span>는 동사이고, <span lang="en">issue a refund</span>에서는 명사입니다. 같은 철자라도 관사나 목적어 같은 주변 단서로 구분합니다.</dd>
 </dl>
 </section>
-<section aria-labelledby="contents">
-<h2 id="contents">단원 목차</h2>
+<section aria-labelledby="application">
+<h2 id="application">TOEIC 상황별 응용</h2>
+<p>배운 원리를 업무 문장에서 적용합니다. 12개 단원에서 120개 어휘군과 문장 빈칸·결합 표현 문제 480개를 복습할 수 있습니다.</p>
 <ul>
 {chr(10).join(unit_links)}
 </ul>
 </section>
 <p><a href="vocabulary-context.html">보충 강의 · 업무 상황별 표현과 실전 연습</a></p>""",
         units,
+        roots,
     )
 
 
@@ -278,25 +323,21 @@ def question_html(unit, family, target, number, slot, phrase_blank=None):
 </fieldset>"""
 
 
-def chapter_page(units, number):
-    unit = units[number - 1]
-    family_links = []
-    lessons = []
-    pairs = []
-    for i, family in enumerate(unit.families, 1):
-        family_links.append(f'<li><a href="#family-{i}">{english(family.head)}</a></li>')
-        lessons.append(lesson_card(family, i))
-        pairs.extend((family, word) for word in family.words)
+def sentence_questions(unit, number):
+    pairs = [(family, word) for family in unit.families for word in family.words]
     rng = Random(number)
     rng.shuffle(pairs)
     slots = [i % 4 for i in range(len(pairs))]
     rng.shuffle(slots)
-    questions = [
+    return [
         question_html(unit, family, word, i, slot)
         for i, ((family, word), slot) in enumerate(zip(pairs, slots), 1)
     ]
-    phrase_questions = []
-    for i, family in enumerate(unit.families):
+
+
+def phrase_questions(unit, number):
+    questions = []
+    for i, family in enumerate(unit.families, 1):
         candidates = []
         for word in family.words:
             pattern = rf"(?<![\w-]){re.escape(word.spelling)}(?![\w-])"
@@ -305,51 +346,151 @@ def chapter_page(units, number):
                 candidates.append((word, blank))
         if not candidates:
             raise ValueError(f"No phrase question for {family.head}")
-        word, blank = candidates[(i + number) % len(candidates)]
-        phrase_questions.append(question_html(unit, family, word, 31 + i, (i + number) % 4, blank))
-    navigation = ['<li><a href="../vocabulary.html#contents">전체 단원 목차</a></li>']
-    if number > 1:
-        navigation.insert(0, f'<li><a href="{chapter_file(number - 1)}">이전 단원</a></li>')
-    if number < len(units):
-        navigation.append(f'<li><a href="{chapter_file(number + 1)}">다음 단원</a></li>')
-    return shell(
-        f"{number:02} {unit.title} · TOEIC Vocabulary",
-        unit.guide,
-        f"""<h1>{escape(unit.title)}</h1>
-<p class="rule">{escape(unit.guide)}</p>
-<p class="unit-links"><a href="#study">파생어 학습</a><a href="#quiz">문장 빈칸 30문항</a><a href="#phrase-quiz">결합 표현 10문항</a><a href="#grade">채점으로 이동</a></p>
+        offset = i - 1 + number
+        word, blank = candidates[offset % len(candidates)]
+        questions.append(question_html(unit, family, word, i, offset % 4, blank))
+    return questions
+
+
+def study_body(unit):
+    family_links = []
+    lessons = []
+    for i, family in enumerate(unit.families, 1):
+        family_links.append(f'<li><a href="#family-{i}">{english(family.head)}</a></li>')
+        lessons.append(lesson_card(family, i))
+    return f"""<p class="rule">{escape(unit.guide)}</p>
 <section aria-labelledby="study">
 <h2 id="study">파생어 학습</h2>
 <nav aria-label="어휘군"><ul>{''.join(family_links)}</ul></nav>
 {chr(10).join(lessons)}
-</section>
-<section aria-labelledby="quiz">
-<h2 id="quiz">문장 빈칸 30문항</h2>
-<p>학습 예문을 빈칸으로 바꿔 다시 풀어 봅니다. 품사를 정한 뒤 문맥과 결합 표현으로 답을 고르세요.</p>
+</section>"""
+
+
+def practice_body(label, questions, instructions, key="practice"):
+    grade_id = ' id="grade"' if key == "practice" else ""
+    score_id = ' id="score"' if key == "practice" else ""
+    return f"""<section aria-labelledby="{key}-title" id="{key}-questions">
+<h2 id="{key}-title">{label} {len(questions)}문항</h2>
+<p>{instructions}</p>
 <noscript><p>온라인 채점과 해설을 보려면 JavaScript를 켜 주세요.</p></noscript>
-<form id="practice">
+<form id="{key}" data-practice>
 {chr(10).join(questions)}
-<h3 id="phrase-quiz">결합 표현 10문항</h3>
-<p>한국어 뜻과 품사에 맞춰 영어 표현을 완성하세요.</p>
-{chr(10).join(phrase_questions)}
-<button type="submit" id="grade">채점하고 해설 보기</button>
+<button type="submit"{grade_id}>채점하고 해설 보기</button>
 <button type="reset">다시 풀기</button>
-<p id="score" role="status" tabindex="-1"></p>
+<p{score_id} role="status" tabindex="-1"></p>
 </form>
-</section>
+</section>"""
+
+
+def chapter_page(units, roots, number, section, body):
+    unit = units[number - 1]
+    _, label = CHAPTER_SECTIONS[section]
+    navigation = [
+        f'<li><a href="{chapter_file(number, key)}">{name}</a></li>'
+        for key, (_, name) in CHAPTER_SECTIONS.items()
+        if key != section
+    ]
+    if number < len(units):
+        navigation.append(f'<li><a href="{chapter_file(number + 1)}">다음 단원</a></li>')
+    return shell(
+        f"{number:02} {unit.title} · {label} · TOEIC Vocabulary",
+        unit.guide,
+        f"""<h1>{escape(unit.title)}</h1>
+{body}
 <nav aria-label="단원 이동"><ul>{''.join(navigation)}</ul></nav>""",
         units,
+        roots,
         chapter=number,
+        section=section,
     )
+
+
+def root_practice(root):
+    return practice_body(
+        "확인 문제", root_questions(root),
+        "문장 빈칸은 문맥으로 판단하고, 의미 구별과 어휘 대비는 같은 어근에서 뜻이 어떻게 갈라지는지 확인하세요."
+        if any(entry.prompt for entry in root.entries)
+        else "같은 어근에 속한 단어의 뜻을 구별하고, 두 단어를 짝지어 비교하세요.",
+        key=f"practice-{root.slug}",
+    )
+
+
+def root_group_page(units, roots, group, title, members):
+    links = "".join(
+        f'<li id="{root.slug}"><a href="{root_file(root)}">{english(root.forms)}</a>'
+        f' · {escape(root.meaning)}</li>'
+        for root in members
+    )
+    return shell(
+        title, f"{title}에 속한 어근 {len(members)}개를 학습합니다.",
+        f'<h1>{escape(title)}</h1><p><a href="../vocabulary.html#contents">전체 어근 목차</a></p>'
+        f'<ul>{links}</ul>',
+        units, roots, root_slug=f"group-{group}",
+    )
+
+
+def previous_root_url(target):
+    return f"""<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>어근 학습 페이지 이동</title>
+<meta http-equiv="refresh" content="0; url={escape(target)}">
+<p><a href="{escape(target)}">어근 학습으로 이동</a></p>
+</html>
+"""
 
 
 def main():
     units = read_units()
-    pages = [chapter_page(units, number) for number in range(1, len(units) + 1)]
+    roots = read_roots()
+    pages = {}
+    for number, unit in enumerate(units, 1):
+        sections = {
+            "study": study_body(unit),
+            "sentences": practice_body(
+                "문장 빈칸", sentence_questions(unit, number),
+                "품사를 정한 뒤 문맥과 결합 표현을 보고 빈칸에 들어갈 단어를 고르세요.",
+            ),
+            "phrases": practice_body(
+                "결합 표현", phrase_questions(unit, number),
+                "한국어 뜻과 품사에 맞춰 영어 표현을 완성하세요.",
+            ),
+        }
+        for section, body in sections.items():
+            pages[chapter_file(number, section)] = chapter_page(units, roots, number, section, body)
+    for group, (title, members) in group_roots(roots).items():
+        pages[group_file(group)] = root_group_page(units, roots, group, title, members)
+    for root in roots:
+        title = f"{root.forms} · {root.meaning}"
+        heading = f"<h1>{english(root.forms)} · {escape(root.meaning)}</h1>"
+        question_target = f"#practice-{root.slug}-questions"
+        jump = (
+            f'<p><a href="{group_file(root.group)}#{root.slug}">{escape(root.group_title)} 목록</a> · '
+            f'<a href="{question_target}">확인 문제</a></p>'
+        )
+        pages[root_file(root)] = shell(
+            title, root.note or f"{root.forms} 계열의 단어와 확인 문제를 학습합니다.",
+            heading + jump + root_study(root) + root_practice(root),
+            units, roots, section="root", root_slug=root.slug,
+        )
+        destination = root_file(root) + question_target
+        pages[f"root-{root.slug}-practice.html"] = previous_root_url(destination)
+    pages["affixes.html"] = shell(
+        "접사로 단어 만들기", "영어의 주요 접두사와 접미사를 익힙니다.",
+        "<h1>접사로 단어 만들기</h1>" + AFFIX_BODY, units, roots, root_slug="affixes",
+    )
     OUTPUT.mkdir(exist_ok=True)
-    for number, page in enumerate(pages, 1):
-        (OUTPUT / chapter_file(number)).write_text(page, encoding="utf-8", newline="\n")
-    (TOEIC / "vocabulary.html").write_text(index_page(units), encoding="utf-8", newline="\n")
+    for filename, page in pages.items():
+        (OUTPUT / filename).write_text(page, encoding="utf-8", newline="\n")
+    (TOEIC / "vocabulary.html").write_text(index_page(units, roots), encoding="utf-8", newline="\n")
+    supplement = TOEIC / "vocabulary-context.html"
+    context = supplement.read_text(encoding="utf-8")
+    context = re.sub(
+        r'<aside class="sidebar".*?</aside>',
+        lambda _: sidebar(units, roots, section="supplement"),
+        context, count=1, flags=re.S,
+    )
+    supplement.write_text(context, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

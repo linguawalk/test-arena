@@ -1,0 +1,113 @@
+# @ 파일 식별자 | 어근 | 기본 뜻 | 어원·학습 포인트 | 어원 사전 표제어
+# 단어 | 품사 | 형태 분석 | 의미 전개 | 현대 뜻 | 결합 표현 | 연습 문장
+@ port | port | 나르다 | 라틴어 portare의 ‘나르다’가 공통점입니다. 방향은 접두사가 정하고, 나르는 대상은 물건에서 정보까지 넓어집니다. | transport
+import | 동사 | im- + port | 안으로 들여 나르다 → 외국 물품을 국내로 들이다 | 수입하다 | import raw materials | The factory must _____ a rare metal because no domestic supplier stocks it.
+export | 동사 | ex- + port | 밖으로 내보내다 → 상품을 해외에 팔다 | 수출하다 | export goods overseas | The firm plans to _____ its locally made tea to Canada.
+transport | 동사 | trans- + port | 가로질러 나르다 → 한 장소에서 다른 장소로 옮기다 | 운송하다 | transport cargo by rail | The carrier will _____ the containers from the port to the inland depot.
+portable | 형용사 | port + -able | 나를 수 있다 → 쉽게 들고 다닐 수 있다 | 휴대용의 | a portable scanner | Staff use a _____ scanner that fits inside a small bag.
+report | 동사 | re- + port | 소식을 되가져오다 → 사실을 알리다 | 보고하다 | report a fault | Please _____ any equipment fault to the safety officer.
+
+@ scrib | scrib / script | 쓰다 | 라틴어 scribere ‘쓰다’의 계열입니다. scrib 계열과 분사 어간 script 계열을 함께 보면 describe와 description처럼 철자가 달라지는 짝을 알아보기 쉽습니다. | script
+describe | 동사 | de- + scrib | 글이나 말로 그려 보이다 → 특징을 설명하다 | 묘사하다 | describe a procedure | Please _____ what the damaged package looked like when it arrived.
+description | 명사 | de- + script + -ion | describe의 명사 짝 → 글이나 말로 설명한 내용 | 설명, 묘사 | a job description | The posting includes a detailed _____ of the duties.
+subscribe | 동사 | sub- + scrib | 아래에 서명하다 → 이름을 등록하다 → 정기적으로 받아 보다 | 구독하다 | subscribe to a newsletter | Readers can _____ to the magazine for a year.
+prescribe | 동사 | pre- + scrib | 미리 글로 정하다 → 정해진 지침이나 처방을 내리다 | 처방하다, 규정하다 | prescribe a treatment | Only a licensed physician may _____ this medication.
+transcript | 명사 | trans- + script | 다른 형태로 옮겨 쓴 결과 → 말이나 기록을 옮겨 적은 문서 | 녹취록, 성적 증명서 | a transcript of the interview | The editor checked the written _____ against the interview recording.
+
+@ spect | spect / spic | 보다 | 라틴어 specere ‘보다’의 계열입니다. 살피는 방향이 달라지면서 검사, 되돌아보기, 전망을 뜻하게 됩니다. | inspect
+inspect | 동사 | in- + spect | 안을 살피다 → 상태나 기준을 자세히 확인하다 | 검사하다 | inspect the premises | An engineer will _____ the boiler for signs of corrosion.
+inspection | 명사 | in- + spect + -ion | inspect의 명사형 → 살펴 확인하는 절차 | 검사 | pass a safety inspection | The lift passed its annual safety _____ yesterday.
+spectator | 명사 | spect + -ator | 보는 사람 → 경기를 지켜보는 사람 | 관중 | a spectator at the match | One _____ in the stands caught the ball and handed it back.
+retrospective | 형용사 | retro- + spect + -ive | 뒤로 돌려 보다 → 지난 일들을 돌아보다 | 회고하는 | a retrospective review | The museum held a _____ exhibition covering the artist’s entire career.
+prospect | 명사 | pro- + spect | 앞을 내다보다 → 앞으로 실현될 가능성 | 전망, 가능성 | the prospect of expansion | The _____ of opening a second branch became more realistic after sales rose.
+
+@ dict | dict | 말하다 | 라틴어 dicere ‘말하다’에서 온 dict 형태는 말이 향하는 대상에 따라 예측, 지시, 반박을 나타냅니다. | dictate
+predict | 동사 | pre- + dict | 미리 말하다 → 앞으로 일어날 일을 예상하다 | 예측하다 | predict demand | Analysts use past sales to _____ how many units customers will buy.
+prediction | 명사 | pre- + dict + -ion | predict의 명사형 → 미리 말해 둔 결과 | 예측 | make a prediction | Her _____ about next quarter’s sales turned out to be accurate.
+dictate | 동사 | dict + -ate | 말로 불러 주다 → 그대로 적게 하거나 세부를 정해 주다 | 받아쓰게 하다, 좌우하다 | dictate a letter | The manager will _____ a letter for her assistant to type.
+contradict | 동사 | contra- + dict | 반대 방향으로 말하다 → 앞의 주장과 어긋나다 | 반박하다, 모순되다 | contradict a statement | The timestamps _____ his claim that the door was locked at six.
+dictation | 명사 | dictate → dictation | dictate의 명사형 → 불러 주는 말을 적는 활동 | 받아쓰기, 구술 | take dictation | The assistant took _____ while the lawyer read the letter aloud.
+
+@ mit | mit / miss | 보내다, 가게 하다 | 라틴어 mittere ‘보내다’에서 온 계열입니다. 동사에서 mit, 관련 명사에서 miss가 나타나는 짝이 많습니다. | transmit
+submit | 동사 | sub- + mit | 권한 있는 사람에게 넘기다 → 검토를 받도록 내다 | 제출하다 | submit an application | Applicants must _____ their completed forms by noon.
+submission | 명사 | sub- + miss + -ion | submit의 명사 짝 → 제출 행위나 제출물 | 제출, 제출물 | a deadline for submission | Late _____ of the form may delay approval.
+transmit | 동사 | trans- + mit | 건너편으로 보내다 → 신호나 데이터를 전달하다 | 전송하다 | transmit a signal | The antenna can _____ the signal to a station across the valley.
+permission | 명사 | per- + miss + -ion | permit의 명사 짝 → 어떤 행동을 하게 해 주는 승인 | 허가 | obtain permission | We need written _____ before using anyone’s photograph.
+omit | 동사 | o- + mit | 보내 버리다, 놓아주다 → 포함하지 않다 | 생략하다 | omit an optional field | You may _____ this field if you have no middle name.
+
+@ tract | tract | 끌다 | 라틴어 trahere ‘끌다’와 그 분사 계열 tract-를 연결합니다. 물리적으로 끌어내는 의미에서 주의나 관심을 끄는 의미로도 확장됩니다. | extract
+attract | 동사 | at- + tract | 자기 쪽으로 끌다 → 사람이나 관심을 끌다 | 끌어들이다 | attract visitors | The free exhibition is expected to _____ visitors from nearby towns.
+extract | 동사 | ex- + tract | 밖으로 끌어내다 → 필요한 물질이나 정보를 빼내다 | 추출하다 | extract data from a report | Use the tool to _____ text from the scanned receipt.
+distract | 동사 | dis- + tract | 주의를 다른 곳으로 끌다 → 집중을 방해하다 | 산만하게 하다 | distract someone from work | The constant construction noise may _____ employees during calls.
+retract | 동사 | re- + tract | 뒤로 당기다 → 발언이나 보도를 거두다 | 철회하다, 집어넣다 | retract a statement | The newspaper agreed to _____ its claim after discovering the error.
+contraction | 명사 | con- + tract + -ion | 함께 끌어 모으다 → 규모가 줄어든 상태 | 수축, 위축 | an economic contraction | Falling output and employment signaled an economic _____.
+
+@ ject | ject | 던지다 | 라틴어 iacere ‘던지다’에서 이어진 형태입니다. 던지는 방향에서 거부, 주입, 투사와 같은 뜻이 발달했습니다. | eject
+reject | 동사 | re- + ject | 뒤로 던져 돌려보내다 → 받아들이지 않다 | 거절하다 | reject a proposal | The committee voted to _____ the proposal because it exceeded the budget.
+inject | 동사 | in- + ject | 안으로 던져 넣다 → 액체나 자금을 주입하다 | 주입하다 | inject capital into a business | The firm will _____ new capital into its struggling division.
+eject | 동사 | e- + ject | 밖으로 던져 내다 → 물체를 기기 밖으로 나오게 하다 | 배출하다 | eject a disc | Press the button to _____ the disc from the player.
+project | 동사 | pro- + ject | 앞으로 던지다 → 미래 수치를 내다보거나 화면에 영상을 비추다 | 예상하다, 투사하다 | project future revenue | The finance team will _____ next year’s revenue using three scenarios.
+projection | 명사 | pro- + ject + -ion | project의 명사형 → 예상 수치나 투사된 영상 | 전망치, 투사 | a sales projection | The latest _____ puts next year’s sales at two million dollars.
+
+@ duc | duc / duct | 이끌다 | 라틴어 ducere ‘이끌다’와 분사 계열 duct-를 함께 익힙니다. 누가 무엇을 어디로 이끄는지가 단어마다 다릅니다. | conduct
+conduct | 동사 | con- + duct | 이끌어 진행하다 → 조사나 활동을 수행하다 | 수행하다 | conduct a survey | The research team will _____ interviews with sixty volunteers.
+introduce | 동사 | intro- + duc | 안으로 이끌다 → 사람을 소개하거나 새로운 것을 들이다 | 도입하다, 소개하다 | introduce a new policy | The company will _____ a flexible work policy in April.
+reduce | 동사 | re- + duc | 뒤로 이끌다 → 양이나 강도를 줄이다 | 줄이다 | reduce operating costs | Better insulation should _____ the amount of energy the office uses.
+produce | 동사 | pro- + duc | 앞으로 이끌어 내다 → 물건이나 결과를 만들어 내다 | 생산하다 | produce components | The new factory can _____ twice as many batteries as the old one.
+production | 명사 | pro- + duct + -ion | produce의 명사 짝 → 만들어 내는 과정이나 양 | 생산 | increase production | The factory resumed _____ after repairing the equipment.
+
+@ fer | fer / lat | 나르다, 가져가다 | 라틴어 ferre ‘나르다’와 형태가 크게 다른 분사 계열 lat-에 주목하세요. fer와 lat의 관계는 현대 영어에서 그대로 적용할 수 있는 철자 규칙이 아닙니다. | translate
+transfer | 동사 | trans- + fer | 건너편으로 나르다 → 계좌, 장소, 소속을 옮기다 | 이전하다, 이체하다 | transfer money between accounts | Use the app to _____ money from savings to checking.
+refer | 동사 | re- + fer | 되돌려 보내다 또는 돌려 향하게 하다 → 다른 출처를 보거나 전문가에게 보내다 | 참조하다, 의뢰하다 | refer to the manual | Please _____ to page eight if you need installation instructions.
+defer | 동사 | de- + fer | 뒤로 미루다 → 결정이나 지급을 나중으로 옮기다 | 미루다 | defer payment until July | The board agreed to _____ the vote until all members could attend.
+prefer | 동사 | pre- + fer | 앞에 가져다 두다 → 다른 것보다 우선하여 선택하다 | 선호하다 | prefer email to regular mail | Most survey respondents _____ emailed receipts to paper receipts.
+translate | 동사 | trans- + lat | 다른 쪽으로 옮기다 → 내용을 다른 언어로 옮기다 | 번역하다 | translate a contract into English | We asked a specialist to _____ the Japanese manual into English.
+
+@ ced | ced / ceed / cess | 가다, 물러나다 | 라틴어 cedere ‘가다, 물러나다, 양보하다’ 계열입니다. 앞·밖·뒤로 가는 이미지가 순서, 한도, 물러남으로 발전합니다. | cede
+precede | 동사 | pre- + cede | 앞서 가다 → 시간이나 순서에서 먼저 오다 | 앞서다 | precede the main event | A short introduction will _____ the keynote speech.
+proceed | 동사 | pro- + ceed | 앞으로 가다 → 일을 계속하거나 지정된 곳으로 가다 | 진행하다, 나아가다 | proceed with a plan | Once the permit is approved, we can _____ with construction.
+exceed | 동사 | ex- + ceed | 경계 밖으로 가다 → 정해진 수치나 한도를 넘다 | 초과하다 | exceed the limit | Individual bags must not _____ twenty kilograms.
+recede | 동사 | re- + cede | 뒤로 물러나다 → 물이나 위험이 줄어들다 | 물러나다, 잦아들다 | floodwaters recede | The road can reopen only after the floodwaters _____.
+concession | 명사 | con- + cess + -ion | 물러서서 내주다 → 합의에서 한쪽이 양보한 조건 | 양보 | make a concession | The union accepted more flexible hours as a _____ in the negotiations.
+
+@ struct | struct | 쌓다, 짓다 | 라틴어 struere ‘쌓다, 배열하다’의 분사 계열입니다. 구조물을 세우는 뜻에서, 절차를 알려 주거나 조직을 다시 짜는 뜻으로 넓어집니다. | structure
+construct | 동사 | con- + struct | 함께 쌓아 올리다 → 건물이나 구조를 짓다 | 건설하다 | construct a warehouse | The contractor will _____ a footbridge over the canal.
+construction | 명사 | con- + struct + -ion | construct의 명사형 → 짓는 과정이나 건설 사업 | 건설, 공사 | begin construction | Road _____ will continue through the end of June.
+structure | 명사 | struct + -ure | 쌓아 놓은 결과 → 부분들이 짜인 방식이나 구조물 | 구조 | an organizational structure | The chart shows the reporting _____ of each department.
+restructure | 동사 | re- + structure | re-가 다시라는 뜻을 더함 → 기존 구조를 다시 짜다 | 구조를 개편하다 | restructure a department | The firm plans to _____ the sales division into three regional teams.
+instruction | 명사 | in- + struct + -ion | instruct 계열 → 절차나 행동을 알려 주는 지시 | 지침, 지시 | follow an instruction | The final _____ tells users to unplug the device before cleaning it.
+
+@ form | form | 모양을 주다 | 라틴어 forma ‘모양, 형태’ 계열입니다. 겉모양에서 조직의 방식, 변화, 규칙에 맞추는 행동까지 뜻이 넓어집니다. | form
+form | 동사 | form | 형태를 주다 → 여러 사람이나 요소를 하나로 묶어 구성하다 | 형성하다, 구성하다 | form a committee | The board will _____ a committee to review the bids.
+formal | 형용사 | form + -al | 정해진 형식과 관련됨 → 공식 절차에 따른 | 공식적인 | a formal request | Please send a _____ request on company letterhead.
+formation | 명사 | form + -ation | form 계열의 과정 명사 → 조직이나 형태가 생김 | 형성, 구성 | the formation of a committee | The council announced the _____ of a new advisory group.
+transform | 동사 | trans- + form | 형태를 가로질러 바꾸다 → 성질이나 쓰임을 크게 바꾸다 | 바꾸다, 변형하다 | transform a space | The renovation will _____ the empty warehouse into a library.
+conform | 동사 | con- + form | 같은 형태에 맞추다 → 규격이나 기준을 따르다 | 부합하다, 따르다 | conform to standards | All electrical components must _____ to the latest safety standards.
+
+@ pos | pos / posit | 놓다, 두다 | 라틴어 ponere ‘놓다’와 분사 계열 posit-를 연결합니다. 무엇을 함께 두는지, 앞에 두는지, 밖에 두는지에 따라 뜻이 갈립니다. | position
+compose | 동사 | com- + pose | 함께 놓다 → 요소를 모아 글이나 음악을 만들다 | 작성하다, 작곡하다 | compose a message | The director will _____ a short message to thank the volunteers.
+composition | 명사 | com- + posit + -ion | compose 계열 명사 → 구성 요소가 짜인 방식 | 구성, 조성 | the composition of a material | The test revealed a change in the chemical _____ of the alloy.
+propose | 동사 | pro- + pose | 앞에 놓다 → 검토할 의견을 내놓다 | 제안하다 | propose an alternative | The planner will _____ a cheaper route at tomorrow’s meeting.
+expose | 동사 | ex- + pose | 밖에 놓다 → 가려져 있던 것을 드러내거나 영향에 놓이게 하다 | 노출하다, 드러내다 | expose materials to sunlight | Do not _____ the samples to direct sunlight.
+position | 명사 | posit + -ion | 놓여 있는 곳 → 위치 또는 맡고 있는 직책 | 위치, 직책 | apply for a position | The advert lists one vacant _____ in the accounting department.
+
+@ vis | vid / vis | 보다 | 라틴어 videre ‘보다’와 분사 계열 vis-를 묶습니다. 볼 수 있는 상태에서 다시 확인하기, 미리 내다보기로 뜻이 확장됩니다. | vision
+visible | 형용사 | vis + -ible | 볼 수 있다 → 눈에 보인다 | 눈에 보이는 | visible from the entrance | The sign is clearly _____ from the street.
+visibility | 명사 | visible → visibility | visible의 성질 명사 → 잘 보이는 정도 | 가시성, 시야 | poor visibility | Thick fog reduced _____ on the runway.
+revise | 동사 | re- + vis | 다시 보다 → 검토 후 내용을 고치다 | 수정하다 | revise a draft | The editor will _____ the draft after receiving feedback.
+revision | 명사 | re- + vis + -ion | revise의 명사형 → 수정 작업이나 수정본 | 수정, 개정 | a revision to the policy | The board approved a _____ that changed the return period.
+provision | 명사 | pro- + vis + -ion | 앞을 내다보고 준비하다 → 필요한 것을 공급하거나 적용할 조건을 정한 조항 | 제공, 조항 | a provision in the contract | A _____ in the lease allows tenants to renew for another year.
+
+@ press | press | 누르다 | 라틴어 premere ‘누르다’의 분사 계열 press-입니다. 누르는 방향이 압축, 표현, 인상을 가르는 단서가 됩니다. | press
+compress | 동사 | com- + press | 함께 눌러 모으다 → 부피나 파일 크기를 줄이다 | 압축하다 | compress a file | Please _____ these images before attaching them to the email.
+compression | 명사 | com- + press + -ion | compress의 명사형 → 압축하는 과정이나 효과 | 압축 | image compression | The software uses image _____ to reduce storage needs.
+express | 동사 | ex- + press | 밖으로 눌러 내다 → 속에 있는 생각이나 감정을 말이나 글로 드러내다 | 표현하다 | express concern | Staff used the survey to _____ their concerns about the schedule.
+impress | 동사 | im- + press | 안으로 눌러 자국을 남기다 → 마음에 강한 인상을 주다 | 깊은 인상을 주다 | impress an audience | The presenter hopes to _____ the judges with a working prototype.
+pressure | 명사 | press + -ure | 누르는 힘 → 물리적 압력이나 심리적 부담 | 압력, 압박 | work under pressure | The team remained calm despite the _____ of a tight deadline.
+
+@ tend | tend / tens / tent | 뻗다, 당기다 | 라틴어 tendere ‘뻗다, 팽팽하게 하다’에서 온 계열입니다. 길이와 시간뿐 아니라 마음을 향하게 하는 뜻에도 쓰입니다. | extend
+extend | 동사 | ex- + tend | 밖으로 뻗다 → 범위나 기한을 늘리다 | 연장하다, 넓히다 | extend a deadline | The coordinator agreed to _____ the submission deadline by two days.
+extension | 명사 | ex- + tens + -ion | extend의 명사 짝 → 늘어난 기간이나 부분 | 연장, 확장 | request an extension | We requested a one-week _____ on the project deadline.
+intend | 동사 | in- + tend | 마음을 어떤 목표에 뻗다 → 앞으로 할 일을 계획하다 | 의도하다 | intend to apply | We _____ to open two branches next year.
+intention | 명사 | in- + tent + -ion | intend의 명사 짝 → 앞으로 할 의도나 계획 | 의도 | state your intention | She stated her _____ to resign at the end of June.
+tension | 명사 | tens + -ion | 팽팽하게 당겨진 상태 → 힘이나 긴장 | 장력, 긴장 | ease tension | The mediator helped ease _____ between the two teams.

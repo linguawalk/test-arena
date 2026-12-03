@@ -4,6 +4,32 @@ main { margin: 0; padding: 0; }
 .lesson-nav ul { display: block; }
 .lesson-nav .drill-links { padding-left: .35rem; }
 
+.root-word h3 {
+  margin-bottom: .35rem;
+}
+
+.root-word p {
+  margin-block: .35rem;
+}
+
+.root-question {
+  margin-block: 1.4rem;
+  padding: .75rem 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+
+.root-question legend {
+  padding: 0;
+}
+
+.root-question .feedback {
+  margin-top: .85rem;
+  background: white;
+}
+
 .vocab-forms {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

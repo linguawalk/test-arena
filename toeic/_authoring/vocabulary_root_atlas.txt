@@ -1,0 +1,326 @@
+# @ 그룹 식별자 | 그룹 이름
+# 식별자 | 어근 표기 | 기본 뜻 | 단어~뜻 (최소 네 항목)
+@ classical-actions | 고전 어근 · 동작
+bol | bol / ball | 던지다 | ballistic~탄도의 | ballistics~탄도학 | hyperbole~과장법 | parabola~포물선 | symbol~상징 | parabolic~포물선의
+ced-cut | cid / cis / cide | 자르다, 죽이다 | incision~절개 | excise~잘라 내다 | precise~정확한 | concise~간결한~Keep the executive summary _____ so that readers can grasp the findings quickly. | decision~결정 | circumcise~포피를 절제하다 | pesticide~해충 방제제 | homicide~살인
+caust | caust / caut | 태우다 | caustic~부식성의, 신랄한 | cauterize~소작하다 | cautery~소작 기구, 소작술 | encaustic~밀랍을 녹여 그린 | holocaust~대량 학살 | cauterization~소작 처리
+cern | cern / cret | 가르다, 구별하다 | discern~분별하다 | discernment~분별력 | discrete~분리된, 별개의 | discreet~신중한 | discriminate~구별하다, 차별하다 | discernible~식별 가능한
+cla | claim / clam | 외치다 | proclaim~공표하다 | acclaim~갈채, 칭송~The documentary won critical _____ for its detailed interviews. | exclaim~외치다 | declaim~힘주어 낭독하다 | clamor~아우성 | exclamation~감탄, 외침
+clin | clin | 기울이다 | incline~기울다 | decline~감소하다, 거절하다 | recline~뒤로 기대다~Please do not _____ your seat while meals are being served. | inclination~기울기, 성향 | recliner~등받이 조절 의자 | declination~편각, 기울어짐
+copi | copi | 풍부함, 복제 | copious~풍부한 | copy~복사하다, 복사본 | copier~복사기 | copyright~저작권 | cornucopia~풍요의 뿔, 풍부함 | copyist~필사자
+crep | crep | 소리 나다, 갈라지는 소리를 내다 | crepitate~딱딱 소리가 나다 | crepitation~딱딱거리는 소리 | crepitus~마찰음, 염발음 | decrepit~노쇠한, 낡은 | decrepitude~노쇠 | crepitant~딱딱거리는
+cub | cub / cumb | 눕다 | recumbent~기대 누운 | incumbent~현직의~The _____ mayor is running for another term. | succumb~굴복하다 | incubate~부화시키다, 배양하다 | incubator~부화기, 보육기 | incubation~배양, 잠복기
+cuss | cut / cuss | 흔들다, 치다 | percussion~타악, 타진 | concussion~뇌진탕 | percussive~타격을 주는 | repercussion~파급 효과 | percussionist~타악기 연주자 | concussive~강한 충격을 주는
+erg | erg / urg | 일, 작용 | energy~에너지 | synergy~상승 작용 | ergonomics~인간공학 | metallurgy~금속 공학 | energetic~활기찬 | ergometer~운동량 측정 기기
+flig | flig / flict | 치다, 부딪치다 | conflict~충돌, 갈등 | afflict~괴롭히다 | inflict~피해를 가하다 | affliction~고통 | infliction~가하기, 부과 | conflicted~마음이 상충하는
+fod | fod / foss | 파다 | fossil~화석 | fossilize~화석화하다 | fossorial~땅을 파는 습성의 | fossa~움푹한 곳 | fossiliferous~화석을 함유한 | fossilization~화석화
+fric | fric / frict | 문지르다 | friction~마찰 | frictional~마찰의 | frictionless~마찰이 없는 | fricative~마찰음 | dentifrice~치약, 치분 | frication~마찰음의 생성
+fung | fung / funct | 수행하다 | function~기능, 작동하다 | functional~기능의 | dysfunction~기능 장애 | defunct~없어진, 기능을 멈춘~The archive preserves records of a _____ railway company that ceased operating in 1974. | fungible~대체 가능한 | functionary~관리, 관료
+ger | ger / gest | 지다, 옮기다 | gesture~몸짓 | gestation~임신 기간, 형성 기간 | ingest~섭취하다 | digest~소화하다, 요약 | suggest~제안하다 | congestion~혼잡, 정체~The new bus route was introduced to reduce traffic _____ near the station.
+gnath | gnath | 턱 | gnathic~턱의 | prognathism~턱 돌출 | retrognathia~턱이 뒤로 물러난 상태 | orthognathic~턱을 바로잡는 | micrognathia~소악증 | gnathology~턱 기능에 관한 연구
+
+@ classical-relations | 고전 어근 · 관계와 변화
+jug | jug / jung / junct | 멍에, 잇다 | junction~교차점~Turn right at the _____ where the two roads meet. | conjunction~접속사, 결합 | subjugate~복종시키다 | conjugate~동사를 활용하다, 결합하다 | conjunctive~결합하는 | disjunction~분리, 논리합
+labor | labor | 일하다 | labor~노동 | elaborate~정교한, 상세히 설명하다 | collaborate~협력하다~The two universities will _____ on a joint study of commuting patterns. | laborious~수고가 많이 드는 | collaboration~협업 | laboratory~실험실
+lap | laps | 미끄러지다, 지나가다 | lapse~경과, 실수 | collapse~붕괴하다 | relapse~재발하다 | elapse~시간이 지나다~At least twenty minutes must _____ between the two readings. | prolapse~탈출, 내려앉음 | lapsing~효력을 잃는
+lax | lax | 느슨하다 | lax~느슨한 | relax~긴장을 풀다 | relaxation~이완 | laxity~느슨함 | laxative~완하제 | laxly~느슨하게
+macul | macul | 얼룩 | immaculate~티 하나 없는 | macula~반점, 황반 | macular~반점의, 황반의 | maculation~반점, 얼룩무늬 | maculate~더럽히다 | maculopapular~반점과 구진이 있는
+merg | merg / mers | 잠기다, 담그다 | merge~합치다 | emerge~나타나다 | immerse~담그다, 몰입하다~Do not _____ the battery in water. | submerge~물속에 잠기게 하다 | immersion~몰입, 침수 | emergence~출현
+mulg | mulg / muls | 짜내다 | emulsion~유탁액 | emulsify~유화하다 | emulsifier~유화제 | emulsification~유화 | demulsify~유탁액을 분리하다 | demulsifier~유화 분리제
+munc | mun / muni | 의무, 봉사, 선물 | immune~면역의, 면제된 | immunity~면역, 면책 | community~공동체 | municipal~시의, 지방 자치의 | munificent~후하게 베푸는 | remuneration~보수
+nav | nav / naut | 배, 항해 | navy~해군 | navigate~항해하다, 길을 찾다~The signs help visitors _____ the airport without a map. | navigation~항해, 탐색 | naval~해군의 | nautical~항해의 | astronaut~우주 비행사
+noc | noc / nox | 해치다 | noxious~유해한 | innocuous~해가 없는~The inspection found that the white residue was an _____ mineral deposit. | innocent~무죄의 | innocence~무죄, 순진함 | obnoxious~불쾌한 | innocuity~무해함
+nutr | nutr | 먹여 기르다 | nutrition~영양 | nutrient~영양소 | nutritious~영양가 있는 | malnutrition~영양실조 | nourish~기르다, 영양을 공급하다 | nutritionally~영양 면에서
+oper-work | oper | 일, 작품 | opera~오페라 | operate~작동시키다 | cooperate~협력하다 | operable~작동 가능한 | operative~작동 중인, 요원 | opus~작품
+ori | ori / ort | 일어나다, 시작되다 | origin~기원 | original~원래의 | orient~동쪽, 방향을 맞추다 | orientation~방향 설정, 안내~The first morning includes an _____ session explaining how to use the facilities. | originate~시작되다, 만들어 내다 | aboriginal~원주민의
+pang | pang / pact / peg | 박다, 고정하다 | pact~협약 | compact~조밀한, 협약 | impact~충격, 영향 | impaction~박힘, 매복 | compactness~조밀함 | impactor~충돌체
+pasc | pasc / past | 먹이다, 방목하다 | pasture~목초지 | pastoral~목가적인, 목회의 | pastor~목사, 목자 | pasturage~방목지, 방목 | repast~식사 | antipasto~이탈리아식 전채
+pat | pat / pass | 견디다, 겪다 | patient~환자, 참을성 있는 | patience~인내 | passion~열정 | passive~수동적인 | compassion~연민 | impassive~감정을 드러내지 않는
+
+@ classical-form | 고전 어근 · 형태와 성질
+plan-wander | planet / plan | 떠돌다 | planet~행성 | planetary~행성의 | planetarium~천체 투영관 | planetoid~소행성 | protoplanet~원시 행성 | interplanetary~행성 간의
+plic | plic / plex / ply | 접다, 엮다 | complicate~복잡하게 만들다 | implicit~암시된 | explicit~명시적인~The contract gives _____ instructions about who pays for return shipping. | duplicate~복제하다 | complex~복잡한, 복합체 | apply~적용하다, 지원하다
+plod | plaud / plod / plaus | 손뼉 치다 | applaud~박수치다 | applause~박수 | plausible~그럴듯한 | explode~폭발하다 | explosion~폭발 | implosion~내파
+plor | plor | 부르짖다 | implore~간청하다 | deplore~개탄하다 | deplorable~개탄스러운 | imploring~간청하는 | imploringly~애원하듯이 | deplorably~개탄스러울 만큼
+plut | plut | 부, 재산 | plutocrat~금권 정치가 | plutocracy~금권 정치 | plutocratic~금권 정치의 | plutolatry~부의 숭배 | plutolatrous~부를 숭배하는
+pon-weight | pond / ponder | 무게 | ponder~숙고하다 | ponderous~무겁고 둔한 | preponderance~우세 | imponderable~가늠할 수 없는 | ponderously~무겁고 느리게 | counterpoise~균형추
+pur | pur | 깨끗하다 | pure~순수한 | purity~순도 | purify~정화하다 | impurity~불순물 | purge~제거하다 | purification~정화
+pun | pun / poen | 벌, 처벌 | punish~벌하다 | punishment~처벌 | punitive~징벌적인 | impunity~처벌받지 않음 | penal~형벌의 | penalty~벌금, 불이익~Drivers who park here without a permit must pay a _____.
+rad | rad / radi | 막대, 살, 광선 | radius~반지름 | radiation~복사, 방사 | radial~방사상의 | irradiate~빛을 비추다, 조사하다 | radiator~방열기 | radiate~뿜어내다
+radic | radic | 뿌리 | radical~근본적인 | eradicate~근절하다 | radicle~어린뿌리 | radish~무, 래디시 | eradication~근절 | radicalize~급진화하다
+ras | ras / rad | 긁다, 깎다 | erase~지우다 | eraser~지우개 | abrasion~찰과상, 마모 | abrasive~연마재, 거친 | razor~면도기 | raze~완전히 허물다
+rid | rid / ris | 웃다 | ridicule~조롱하다 | ridiculous~터무니없는 | deride~비웃다 | derision~조롱 | risible~웃음을 자아내는 | derisive~조롱하는
+rig | rig | 뻣뻣하다 | rigid~딱딱한, 엄격한 | rigidity~경직성 | rigor~엄격함 | rigorous~엄밀한 | rigorously~엄밀하게 | rigidify~굳게 하다
+robor | robor / robust | 단단하다, 힘 있게 하다 | robust~튼튼한 | robustness~견고성 | corroborate~증거로 뒷받침하다~The committee used timestamped records to _____ the witness’s account. | corroboration~확증 | robustly~튼튼하게, 강건하게 | corroborative~확증하는
+rod | rod / ros | 갉다, 부식하다 | rodent~설치류 | corrode~부식하다 | erosion~침식 | corrosion~부식 | corrosive~부식시키는 | erosive~침식의
+rud | rud | 거칠다, 다듬지 않다 | rude~무례한, 거친 | rudeness~무례함 | rudiment~기초 | rudimentary~기초적인 | erudite~박식한 | erudition~박식함
+rur | rur / rust | 시골 | rural~시골의 | rustic~시골풍의 | rusticity~소박함, 시골스러움 | rurality~농촌성 | rusticate~시골에 가서 지내다 | rurally~농촌에서
+sac | sacr / sanct | 거룩하다 | sacred~신성한 | sacrifice~희생, 제물 | consecrate~신성하게 하다 | sanctuary~성소, 피난처 | sanctify~신성하게 하다 | sacrilege~신성 모독
+sever-strict | sever | 엄격하다, 모질다 | severe~심한, 엄격한 | severity~심각성 | severely~심하게 | perseverant~인내하는 | persevere~인내하며 계속하다 | perseverance~인내
+
+@ classical-organization | 고전 어근 · 배열과 판단
+sect | sec / sect | 자르다 | section~부분 | dissect~해부하다 | intersect~교차하다~The railway and the road _____ just north of the warehouse. | sector~부문, 부채꼴 | segment~부분, 조각 | transect~가로질러 절단하다
+sequ | sequ / secut | 따르다 | sequence~순서 | consequence~결과 | consecutive~연속적인~The store recorded higher sales for six _____ months without a single month of decline. | sequel~속편 | subsequent~뒤이은 | execute~실행하다
+ser-weave | ser / sert | 잇다, 엮다 | series~연속, 시리즈 | serial~연속의 | insert~삽입하다 | assert~단언하다 | desert~버리다, 떠나다 | serialization~연재, 직렬화
+sever-separate | sever / separ | 가르다, 떼다 | sever~잘라 분리하다 | severance~단절, 퇴직 | separate~분리하다 | separation~분리 | inseparable~분리할 수 없는 | separable~분리 가능한
+sim | simil / simul | 같다, 닮다 | similar~비슷한 | similarity~유사성 | simulate~모의로 재현하다~The program can _____ an evacuation so crews can practice before a real emergency. | assimilate~동화하다 | simultaneous~동시의 | facsimile~복제본
+solid | solid | 단단하다, 온전하다 | solid~고체의, 단단한 | solidity~견고함 | consolidate~통합하다, 강화하다 | solidify~굳히다 | consolidation~통합, 강화 | solidification~응고
+son-sleep | somn / sopor | 잠 | insomnia~불면증 | somnolent~졸리는 | somnambulism~몽유병 | somniferous~잠을 유도하는 | soporific~졸음을 유발하는 | somnolence~졸림
+sper | sper | 희망하다 | desperate~절박한 | despair~절망 | desperation~절박함 | prosperous~번영하는 | prosperity~번영 | prosper~번영하다
+spond | spond / spons | 약속하다, 응하다 | respond~응답하다 | response~응답 | responsible~책임이 있는 | sponsor~후원자~A local business agreed to _____ the festival and cover part of its costs. | sponsorship~후원 | correspondence~서신 교환, 대응
+strict | strict / string | 단단히 조이다 | strict~엄격한 | restrict~제한하다 | constrict~수축시키다 | stringent~엄격한 | strain~긴장시키다 | constraint~제약
+suad | suad / suas | 권하다, 설득하다 | persuade~설득하다 | dissuade~말리다 | persuasion~설득 | persuasive~설득력 있는 | dissuasion~만류 | persuadable~설득할 수 있는
+suav | suav | 달콤하다, 부드럽다 | suave~상냥하고 세련된 | suavity~부드럽고 세련된 태도 | suavely~세련되게 | assuage~완화하다 | assuagement~완화 | unassuaged~완화되지 않은
+surg | surg / surrect | 일어나다 | surge~급증하다 | insurgent~반란군 | resurgence~재기, 재확산 | resurrect~되살리다 | insurrection~반란 | resurrection~부활
+sut | sut / sew | 꿰매다 | suture~봉합, 봉합사 | suturing~봉합하기 | suturable~봉합할 수 있는 | resuture~다시 봉합하다 | sutural~봉합선의 | sutureless~봉합사를 쓰지 않는
+teg | teg / tect | 덮다, 가리다 | protect~보호하다 | detect~탐지하다 | protection~보호 | detector~탐지기 | protective~보호하는 | tegument~외피
+tel-end | tel / teleo | 끝, 목적 | teleology~목적론 | teleological~목적론적 | telomere~텔로미어 | telophase~세포 분열 말기 | telos~목적, 끝 | teleonomy~목적 지향처럼 보이는 성질
+terr-dry | torr | 말리다, 타게 하다 | torrid~매우 뜨거운 | toast~굽다, 토스트 | toaster~토스터 | torrify~열을 가해 말리다 | torrification~가열 건조 | toasted~구운
+toler | toler | 견디다 | intolerable~참을 수 없는 | tolerate~참다 | tolerance~관용, 허용 범위~The drawing specifies a _____ of half a millimeter for the width of the component. | tolerable~참을 만한 | intolerant~불관용의 | toleration~용인, 관용
+
+@ greek-study | 그리스어 요소 · 학문과 표현
+log | log / logy | 말, 논의, 학문 | logic~논리 | dialogue~대화 | analogy~유추~The instructor used an _____ comparing a network to a system of roads. | prologue~머리말 | geology~지질학 | monologue~독백
+myth | myth | 이야기, 신화 | myth~신화 | mythology~신화 체계, 신화학 | mythical~신화 속의 | mythic~신화적인 | mythologize~신화화하다 | mythography~신화의 기록
+poet | poet / poies | 만들다, 시를 짓다 | poet~시인 | poetry~시 | poetic~시적인 | poetics~시학 | poem~시 한 편 | onomatopoeia~의성어 형성
+oik | ec / eco / oec | 집, 생활 터전 | ecology~생태학 | economy~경제 | ecosystem~생태계~The wetland _____ includes plants, fish, and birds that depend on one another. | ecological~생태학의 | economist~경제학자 | ecotourism~생태 관광
+archae | archae / archeo | 오래되다, 시초 | archaeology~고고학 | archaeologist~고고학자 | archaic~고대의, 옛말의 | archaism~고어, 고풍스러운 표현 | archaeobotany~고고식물학 | archaize~옛 양식으로 만들다
+histor | histor | 알아보다, 기록 | history~역사 | historian~역사가 | historical~역사와 관련된 | historic~역사적으로 중요한 | historiography~역사 서술 | prehistory~선사 시대
+the-god | the / theo | 신 | theology~신학 | theologian~신학자 | atheism~무신론 | polytheism~다신교 | monotheistic~유일신교의 | theocracy~신정 정치
+hier | hier | 신성하다 | hierarchy~위계 | hierarchical~위계적인 | hieroglyph~상형문자 | hieratic~성직자의, 신관 문자의 | hierophant~신비 의식을 가르치는 사제 | hierology~성스러운 전승 연구
+dox | dox | 의견, 믿음 | orthodox~정통의 | heterodox~비정통의 | paradox~역설 | doxology~송영 | doxa~통념 | doxastic~믿음과 관련된
+eth | eth | 습관, 성품 | ethos~기풍, 정신 | ethic~윤리 원리 | ethical~윤리적인 | unethical~비윤리적인 | ethics~윤리학 | ethology~동물 행동학
+ethn | ethn | 민족, 집단 | ethnic~민족의 | ethnicity~민족 정체성 | ethnography~민족지 | ethnology~민족학 | ethnocentric~자민족 중심적인 | ethnographer~민족지 연구자
+anthrop | anthrop | 인간 | anthropology~인류학 | anthropologist~인류학자 | anthropomorphic~의인화된 | anthropocentric~인간 중심의 | anthropogenic~인간 활동에서 비롯된 | misanthrope~인간을 싫어하는 사람
+andro | andr / andro | 남성 | android~인간형 로봇 | androgen~남성 호르몬 | androgynous~남녀 양성의 특징을 가진 | androcentric~남성 중심의 | polyandry~일처다부제 | andrology~남성학
+gyn | gyn / gynec | 여성 | gynecology~부인과학 | gynecologist~부인과 의사 | misogyny~여성 혐오 | polygyny~일부다처제 | gynocentric~여성 중심의 | gynecological~부인과의
+gam | gam | 혼인, 결합 | monogamy~일부일처제 | polygamy~복혼제 | bigamy~중혼 | gamete~배우자 세포 | endogamy~집단 내 혼인 | exogamy~집단 밖 혼인
+ped-child | ped / paed | 아이, 교육 | pedagogy~교육학, 교수법 | pedagogue~교육자 | pediatric~소아과의 | pediatrics~소아과학 | pediatrician~소아과 의사 | pedology~아동 연구
+math | math / mathe | 배움 | mathematics~수학 | mathematical~수학의 | mathematician~수학자 | polymath~여러 분야의 박식한 사람 | polymathic~여러 학문에 박식한 | mathematically~수학적으로
+
+@ greek-space | 그리스어 요소 · 공간과 구조
+cosm | cosm | 질서, 세계 | cosmos~우주 | cosmic~우주의 | cosmology~우주론 | cosmopolitan~세계주의의 | microcosm~소우주 | macrocosm~대우주
+astr | astr / aster | 별 | astronomy~천문학 | astronaut~우주 비행사 | asteroid~소행성 | asterisk~별표 | astronomical~천문학의, 엄청난 | astrophysics~천체 물리학
+galact | galact | 젖, 은하 | galaxy~은하 | galactic~은하의 | intergalactic~은하 간의 | galactose~갈락토스 | galactagogue~젖 분비 촉진제 | galactorrhea~유즙 분비 이상
+helio | heli | 태양 | heliocentric~태양 중심의 | heliosphere~태양권 | heliograph~햇빛 통신 장치 | heliotropic~햇빛 쪽으로 향하는 | heliotropism~태양 굴성 | helium~헬륨
+selen | selen | 달 | selenium~셀레늄 | selenology~달 연구 | selenography~달 표면 지도 작성 | selenographic~달 표면 지도의 | selenocentric~달 중심의 | selenologist~달 연구자
+meteor | meteor | 공중의 현상 | meteor~유성 | meteorite~운석 | meteoroid~유성체 | meteorology~기상학 | meteorologist~기상학자 | meteoric~유성의, 급상승하는
+bar | bar / bary | 무게, 압력 | barometer~기압계 | barometric~기압의 | isobar~등압선 | barium~바륨 | barycenter~질량 중심 | baritone~바리톤
+top | top | 장소 | topic~주제 | topical~시사적인, 국소의~The newsletter focuses on _____ issues currently under discussion. | topography~지형 | topology~위상수학 | topographic~지형의 | utopia~이상향
+choro | chor | 장소, 지역 | chorography~지역 지리의 기술 | chorographic~지역을 기술하는 | chorology~생물의 지리적 분포 연구 | choropleth~단계 구분도 | chorological~지리적 분포의
+neph-cloud | nepho / nebu | 구름 | nephoscope~구름 이동 관측기 | nephology~구름 연구 | nephogram~구름 기록 | nebula~성운 | nebulous~흐릿한, 성운의 | nebulizer~분무기
+anem | anem | 바람 | anemometer~풍속계 | anemology~바람 연구 | anemone~아네모네 | anemophilous~풍매의 | anemophily~풍매 수분 | anemoscope~풍향계
+seism | seism | 흔들림, 지진 | seismic~지진의 | seismology~지진학 | seismograph~지진계 | seismometer~지진 측정기 | seismogram~지진 기록 | aseismic~내진의, 지진이 없는
+or-mountain | or / oro | 산 | orography~산악 지형 연구 | orographic~산악 지형의 | orogeny~조산 운동 | orogenic~조산 운동의 | orogenesis~산맥 형성 | orometer~산 높이 측정기
+thalass | thalass | 바다 | thalassocracy~해상 패권국 | thalassemia~지중해 빈혈 | thalassotherapy~해수 요법 | thalassophobia~바다 공포증 | thalassic~바다의 | thalassography~바다에 관한 기술
+limn | limn | 호수 | limnology~육수학 | limnologist~육수학자 | limnological~호수와 내륙 수역 연구의 | limnetic~호수의 열린 물에 사는 | limnophile~호수 환경을 좋아하는 생물
+hal | hal | 소금 | halide~할로젠화물 | halogen~할로젠 | halite~암염 | halophyte~염생 식물 | halophilic~호염성의 | halogenation~할로젠화
+psamm | psamm | 모래 | psammite~사질암 | psammitic~사질암의 | psammophile~모래땅을 좋아하는 생물 | psammophyte~모래땅 식물 | psammophilous~모래에서 잘 사는
+chlor | chlor | 연두색, 염소 | chlorine~염소 | chloride~염화물 | chlorophyll~엽록소 | chloroplast~엽록체 | chlorination~염소 처리 | chlorosis~황화 현상
+cyan | cyan | 푸른색 | cyan~청록색 | cyanosis~청색증 | cyanotype~청사진 인화법 | cyanobacteria~남세균 | cyanide~사이안화물 | cyanotic~청색증이 있는
+erythr | erythr | 붉은색 | erythrocyte~적혈구 | erythropoiesis~적혈구 생성 | erythropoietin~적혈구 생성 인자 | erythroderma~홍색피부증 | erythromycin~에리트로마이신 | erythritol~에리스리톨
+
+@ greek-life | 그리스어 요소 · 생물과 생활
+leuk | leuk / leuc | 흰색 | leukocyte~백혈구 | leukemia~백혈병 | leukopenia~백혈구 감소증 | leukocytosis~백혈구 증가증 | leucoplast~백색체 | leukemic~백혈병의
+xanth | xanth | 노란색 | xanthophyll~잔토필 | xanthoma~황색종 | xanthophyllous~잔토필을 함유한 | xanthic~노란빛의 | xanthine~잔틴 | xanthous~누런색의
+zo | zo / zoo | 동물, 생명체 | zoology~동물학 | zoologist~동물학자 | zoological~동물학의 | zoonosis~인수 공통 감염병 | protozoa~원생동물 | zooplankton~동물 플랑크톤
+ornith | ornith | 새 | ornithology~조류학 | ornithologist~조류학자 | ornithological~조류학의 | ornithopter~날갯짓으로 나는 비행체 | ornithischian~조반목 공룡 | ornithophobia~조류 공포증
+ichthy | ichthy | 물고기 | ichthyology~어류학 | ichthyologist~어류학자 | ichthyological~어류학의 | ichthyosaur~어룡 | ichthyosis~어린선 | ichthyophagous~물고기를 먹는
+entom | entom | 곤충 | entomology~곤충학 | entomologist~곤충학자 | entomological~곤충학의 | entomophagy~곤충을 먹는 일 | entomophilous~충매의 | entomophobia~곤충 공포증
+arachn | arachn | 거미 | arachnid~거미류 | arachnology~거미류 연구 | arachnologist~거미류 연구자 | arachnophobia~거미 공포증 | arachnoid~거미줄 모양의, 지주막 | subarachnoid~지주막 아래의
+herpet | herpet | 기는 동물 | herpetology~양서·파충류학 | herpetologist~양서·파충류 연구자 | herpetological~양서·파충류학의 | herpetofauna~어느 지역의 양서·파충류상 | herpes~헤르페스 | herpetic~헤르페스의
+myc | myc | 곰팡이 | mycology~균학 | mycologist~균학자 | mycelium~균사체 | mycosis~진균증 | mycotoxin~곰팡이 독소 | mycorrhiza~균근
+phyt | phyt | 식물, 자라다 | phytoplankton~식물 플랑크톤 | phytochemical~식물성 화학 물질 | epiphyte~착생식물 | neophyte~초심자 | phytotherapy~식물 요법 | phytotoxic~식물에 독성이 있는
+botan | botan | 풀, 식물 | botany~식물학 | botanical~식물의 | botanist~식물학자 | ethnobotany~민족식물학 | paleobotany~고식물학 | botanize~식물을 조사하다
+sperm | sperm / spermat | 씨앗, 정자 | sperm~정자 | spermatogenesis~정자 형성 | spermatocyte~정모세포 | spermatophyte~종자식물 | angiosperm~속씨식물 | gymnosperm~겉씨식물
+cotyl | cotyl | 작은 컵, 떡잎 | cotyledon~떡잎 | monocotyledon~외떡잎식물 | dicotyledon~쌍떡잎식물 | cotyledonary~떡잎의 | monocot~외떡잎식물 | dicot~쌍떡잎식물
+dendr | dendr | 나무 | dendrite~수상돌기, 가지 모양 결정 | dendritic~가지 모양의 | dendrology~수목학 | dendrochronology~나이테 연대학 | rhododendron~진달래속 식물 | dendrogram~수형도
+rhiz | rhiz | 뿌리 | rhizome~뿌리줄기 | rhizoid~헛뿌리 | rhizosphere~근권 | rhizomatic~뿌리줄기처럼 퍼지는 | rhizotomy~신경근 절단술 | mycorrhiza~균근
+drom | drom | 달리다, 달리는 길 | hippodrome~경마장, 경기장 | velodrome~사이클 경기장 | aerodrome~비행장 | syndrome~증후군 | palindrome~회문 | dromedary~단봉낙타
+hipp | hipp | 말 | hippopotamus~하마 | hippodrome~경마장 | hippotherapy~승마 치료 | hippocampus~해마 | hippology~말에 관한 연구 | hippophagy~말고기를 먹는 일
+cyn | cyn | 개 | cynic~냉소주의자 | cynical~냉소적인 | cynicism~냉소주의 | cynically~냉소적으로 | cynophobia~개 공포증 | cynology~개에 관한 연구
+ailur | ailur | 고양이 | ailurophobia~고양이 공포증 | ailurophile~고양이 애호가 | ailurophilia~고양이 애호 | ailurophobic~고양이를 무서워하는 | ailurophilic~고양이를 좋아하는
+
+@ greek-body | 그리스어 요소 · 몸과 감각
+aden | aden | 샘, 선 | adenoma~샘종 | adenovirus~아데노바이러스 | adenoid~아데노이드 | adenopathy~샘병증 | adenocarcinoma~선암 | adenoiditis~아데노이드염
+angi | angi | 관, 혈관 | angiogram~혈관조영상 | angiography~혈관조영술 | angioplasty~혈관성형술 | angiogenesis~혈관 신생 | angiosperm~속씨식물 | angiogenic~혈관 신생을 일으키는
+arthr | arthr | 관절 | arthritis~관절염 | arthritic~관절염의 | arthropod~절지동물 | arthroscopy~관절경 검사 | arthroplasty~관절성형술 | arthralgia~관절통
+bronch | bronch | 기관지 | bronchus~기관지 | bronchial~기관지의 | bronchitis~기관지염 | bronchoscope~기관지경 | bronchoscopy~기관지경 검사 | bronchospasm~기관지 경련
+cheir | chir / cheir | 손 | chiropractic~척추 교정 요법 | chiropractor~척추 교정 치료사 | chiromancy~손금술 | chiropody~발 치료 | chirality~키랄성, 손잡이성 | chiral~거울상과 겹쳐지지 않는
+chondr | chondr | 연골, 알갱이 | chondrocyte~연골 세포 | chondritis~연골염 | chondroma~연골종 | chondroitin~콘드로이틴 | chondrogenesis~연골 형성 | mitochondrion~미토콘드리아
+enter | enter | 장 | enteric~장의 | enteritis~장염 | enterovirus~엔테로바이러스 | gastroenterology~소화기학 | enteropathy~장병증 | enterocyte~장 흡수 세포
+gastr | gastr | 위 | gastric~위의 | gastritis~위염 | gastroscopy~위 내시경 검사 | gastronomy~미식 | gastropod~복족류 | gastroenteritis~위장염
+hemat | hem / hemat | 피 | hemoglobin~헤모글로빈 | hematology~혈액학 | hematoma~혈종 | hemorrhage~출혈 | anemia~빈혈 | hemostasis~지혈
+hepat | hepat | 간 | hepatic~간의 | hepatitis~간염 | hepatology~간학 | hepatocyte~간세포 | hepatotoxic~간에 독성이 있는 | hepatomegaly~간비대
+hyster | hyster | 자궁 | hysterectomy~자궁 절제술 | hysteroscopy~자궁경 검사 | hysteroscope~자궁경 | hysteria~히스테리, 집단적 흥분 | hysterical~격하게 흥분한 | hysterotomy~자궁 절개술
+laryng | laryng | 후두 | larynx~후두 | laryngeal~후두의 | laryngitis~후두염 | laryngoscope~후두경 | laryngoscopy~후두경 검사 | laryngectomy~후두 절제술
+myo | my / myo | 근육 | myocardium~심근 | myopathy~근병증 | myalgia~근육통 | myosin~미오신 | myocyte~근육세포 | myocarditis~심근염
+nephr | nephr | 신장 | nephron~네프론 | nephritis~신장염 | nephrology~신장학 | nephrologist~신장내과 전문의 | nephrectomy~신장 절제술 | nephropathy~신장병증
+odont | odont | 이, 치아 | orthodontics~치열 교정학 | orthodontist~치열 교정 전문의 | periodontal~치주 조직의 | endodontics~치과 보존학 중 근관 치료 분야 | odontogenesis~치아 형성 | odontology~치의학
+onc | onc | 덩어리, 종양 | oncology~종양학 | oncologist~종양 전문의 | oncogene~암 유전자 | oncogenesis~종양 발생 | oncogenic~종양을 일으키는 | oncolytic~종양 세포를 파괴하는
+ophthalm | ophthalm | 눈 | ophthalmology~안과학 | ophthalmologist~안과 의사 | ophthalmic~눈의 | ophthalmoscope~검안경 | ophthalmoscopy~검안경 검사 | ophthalmoplegia~안근 마비
+ot | ot | 귀 | otitis~귀 염증 | otology~이과학 | otologist~귀 전문의 | otoscope~이경 | otoscopy~이경 검사 | ototoxic~귀에 독성이 있는
+pneum | pneum | 숨, 공기, 폐 | pneumonia~폐렴 | pneumatic~공기압의 | pneumothorax~기흉 | pneumonitis~폐장염 | pneumoconiosis~진폐증 | pneumology~폐에 관한 의학
+rhin | rhin | 코 | rhinitis~비염 | rhinoplasty~코 성형술 | rhinovirus~리노바이러스 | rhinology~비과학 | rhinorrhea~콧물 분비 | rhinoceros~코뿔소
+
+@ greek-methods | 그리스어 요소 · 연구와 구성
+alg | alg | 통증 | neuralgia~신경통 | analgesic~진통제 | analgesia~무통 | myalgia~근육통 | arthralgia~관절통 | hyperalgesia~통각 과민
+amyl | amyl | 녹말 | amylase~아밀라아제 | amylose~아밀로스 | amylopectin~아밀로펙틴 | amylolytic~녹말을 분해하는 | amyloid~아밀로이드 | amyloidosis~아밀로이드증
+anesth | esthes / aesthes | 감각 | anesthesia~마취 | anesthetic~마취제, 마취의 | anesthesiology~마취과학 | anesthetize~마취하다 | paresthesia~감각 이상 | hyperesthesia~감각 과민
+apopt | ptos / ptosis | 떨어짐 | apoptosis~세포자멸사 | apoptotic~세포자멸사의 | ptosis~하수, 처짐 | nephroptosis~신하수 | blepharoptosis~안검하수 | asymptote~점근선
+chemi | chem | 화학, 물질의 변환 | chemistry~화학 | chemical~화학의, 화학 물질 | chemist~화학자, 약사 | biochemistry~생화학 | electrochemistry~전기화학 | photochemical~광화학의
+cyt | cyt | 세포 | cytology~세포학 | cytoplasm~세포질 | cytotoxic~세포 독성의 | leukocyte~백혈구 | erythrocyte~적혈구 | phagocyte~식세포
+endo | endo | 안, 내부 | endocrine~내분비의 | endoscopy~내시경 검사 | endoskeleton~내골격 | endothermic~흡열의, 내온성의 | endoderm~내배엽 | endogenous~내인성의
+ecto | ecto | 밖, 바깥 | ectoderm~외배엽 | ectotherm~외온동물 | ectoplasm~외형질 | ectoparasite~외부 기생충 | ectopic~정상 위치를 벗어난 | ectopic pregnancy~자궁외임신
+phag | phag | 먹다 | phagocyte~식세포 | phagocytosis~식세포 작용 | bacteriophage~박테리오파지 | macrophage~대식세포 | autophagy~자가포식 | phagocytic~식세포 작용의
+saprot | sapr | 썩은 것 | saprophyte~부생 생물 | saprotroph~부생 영양 생물 | saprophytic~부생의 | saprotrophic~부생 영양의 | saprogenic~부패를 일으키는
+scler | scler | 단단하다 | sclerosis~경화증 | sclera~공막 | scleroderma~경피증 | sclerotic~경화의 | atherosclerosis~죽상동맥경화증 | sclerotherapy~경화 요법
+tox | tox / toxic | 독 | toxic~독성의 | toxin~독소 | toxicity~독성 | toxicology~독성학 | detoxify~해독하다 | antitoxin~항독소
+troph | troph | 영양, 성장 | atrophy~위축 | hypertrophy~비대 | dystrophy~이영양증 | autotroph~독립영양생물 | heterotroph~종속영양생물 | trophic~영양의
+trop-turn | trop | 돌다, 방향을 바꾸다 | tropism~굴성 | phototropism~굴광성 | heliotrope~헬리오트로프 | tropic~회귀선, 열대의 | tropical~열대의 | geotropism~굴지성
+tach | tach | 빠르다 | tachometer~회전 속도계 | tachycardia~빈맥 | tachypnea~빈호흡 | tachygraphy~속기 | tachyarrhythmia~빈맥성 부정맥 | tachyphylaxis~급속 내성
+brady | brady | 느리다 | bradycardia~서맥 | bradypnea~느린 호흡 | bradykinesia~운동 완만 | bradyarrhythmia~서맥성 부정맥 | bradyphrenia~사고 과정이 느려짐 | bradylalia~느린 말
+pleo | pleo | 더 많다 | pleonasm~군더더기 표현 | pleonastic~중복적인 | pleomorphic~다형의 | pleomorphism~다형성 | pleocytosis~세포 수 증가 | pleiotropy~다면발현
+stere | stere | 단단한, 입체 | stereo~스테레오 | stereoscopic~입체의 | stereotype~고정관념 | stereochemistry~입체 화학 | stereophonic~입체 음향의 | stereoisomer~입체 이성질체
+iso | iso | 같다 | isotope~동위원소 | isometric~등척성의 | isothermal~등온의 | isosceles~이등변의 | isomorphism~동형성 | isobaric~등압의
+
+@ english-work | 영어 기본형 · 일과 기술
+work-base | work | 일하다, 작동하다 | worker~노동자 | workable~실행 가능한 | workflow~작업 흐름~The revised _____ reduces the number of approval steps from six to three. | workshop~작업장, 연수 | workmanship~솜씨 | rework~다시 작업하다
+build-base | build | 짓다, 만들다 | builder~건축업자 | building~건물 | rebuild~다시 짓다 | buildout~공간이나 시스템의 확충 | buildable~건축 가능한 | homebuilding~주택 건설
+make-base | make | 만들다 | maker~제작자 | remake~다시 만들다 | handmade~손으로 만든 | ready-made~기성품의 | policymaker~정책 입안자 | filmmaking~영화 제작
+craft-base | craft | 솜씨, 정성껏 만들다 | craftsmanship~장인 정신, 솜씨 | handcrafted~손수 만든 | craftsperson~기능 장인 | craftwork~공예품 | aircraft~항공기 | spacecraft~우주선
+draw-base | draw | 당기다, 그리다 | drawing~그림 | drawer~서랍, 그리는 사람 | redraw~다시 그리다 | withdraw~철회하다, 인출하다 | withdrawal~철회, 인출 | drawback~단점
+write-base | write | 쓰다 | writer~글쓴이 | rewrite~다시 쓰다 | writable~쓸 수 있는 | handwriting~손글씨 | copywriter~광고 문안 작성자 | underwrite~인수하다, 보증하다
+read-base | read | 읽다 | reader~독자 | readable~읽기 쉬운 | readability~가독성 | reread~다시 읽다 | misread~잘못 읽다 | proofread~교정하다
+bind-base | bind | 묶다 | binder~바인더, 결합제 | binding~제본, 구속력 있는 | unbind~묶은 것을 풀다 | rebind~다시 제본하다 | bookbinding~제본 | spellbinding~매혹적인
+cut-base | cut | 자르다 | cutter~절단기 | cutback~삭감 | undercut~더 낮은 가격을 부르다 | haircut~이발, 가격·가치 삭감 | shortcut~지름길 | paper-cut~종이에 베인 상처
+break-base | break | 깨뜨리다, 끊다 | breakable~깨지기 쉬운 | unbreakable~깨지지 않는 | breakdown~고장, 분석표 | breakthrough~돌파구 | breakaway~이탈 | breaker~차단기, 부서지는 파도
+grind-base | grind | 갈다, 빻다 | grinder~분쇄기 | grinding~연삭, 분쇄 | grindstone~숫돌 | coffee grounds~커피 찌꺼기 | regrind~다시 갈다 | grindhouse~저예산 영화를 상영하던 극장
+sharpen-base | sharp | 날카롭다, 또렷하다 | sharpen~날을 세우다 | sharpener~깎이, 연마 도구 | sharply~급격히, 날카롭게 | sharpness~날카로움 | sharp-tongued~말이 신랄한 | sharpshooter~명사수
+load-base | load | 싣다, 짐 | loader~적재기, 적재자 | unload~짐을 내리다 | overload~과부하 | payload~탑재량, 유효 하중 | workload~업무량 | reload~다시 적재하다
+pack-base | pack | 싸다, 묶다 | package~포장물 | packaging~포장재 | unpack~짐을 풀다 | repack~다시 포장하다 | packer~포장 담당자 | backpack~배낭
+ship-base | ship | 배, 발송하다 | shipment~선적, 발송 화물 | shipper~발송인 | shipping~배송, 해운 | reship~다시 발송하다 | shipbuilding~조선 | shipyard~조선소
+lock-base | lock | 잠그다 | unlock~잠금을 풀다 | locksmith~열쇠 수리공 | locker~사물함 | lockout~직장 폐쇄, 접근 차단 | interlock~맞물리다 | padlock~자물쇠
+wire-base | wire | 철사, 전선 | wireless~무선의 | wiring~배선 | rewire~배선을 다시 하다 | hardwired~유선 연결된, 내재된 | wiretap~도청하다 | fuse wire~퓨즈선
+test-base | test | 시험하다, 검사하다 | tester~시험하는 사람이나 장치 | retest~다시 시험하다 | testable~검증 가능한 | pretest~사전 검사 | testing~검사 과정 | testbed~시험 환경
+print-base | print | 인쇄하다, 자국을 찍다 | printer~인쇄기, 인쇄업자 | printable~인쇄할 수 있는 | reprint~다시 인쇄하다 | imprint~자국, 출판 브랜드 | printout~출력물 | blueprint~청사진~The contractors followed the _____ showing the exact placement of the walls.
+mark-base | mark | 표시하다 | marker~표시 도구, 표지 | marked~두드러진 | unmarked~표시되지 않은 | trademark~상표 | benchmark~비교 기준 | bookmark~책갈피
+
+@ english-relations | 영어 기본형 · 관계와 의사소통
+friend-base | friend | 친구 | friendly~친근한 | friendship~우정 | befriend~친구가 되다 | unfriendly~불친절한 | friendless~친구가 없는 | unfriend~친구 목록에서 삭제하다
+help-base | help | 돕다 | helper~도우미 | helpful~도움이 되는 | helpless~무력한 | unhelpful~도움이 되지 않는 | helpfulness~도움이 되는 성질 | self-help~자조
+care-base | care | 돌보다, 주의를 기울이다 | careful~주의 깊은 | careless~부주의한 | carelessness~부주의 | caregiver~돌봄 제공자 | healthcare~보건 의료 | aftercare~사후 관리
+trust-base | trust | 믿다 | trustworthy~신뢰할 수 있는 | distrust~불신 | mistrust~의심, 불신 | trustee~수탁자 | trusteeship~신탁 관리 | entrust~맡기다~The board will _____ the independent committee with reviewing the bids.
+thank-base | thank | 감사하다 | thankful~감사하는 | thankfully~다행히, 감사하게 | thankless~감사를 받지 못하는 | thankfulness~감사함 | thanksgiving~감사, 추수감사절 | thank-you note~감사 쪽지
+teach-base | teach | 가르치다 | teacher~교사 | teaching~교육, 가르침 | teachable~가르칠 수 있는 | reteach~다시 가르치다 | schoolteacher~학교 교사 | self-taught~독학한
+learn-base | learn | 배우다 | learner~학습자 | learning~학습 | relearn~다시 배우다 | unlearn~배운 것을 버리다 | learnable~배울 수 있는 | e-learning~온라인 학습
+know-base | know | 알다 | knowledge~지식 | knowledgeable~박식한 | unknown~알려지지 않은 | knowingly~알면서 | knowable~알 수 있는 | unknowing~모르는
+think-base | think | 생각하다 | thinker~사상가, 생각하는 사람 | rethink~재고하다 | thoughtful~사려 깊은 | thoughtless~생각 없는 | thinkable~생각할 수 있는 | overthink~지나치게 곱씹다
+believe-base | believe | 믿다 | belief~믿음 | believer~믿는 사람 | believable~믿을 만한 | unbelievable~믿기 어려운 | disbelief~불신 | disbelieve~믿지 않다
+say-base | say | 말하다 | saying~속담, 격언 | hearsay~풍문 | gainsay~부정하다 | naysayer~반대하는 사람 | soothsayer~예언자 | unsay~한 말을 취소하다
+speak-base | speak | 말하다 | speaker~연사, 스피커 | speech~연설, 말 | speechless~말문이 막힌 | spokesperson~대변인 | outspoken~거리낌 없이 말하는 | unspeakable~말로 표현하기 힘든
+tell-base | tell | 말하다, 알리다 | storyteller~이야기꾼 | retell~다시 이야기하다 | foretell~예언하다 | telling~효과적인, 특징을 드러내는 | telltale~정황을 드러내는 | untold~말해지지 않은, 헤아리기 어려운
+hear-base | hear | 듣다 | hearing~청력, 청문회 | overhear~우연히 엿듣다 | unheard~들리지 않은 | unheard-of~전례 없는 | hearing aid~보청기 | hard of hearing~청력이 좋지 않은
+listen-base | listen | 귀 기울여 듣다 | listener~청취자 | listenership~청취자 집단 | listening~청취 | listening skills~듣기 능력 | attentive listening~주의 깊게 듣기 | relisten~다시 듣다
+ask-base | ask | 묻다, 요청하다 | asker~묻는 사람 | asking price~호가 | unasked~묻지 않은 | unasked-for~요청하지 않은 | reask~다시 묻다 | askable~물어볼 수 있는
+answer-base | answer | 답하다 | answerable~답할 수 있는, 책임이 있는 | unanswerable~답할 수 없는 | unanswered~답변이 없는 | answer key~정답표 | answering machine~자동응답기 | answering service~전화 대행 서비스
+meet-base | meet | 만나다, 맞추다 | meeting~회의 | meetup~모임 | meetinghouse~집회소 | meeting point~만나는 장소 | unmet~충족되지 않은 | meet-and-greet~인사·교류 행사
+share-base | share | 나누다, 몫 | shareholder~주주 | shareable~공유할 수 있는 | shared~공동의 | unshared~공유되지 않은 | timeshare~공동 이용권 | rideshare~차량 공유
+lead-guide | lead | 이끌다 | leader~지도자 | leadership~지도력 | leading~선도적인 | mislead~잘못 이끌다 | misleading~오해를 일으키는 | team lead~팀 책임자
+
+@ english-motion | 영어 기본형 · 이동과 경로
+walk-base | walk | 걷다 | walker~걷는 사람, 보행기 | walkable~걸어갈 수 있는 | walkway~보행로 | walkout~집단 퇴장, 파업 | crosswalk~횡단보도 | boardwalk~나무판으로 만든 산책로
+step-base | step | 발걸음, 단계 | stepping-stone~디딤돌 | stepwise~단계별로 | sidestep~옆으로 피하다 | overstep~한계를 넘다 | doorstep~현관 앞 | footstep~발걸음
+run-base | run | 달리다, 실행하다 | runner~달리는 사람 | runup~급등, 준비 기간 | rerun~재실행, 재방송 | runaway~가출자, 통제되지 않는 | runway~활주로~The airport closed one _____ while crews removed ice from its surface. | overrun~초과하다
+jump-base | jump | 뛰어오르다 | jumper~뛰어오르는 사람, 점퍼 | jumpstart~시동을 돕다, 시작을 촉진하다 | jumpy~신경이 곤두선 | jump cut~점프 컷 | high jump~높이뛰기 | jump rope~줄넘기
+climb-base | climb | 오르다 | climber~등반가 | climbing~등반 | climbable~오를 수 있는 | rock climbing~암벽 등반 | social climber~사회적 지위 상승을 추구하는 사람 | climbing frame~아이들이 오르는 놀이 기구
+rise-base | rise | 오르다, 일어나다 | rising~상승하는 | sunrise~해돋이 | uprising~봉기 | high-rise~고층의 | riser~계단의 수직면 | arise~일어나다, 생기다
+fall-base | fall | 떨어지다 | downfall~몰락 | waterfall~폭포 | rainfall~강수량 | shortfall~부족분 | fallout~후유증, 낙진 | pitfall~함정, 위험 요소
+fly-base | fly | 날다 | flight~비행 | flyer~전단, 비행하는 사람 | flyover~고가도로, 상공 통과 | overfly~상공을 날다 | flightless~날지 못하는 | flying time~비행 시간
+swim-base | swim | 수영하다 | swimmer~수영하는 사람 | swimming~수영 | swimwear~수영복 | swimsuit~수영복 한 벌 | swimlane~수영 레인, 업무 분담 도식의 구역 | swimmingly~순조롭게
+drive-base | drive | 몰다 | driver~운전사, 구동 장치 | driveway~차량 진입로 | drivetrain~동력 전달 장치 | overdrive~고속 기어, 과도한 활동 | test-drive~시승하다 | drive-through~차에서 이용하는 시설
+ride-base | ride | 타고 가다 | rider~타는 사람, 추가 조항 | ridership~승객 수 | rideshare~차량 공유 | outride~위험이나 폭풍을 무사히 견디다 | override~무효로 하다, 우선하다 | rideable~탈 수 있는
+roll-base | roll | 구르다, 말다 | roller~롤러 | rollover~이월, 전복 | rollout~도입, 출시 | rolling~구르는, 계속 이어지는 | reroll~다시 말거나 굴리다 | rollaway~굴려 옮길 수 있는
+drag-base | drag | 끌다 | dragger~끄는 사람, 저인망 어선 | dragnet~수사망, 저인망 | drag-and-drop~끌어다 놓기 | aerodynamic drag~공기 저항 | dragline~드래그라인 굴착기 | dragster~직선 경주용 자동차
+pull-base | pull | 당기다 | pullback~철수, 후퇴 | pullout~철수, 인출식 부품 | pull-up~턱걸이 | puller~잡아당기는 도구 | pullover~머리 위로 뒤집어쓰는 스웨터 | pull-through~당겨 통과시키는 방식
+push-base | push | 밀다 | pusher~미는 사람이나 기구 | pushback~반발, 항공기 후진 | pushchair~유모차 | push-button~누름단추식의 | pushy~과하게 밀어붙이는 | pushcart~손수레
+turn-base | turn | 돌다 | turnover~매출, 이직률 | turnaround~처리 소요 시간, 반전~Online submission reduced _____ time from six days to two. | downturn~하락세 | overturn~뒤집다, 무효화하다 | turntable~회전판 | turnstile~회전식 출입문
+shift-base | shift | 옮기다, 바꾸다 | shifter~변속 장치 | shiftwork~교대 근무 | downshift~낮은 기어로 바꾸다 | upshift~높은 기어로 바꾸다 | timeshift~시간대를 옮기다 | shiftless~게으르고 무기력한
+flow-base | flow | 흐르다 | inflow~유입 | outflow~유출 | overflow~넘치다 | workflow~작업 흐름 | cash flow~현금 흐름 | flowchart~흐름도
+float-base | float | 뜨다 | floating~떠 있는, 유동적인 | floatable~물에 뜰 수 있는 | flotation~부양, 주식 공개 | refloat~다시 띄우다 | floater~떠다니는 물체 | floating dock~부유식 부두
+sink-base | sink | 가라앉다 | sinking~가라앉는 | sinker~추, 잘 가라앉는 것 | sinkhole~땅 꺼짐 구멍 | sunken~가라앉은 | unsinkable~가라앉지 않는 | heat sink~방열판
+
+@ english-change | 영어 기본형 · 변화와 상태
+grow-base | grow | 자라다 | growth~성장 | grower~재배자 | overgrow~지나치게 자라 덮다 | outgrow~성장하여 더 이상 맞지 않다 | regrow~다시 자라다 | grown-up~어른
+live-base | live | 살다, 생생하다 | living~살아 있는, 생계 | lively~활기찬 | livelihood~생계 수단 | outlive~더 오래 살다 | relive~다시 경험하다 | livable~살기 좋은
+die-base | die | 죽다 | dying~죽어 가는 | diehard~완고한 지지자 | dieback~식물 끝에서부터 말라 죽음 | die-off~집단 폐사 | die out~완전히 사라지다 | undying~사라지지 않는
+age-base | age | 나이, 늙다 | aging~노화, 노령화 | ageless~나이를 초월한 | aged~나이 든, 숙성된 | underage~미성년의 | overage~연령 초과의 | ageism~연령 차별
+new-base | new | 새롭다 | newly~새로 | newcomer~새로 온 사람 | newborn~갓 태어난 | newness~새로움 | renew~갱신하다 | renewal~갱신
+old-base | old | 오래되다 | old age~노년 | old-fashioned~구식의 | old-timer~오래 일해 온 사람 | oldster~노년층 사람 | age-old~오래전부터 이어진 | olden~옛날의
+fresh-base | fresh | 신선하다 | freshly~신선하게, 방금 | freshness~신선함 | freshen~신선하게 하다 | refresh~기분을 상쾌하게 하다, 새로고침하다 | refresher~재교육 과정 | fresh-faced~젊고 생기 있는
+warm-base | warm | 따뜻하다 | warmth~따뜻함 | warming~온난화, 따뜻해지는 | warmup~준비 운동 | warmly~따뜻하게, 다정하게 | rewarm~다시 데우다 | lukewarm~미지근한
+cool-base | cool | 시원하다 | cooling~냉각 | cooler~냉각기 | coolness~서늘함 | coolant~냉각수, 냉각제 | cooldown~냉각 시간, 정리 운동 | supercool~과냉각하다
+heat-base | heat | 열, 데우다 | heater~난방기 | heating~난방 | reheat~다시 데우다 | preheat~예열하다 | overheat~과열되다 | heatproof~내열의
+freeze-base | freeze | 얼다 | freezer~냉동고 | freezing~몹시 추운, 결빙 | antifreeze~부동액 | refreeze~다시 얼다 | deep-freeze~급속 냉동하다 | freeze-dry~동결 건조하다
+melt-base | melt | 녹다 | melting point~녹는점 | meltdown~용융, 붕괴 | remelt~다시 녹이다 | snowmelt~눈 녹은 물 | meltwater~빙하나 눈이 녹은 물 | meltable~녹일 수 있는
+dry-base | dry | 마르다 | dryer~건조기 | dryness~건조함 | dryly~무미건조하게 | dry-clean~드라이클리닝하다 | drought~가뭄 | overdry~지나치게 말리다
+wet-base | wet | 젖다 | wetness~젖어 있음 | wetland~습지 | wetter~습윤제 | wettable~젖기 쉬운 | rewet~다시 적시다 | wet-weather~우천용의
+clean-base | clean | 깨끗하게 하다 | cleaner~청소기, 청소 담당자 | cleanliness~청결 | cleanse~정화하다 | unclean~깨끗하지 않은 | cleanup~정리, 청소 | cleanable~세척할 수 있는
+clear-base | clear | 분명하다, 치우다 | clearly~명확하게 | clarity~명료함 | clearing~빈터, 청산 | clearance~통과 허가, 재고 정리 | unclear~불분명한 | clear-cut~명백한
+fill-base | fill | 채우다 | filler~충전재 | refill~다시 채우다 | filling~충전물 | fulfillment~이행, 성취 | overfill~넘치도록 채우다 | refillable~다시 채울 수 있는
+empty-base | empty | 비다, 비우다 | emptiness~공허함 | empty-handed~빈손의 | empty-headed~생각이 부족한 | empty-nester~독립한 자녀를 둔 부모 | emptying~비우기 | unemptied~비워지지 않은
+open-base | open | 열다 | opening~개장, 공석 | opener~여는 도구 | reopen~다시 열다 | openness~개방성 | unopened~개봉되지 않은 | open-ended~결과를 미리 정하지 않은
+shut-base | shut | 닫다 | shutdown~가동 중단 | shutter~셔터, 덧문 | shutout~완봉, 배제 | shutoff~차단 장치, 공급 차단 | shut-in~외출하지 못하는 사람 | shuttered~문을 닫은
+
+@ english-trade | 영어 기본형 · 거래와 문서
+pay-base | pay | 지불하다 | payment~지급 | payer~지불자 | payee~수취인 | payable~지불해야 하는 | repay~갚다 | prepaid~선불의
+buy-base | buy | 사다 | buyer~구매자 | buyback~재매입 | buyout~매수, 인수 | rebuy~다시 사다 | overbuy~필요 이상으로 사다 | buy-in~동의, 참여 의지
+sell-base | sell | 팔다 | seller~판매자 | resale~재판매 | resell~다시 팔다 | bestseller~베스트셀러 | oversell~과장해 팔거나 초과 판매하다 | sellout~매진
+lend-base | lend | 빌려주다 | lender~대출 기관, 빌려주는 사람 | lending~대출 | loan~대출, 빌려준 것 | on-lend~빌린 자금을 다시 빌려주다 | relend~다시 빌려주다 | lending rate~대출 금리
+borrow-base | borrow | 빌리다 | borrower~차입자 | borrowing~차입, 차용 | overborrow~과도하게 빌리다 | reborrow~다시 빌리다 | borrowable~빌릴 수 있는 | borrowed time~운 좋게 연장된 시간
+earn-base | earn | 벌다 | earnings~수입, 이익 | earner~소득을 얻는 사람 | wage earner~임금 소득자 | earning power~소득 창출 능력 | unearned~노력이나 노동으로 번 것이 아닌 | earned income~근로 소득
+own-base | own | 소유하다 | owner~소유자 | ownership~소유권 | co-owner~공동 소유자 | landowner~토지 소유자 | disown~관계를 끊다, 인정하지 않다 | owner-operated~소유자가 운영하는
+cost-base | cost | 비용이 들다 | costly~비용이 많이 드는 | costless~비용이 들지 않는 | costing~원가 계산 | cost-effective~비용 대비 효과적인~The analysis found that replacing the seals was more _____ than buying new windows. | cost-cutting~비용 절감 | cost overrun~비용 초과
+bid-base | bid | 입찰하다, 제안하다 | bidder~입찰자 | bidding~입찰 | outbid~더 높은 값을 제시하다 | overbid~지나치게 높은 가격을 제시하다 | rebid~다시 입찰하다 | bid price~매수 호가
+order-base | order | 주문하다, 정리하다 | reorder~재주문하다 | preorder~예약 주문하다 | backorder~재입고 조건으로 주문하다 | orderly~정돈된 | disorder~혼란, 장애 | made-to-order~주문 제작의
+trade-base | trade | 거래하다 | trader~거래인 | trading~거래 | trade-off~상충 관계에서의 절충 | trade-in~중고품 보상 판매 | trademark~상표 | tradeable~거래할 수 있는
+book-base | book | 책, 예약하다 | booking~예약 | bookable~예약할 수 있는 | overbook~정원 이상 예약받다 | bookkeeper~경리 담당자 | booklet~소책자 | handbook~안내서
+file-base | file | 문서철, 제출하다 | filing~철하기, 제출 | filer~제출자 | refile~다시 제출하다 | misfile~잘못 철하다 | file cabinet~문서 보관함 | file format~파일 형식
+track-base | track | 자취, 따라가다 | tracker~추적기 | tracking~추적 | trackable~추적할 수 있는 | soundtrack~사운드트랙 | backtrack~되돌아가다 | track record~이력, 실적~The client chose a supplier with a strong _____ of delivering orders on time.
+check-base | check | 확인하다 | checker~검사하는 사람이나 장치 | checkup~검진 | checklist~점검표 | cross-check~교차 확인하다 | recheck~다시 확인하다 | check-in~접수, 체크인
+count-base | count | 세다 | countable~셀 수 있는 | countless~수많은 | counter~계수기 | recount~다시 세다 | headcount~인원수 | undercount~과소 집계하다
+weigh-base | weigh | 무게를 달다 | weight~무게 | outweigh~다른 것보다 더 중요하다 | overweight~과체중의 | lightweight~가벼운 | weightless~무중력 상태의 | heavyweight~중량급
+time-base | time | 시간, 때를 맞추다 | timer~타이머 | timetable~시간표 | timely~시의적절한 | overtime~초과 근무 | timeout~시간 초과, 타임아웃 | untimely~시기가 좋지 않은
+
+@ english-qualities | 영어 기본형 · 성질과 평가
+good-base | good | 좋다 | goodness~선함 | goodwill~호의, 영업권 | goods~상품 | goody~먹을거리, 선물 | good-natured~마음씨가 좋은 | good-looking~외모가 좋은
+bad-base | bad | 나쁘다 | badly~심하게, 서투르게 | badness~나쁨 | bad-tempered~성미가 나쁜 | bad-mouth~험담하다 | badlands~침식 지형 | bad debt~대손 채권
+hard-base | hard | 단단하다, 어렵다 | hardness~경도, 단단함 | harden~굳히다 | hardship~곤경 | hardback~양장본 | hardware~하드웨어 | hard-wearing~마모에 강한
+soft-base | soft | 부드럽다 | soften~부드럽게 하다 | softness~부드러움 | softly~조용히, 부드럽게 | softener~연화제, 유연제 | software~소프트웨어 | soft-spoken~말씨가 부드러운
+strong-base | strong | 강하다 | strength~힘, 강점 | strengthen~강화하다 | strongly~강하게 | stronghold~거점, 요새 | strongman~실력자, 힘이 센 사람 | strong-willed~의지가 강한
+weak-base | weak | 약하다 | weakness~약점 | weaken~약화되다 | weakly~약하게 | weakling~약골 | weak-kneed~겁이 많은 | weakest link~가장 취약한 연결 고리
+right-base | right | 바르다, 권리, 오른쪽 | rightful~정당한 | rightly~마땅히 | righteous~의로운 | rightward~오른쪽으로 | right-handed~오른손잡이의 | upright~똑바로 선, 올바른
+wrong-base | wrong | 틀리다 | wrongly~잘못해서 | wrongful~부당한 | wrongdoer~범법자 | wrongdoing~위법·부정 행위 | wrongfully~부당하게 | wrongheaded~그릇된 생각에 사로잡힌
+wide-base | wide | 넓다 | width~너비 | widen~넓히다 | widely~널리 | worldwide~전 세계적인 | widespread~광범위한 | bandwidth~대역폭~Video calls were interrupted when the office ran out of network _____.
+narrow-base | narrow | 좁다 | narrowly~간신히, 좁게 | narrowness~좁음 | narrowing~좁아짐 | narrowband~협대역 | narrow-minded~마음이 좁은 | narrow-gauge~협궤의
+deep-base | deep | 깊다 | depth~깊이 | deepen~깊어지다 | deeply~깊이 | deep-seated~뿌리 깊은 | deepwater~깊은 물의 | deep-freeze~급속 냉동하다
+high-base | high | 높다 | height~높이 | heighten~높이다 | highly~매우 | high-rise~고층의 | highway~간선 도로 | highlight~강조하다
+low-base | low | 낮다 | lower~내리다 | lowermost~가장 아래의 | lowland~저지대 | lowliness~낮음, 겸손함 | low-cost~저비용의 | low-key~절제된, 조용한
+long-base | long | 길다 | length~길이 | lengthen~길게 하다 | lengthy~긴 | long-term~장기적인 | long-distance~장거리의 | long-standing~오래 지속된
+short-base | short | 짧다, 부족하다 | shorten~줄이다 | shortage~부족 | shortness~짧음, 숨이 참 | shortfall~부족분 | shortcut~지름길 | shorthand~속기
+full-base | full | 가득하다 | fullness~충만함 | fully~완전히 | full-length~전장의 | full-time~전일제의 | full-fledged~완전한 자격을 갖춘 | full-scale~전면적인
+whole-base | whole | 온전하다, 전체 | wholly~완전히 | wholesome~건전한 | wholesale~도매 | wholehearted~진심 어린 | wholemeal~통밀로 만든 | wholegrain~통곡의
+half-base | half | 절반 | halve~반으로 줄이다 | halfway~중간쯤 | halfhearted~마지못해 하는 | half-life~반감기 | halftime~경기의 중간 휴식 | half-day~반나절의
+both-base | two / twi | 둘 | twice~두 번 | twin~쌍둥이 | twosome~두 사람으로 된 한 조 | twofold~두 배의 | two-way~양방향의 | twine~두 가닥을 꼬다, 노끈
+one-base | one / once | 하나 | once~한 번 | oneness~일체감 | one-sided~일방적인 | one-off~일회성의 | one-way~일방 통행의 | one-to-one~일대일의
+
+@ classical-things | 고전 어근 · 재료와 일상
+acer | acer / acr | 날카롭다 | acrid~톡 쏘는, 매캐한 | acrimony~신랄함 | acrimonious~험악하고 신랄한 | exacerbate~악화시키다 | acerbate~쓰게 하다, 자극하다 | acerbic~신랄한
+acu | acu | 끝이 뾰족하다 | acute~급성의, 날카로운 | acuity~예민함, 시력 | acumen~통찰력 | acupuncture~침술 | acupressure~지압 | acuminate~끝이 뾰족한
+aur-ear | aur / auricul | 귀 | aural~귀의, 청각의 | auricle~귓바퀴 | auricular~귀의, 귓바퀴 모양의 | binaural~양쪽 귀를 위한 | monaural~한쪽 귀의, 단일 채널의 | auscultation~청진
+argent | argent | 은 | argent~은, 은빛 | argentiferous~은을 함유한 | argentous~낮은 산화 상태의 은을 함유한 | argentic~높은 산화 상태의 은을 함유한 | argentite~휘은석 | argentometry~은 적정법
+cing | cing / cinct | 둘러매다 | cincture~띠, 허리띠 | succinct~간결한 | precinct~구역 | enceinte~성곽으로 둘러싼 구역, 임신한 | cinch~안장띠, 쉬운 일 | cinctured~띠를 두른
+flagr | flagr | 불타다 | flagrant~노골적인, 극악한 | flagrancy~노골적 위반 | flagrantly~노골적으로 | conflagration~대화재, 큰 분쟁 | conflagrant~불타는 | flagrance~노골적인 위반의 성격
+glut | glut / glutin | 아교, 달라붙다 | glue~접착제 | gluten~글루텐 | glutinous~끈끈한 | agglutinate~응집시키다 | agglutination~응집, 교착 | agglutinative~교착적인
+glob | glob | 구, 덩어리 | globe~지구, 구체 | global~세계적인 | globalization~세계화 | globular~구형의 | globule~작은 구체, 방울 | globulin~글로불린
+gran | gran | 곡식 낟알, 작은 알 | grain~곡물, 낟알 | granary~곡물 창고 | granule~과립 | granular~알갱이 모양의, 세분된~The report uses _____ sales data, broken down by store and by hour. | granulate~과립으로 만들다 | granularity~세분도
+plum-feather | plum | 깃털 | plume~깃털, 연기 기둥 | plumage~깃털, 깃털 전체 | plumed~깃털 장식이 달린 | plumose~깃털 모양의 | deplume~깃털을 뽑다 | plumule~어린싹
