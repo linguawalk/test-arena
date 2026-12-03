@@ -1,0 +1,8 @@
+---
+layout: toeic-listening
+title: "Part 3 · 대화"
+permalink: /toeic/listening/part3-set-08.html
+lc_part: part3
+lc_batch: 8
+lc_offset: 70
+---

@@ -1,0 +1,80 @@
+# 장소 변경
+Zira|Hi, this is {person} from the {dept}. I'm calling about the {event} on {day}. The room we booked is being painted, and we won't be able to use it.
+David|I can reserve {room} for you. It's free at {time}, so you can keep your original start time. It has space for your whole group.
+Zira|That will work. I'll tell the participants about the room change. Could you update the electronic sign outside the old room?
+David|Certainly. I'll change the display now.
+? Why does the woman call?|To find another room|To change the meeting time|To order paint|To change the date|기존 장소가 도색 중이라 사용할 수 없다. 새 장소를 확보하는 전화다.
+? What will stay the same?|The start time|The room|The sign outside the room|The room reservation number|keep your original start time이 시간은 유지된다는 단서다.
+? What will the man do next?|Update a display|Email the participants|Paint a room|Prepare additional chairs|남성은 전자 안내판을 수정하고, 참가자 연락은 여성이 맡는다.
+# 수량 정정
+David|I just checked the {doc}. It shows that we requested {count} units, but two of them were listed twice.
+Zira|Thanks for noticing. I'll remove the duplicates. It shouldn't affect the delivery date, but we need to let the {dept} know before they pay the bill.
+David|Could you telephone {person} about it? They're processing the payment this afternoon.
+Zira|I'll call right now. Then I'll send you the corrected file.
+? What problem does the man report?|Some items were entered twice.|A delivery arrived late.|The wrong department paid the bill.|A file could not be opened.|two of them were listed twice가 중복 기재를 뜻한다.
+? What does the woman say will probably stay the same?|The delivery date|The number of items|The amount on the bill|The contents of the file|수량은 수정하지만 shouldn't affect the delivery date라는 말에서 배송일은 유지된다고 본다.
+? What will the woman do first?|Make a phone call|Send the updated file|Pay the bill|Arrange a second delivery|I'll call right now. Then ...의 순서에 주목한다.
+# 장비 대여
+Zira|We need a {tool} for the {event} tomorrow. The one in {room} has stopped working.
+David|There's a spare in the {dept}. It can be collected any time after {time}, but we need it back by the end of the day.
+Zira|I'll pick it up and bring it back after the session. Should I speak to {person}?
+David|Yes. I'll let them know to expect you.
+? What are the speakers arranging?|Borrowing a piece of equipment|Ordering new furniture|Changing tomorrow's event|Training a technician|기존 장비가 고장 나 예비 장비를 빌리려는 상황이다.
+? When can the replacement be collected?|After {time}|Before the office opens|After the session ends|The following morning|any time after {time}가 수령 조건이다.
+? What does the man offer to do?|Notify {person}|Return the equipment|Cancel the session|Carry the equipment to {room}|남성이 맡는 일은 수령 담당자에게 미리 알리는 것이다.
+# 방문객 안내
+David|Hello, I have an appointment with {person} at {time}. I usually come through the main entrance, but the door is locked.
+Zira|That entrance is closed for maintenance today. Walk past the loading area and use the side entrance. Please check in there before going upstairs.
+David|I left my company badge at home. Can I still check in?
+Zira|Of course. A driver's license is fine. I'll let the office know that you're on your way.
+? What prompted the man to call?|He cannot enter through the usual door.|He needs to cancel his appointment.|He is unable to reach the office by phone.|He has lost his driver's license.|main entrance의 문이 잠겨 평소 동선을 쓸 수 없다.
+? What is the man told to do at the side entrance?|Check in|Collect a package|Meet a technician|Wait for {person}|check in there before going upstairs에서 출입 등록이 먼저다.
+? What can the man use instead of his company badge?|A driver's license|A business card|A booking email|A credit card|안내자가 허용한 대체 신분증은 driver's license다.
+# 문서 접근
+Zira|Have you had a chance to read the {doc}? I sent the link yesterday, but the {dept} says no one there can open it.
+David|The link is restricted to our team. I can change the sharing settings so they can view it, or would you rather send a copy?
+Zira|Please change the settings. We need everybody looking at the same version because {person} is making updates today.
+David|All right. I'll send a fresh link when it's ready.
+? Why are the recipients unable to open the document?|Access is restricted.|Their copies are damaged.|They received the wrong attachment.|Their computers are being replaced.|파일 자체 문제가 아니라 팀에 제한된 공유 권한이 이유다.
+? Why does the woman prefer sharing a link?|The document will be updated.|The file is too large to copy.|The recipients cannot use email.|The printer is out of paper.|업데이트가 예정되어 있어 사람들이 같은 버전을 봐야 한다.
+? What will the man send?|A new link|A printed document|A list of team members|A password reminder|fresh link를 보내겠다는 마지막 발화가 근거다.
+# 세 사람의 행사 준비
+Zira|We're meeting in {room} at {time} for the {event}. There are {count} names on the registration list, but the room only has enough seats for the original group.
+David|I can ask the {dept} to lend us some extra chairs. I know where they're stored.
+Mark|Great. I'll put the new name cards near the entrance and check the {tool}. We still need it for the opening.
+Zira|Thanks. I'll stay here to welcome people as they arrive.
+? What problem does the woman mention?|There may not be enough seats.|The entrance will be closed.|The room is still locked.|Some registrations were canceled.|새 등록 인원까지 앉힐 의자가 부족할 수 있다.
+? What does the first man offer to arrange?|Extra chairs|A larger name card|An equipment repair|An earlier start time|David가 다른 부서에 의자를 빌릴 수 있다고 한다.
+? What will the second man do?|Set out name cards|Welcome arriving guests|Ask to borrow chairs|Change the room booking|Mark의 역할은 이름표 배치와 장비 점검이다. 인사나 의자 담당과 구별한다.
+# 장소 선택표
+David|I'm looking for a room for the {event}. We need it on {day}, after lunch, and there must be a screen.
+Zira|Look at the booking table. Some of the rooms have a screen, but the ones on the upper floor aren't free that day.
+David|I see a suitable room on the list. Can I book it from my phone?
+Zira|Yes. Use the room booking page and enter the name of your event.
+? What is the man trying to arrange?|A place for an event|A replacement phone|A repair to a screen|A lunch reservation|room for the {event}가 목적이다.
+? Look at the graphic. Which room should the man choose?|{fit}|{early_room}|{no_screen}|{wrong_day}|요일·오후·스크린 세 조건이 모두 맞는 행을 찾는다. 하나만 맞는 보기에 주의한다.
+? How should the man make the booking?|Use the booking page|Phone the upper floor|Fill out a paper form|Talk to the event guests|휴대전화로 예약 페이지를 이용하라는 안내다.
+# 표현의 의도
+Zira|I thought we could add another speaker to the {event}. {person} volunteered to give a short presentation.
+David|Have you seen the schedule? We promised the last speaker a full half hour, and everyone has to leave {room} by {later}.
+Zira|Good point. I'll ask {person} to join our next event instead.
+David|Thanks. Let me know if you want help with that invitation.
+? What does the woman propose at first?|Adding a speaker|Extending a room reservation|Inviting fewer participants|Replacing the last speaker|add another speaker가 초반 제안이다.
+? What does the man imply by saying “Have you seen the schedule?”|There is no time for another talk.|He has lost a copy of the schedule.|He did not receive an invitation.|Another speaker has already canceled.|마지막 발표 시간과 퇴실 시각을 들어 추가 발표가 어렵다고 우회적으로 말한다.
+? What does the woman decide to do?|Invite {person} to a later event|Cancel the last talk|Ask for a different room|Extend the event|이번 일정 대신 다음 행사에 참여를 요청하기로 한다.
+# 배송 방식
+David|Can someone from the {dept} collect the shipment this afternoon? The courier can't deliver it until {day}, and we need it for the {event}.
+Zira|I'll check whether {person} can drive over. Is there paperwork to show at the pickup counter?
+David|Just the {doc}. It's already printed in {room}.
+Zira|All right. I'll get the document before I call.
+? Why do the speakers consider collecting a shipment?|Delivery will be too late.|The delivery address is incorrect.|They want to return the items.|They cannot identify the courier.|행사에 필요한 물건인데 배송은 늦으므로 직접 수령한다.
+? What must be shown at the pickup counter?|The {doc}|A driver's license|An event ticket|A shipping label|just the {doc}에서 필요한 서류를 지정한다.
+? What will the woman do before making a call?|Pick up a document|Visit the courier|Deliver the shipment|Call the event organizer|before I call 앞의 get the document가 먼저다.
+# 고객 요청
+Zira|Hello. I'm reviewing the {doc} for your {event}. I see you've requested {count} places. Is that still the number you need?
+David|Actually, one person can't attend. Can we keep the reservation in {room} and reduce the total by one?
+Zira|Yes. Our policy allows changes until {time} the day before the event. I'll update your booking now.
+David|Thank you. Please email the confirmation to {person}, who handles our bookings.
+? What change does the man request?|One fewer place|A different room|A later deadline|One more place|reduce the total by one이 요청이다.
+? What point about the policy does the woman explain?|When changes can be made|What payment methods are accepted|How long the event lasts|Where visitors can park|행사 전날의 정해진 시각까지 변경 가능하다는 정책을 설명한다.
+? Who should receive the confirmation?|{person}|The last participant|A maintenance worker|The parking attendant|마지막에 {person}이 예약을 담당하므로 확인서를 보내 달라고 한다.

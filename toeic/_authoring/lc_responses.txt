@@ -1,0 +1,39 @@
+# Question | Correct response | Distractor | Distractor | Korean rationale
+Where did you leave the {doc}?|On the counter in {room}.|I left the office at {time}.|Yes, I reviewed it.|where가 묻는 것은 문서가 놓인 장소다. 퇴근 시간이나 검토 여부로 답할 수 없다.
+Who can approve the {doc}?|{person} can sign off on it.|The deadline is {day}.|I left it in {room}.|who에는 담당자로 답한다. sign off on은 승인하다라는 뜻이다.
+When do we need the {doc}?|By {time} on {day}.|The {dept} requested it.|I'll put the document in {room}.|when이 요구하는 시간 정보는 기한이다.
+Why wasn't the {doc} ready?|We were waiting for {person}'s approval.|It's in a folder in {room}.|I can print it at {time}.|why는 지연 이유를 묻는다. 승인을 기다렸다는 말이 원인이다.
+How many copies of the {doc} should I print?|Just {count}, one for each reviewer.|Use the printer in {room}.|I'll review it on {day}.|how many는 부수를 묻는다. 장소나 검토 일정은 수량이 아니다.
+Which version of the {doc} should I use?|Use the one labeled final.|At {time}, if possible.|We have {count} reviewers.|which는 판본을 고르는 질문이다. final이라고 표시된 판본이 답이다.
+How can I share the {doc} with {person}?|Upload it to the shared folder.|{person} left at {time}.|The meeting is on {day}.|how가 묻는 전달 방법은 공유 폴더에 올리는 것이다.
+Whose initials are on the {doc}?|Those are {person}'s.|I printed {count} copies.|It was ready at {time}.|whose는 소유 관계를 묻는다. 이름에 소유격을 붙여 답할 수 있다.
+What needs to be changed in the {doc}?|The date in the first paragraph.|It's being reviewed in {room}.|Yes, I have a copy.|what은 바꿔야 할 항목을 묻는다. 첫 문단의 날짜가 그 항목이다.
+What time does the {event} start?|It's scheduled for {time}.|We sent the invitations last week.|The {dept} organized it.|질문은 행사 시작 시각을 묻는다. 초대장 발송과 주관 부서는 별개의 정보다.
+Where is the {event} being held?|In {room}, just down the hall.|It lasts about an hour.|{person} will open the event.|행사 장소를 묻는다. 진행 시간과 개회 담당자에 이끌리지 않는다.
+How long will the {event} last?|About forty-five minutes.|We start at {time}.|It's for the {dept}.|how long은 지속 시간이다. 시작 시각을 뜻하는 at와 구분한다.
+Do you know whether {person} has arrived?|I just saw them go into {room}.|The shuttle takes twenty minutes.|It was delivered at noon.|방금 방으로 들어가는 모습을 봤다는 말로 도착을 간접 확인한다.
+Has the {doc} been sent to {person} yet?|I'm still waiting for one signature.|It's addressed to the {dept}.|{person} sent two packages.|미발송 상태의 이유가 아직 서명을 기다린다는 말에 담겨 있다.
+Can I borrow the {tool} this afternoon?|Sure. Just return it before closing.|I borrowed a book yesterday.|The {event} starts at {time}.|허락 요청에 수락과 반납 조건을 제시하는 답이 맞다.
+Could you bring the {doc} to {room}?|I'll drop it off before the meeting.|The room is on the second floor.|I brought it up at the last meeting.|가져다 달라는 요청에는 전달하겠다는 행동 약속이 자연스럽다. bring up은 여기서 화제로 꺼내다라는 뜻이다.
+Would you mind checking the {doc} again?|Not at all. I'll read it now.|The checklist is in {room}.|I checked out of the hotel.|Would you mind에 Not at all로 답하면 부탁을 받아들이는 뜻이다. 뒤의 지금 읽겠다는 말로 확인한다.
+Would you prefer to meet on {day} or next week?|Next week would give us more time.|Yes, I attended the meeting.|We usually meet in {room}.|or가 제시한 두 시점 중 하나를 선택해야 한다.
+Why don't we ask {person} to lead the {event}?|Good idea. They know the topic well.|Because I didn't get an invitation.|The event was in {room}.|Why don't we는 이유 질문처럼 들리지만 제안이다. 제안을 수락하는 말이 맞다.
+Should we print the {doc} or send a digital copy?|Send it electronically. It's faster.|The printer needs more paper.|The copy is {count} pages.|두 전달 방식 중 전자 발송을 선택한 답이다.
+Is {room} free at {time}?|The calendar shows a meeting there then.|It's next to the elevator.|There is no fee for staff.|free는 이 문맥에서 사용 가능하다는 뜻이다. 그 시간에 회의가 잡혀 있으면 사용할 수 없다.
+You reserved {room} for the {event}, didn't you?|Yes, I have the booking confirmation.|I reserved seats on a train.|The room has {count} windows.|부가의문문은 특정 회의실 예약을 확인한다. 예약 확인서가 근거다.
+Didn't {person} order a new {tool}?|Yes, it's due to arrive on {day}.|It's out of order again.|The files are in alphabetical order.|새 물건 주문을 확인하는 질문이다. out of order는 고장, alphabetical order는 배열 순서다.
+The {tool} isn't working.|I'll ask the support team to take a look.|I'm working until {time}.|It fits on the shelf.|기기 고장이라는 진술에는 점검해 달라는 대응이 자연스럽다.
+Our {event} will have more guests than expected.|I'll arrange for a bigger room.|The last guest left at {time}.|The event went well last year.|예상보다 인원이 많다는 문제에 더 넓은 방을 마련하겠다는 말이 대응한다.
+The printed {doc} is missing its last page.|I'll print a complete copy.|Yes, I visited {room}.|The printer was bought on {day}.|인쇄 누락을 해결하려면 완전한 사본을 준비한다.
+I haven't received the link to the {event}.|I'll resend the invitation now.|The event took about an hour.|{person} has a key to {room}.|링크를 못 받았다는 말에는 링크가 담긴 초대장을 다시 보내는 답이 어울린다.
+What did you think of the {event}?|The examples made it easy to follow.|It begins at {time}.|I thought the date was {day}.|What did you think of는 평가를 묻는다. 시간이나 날짜가 답이 아니다.
+How often do you update the {doc}?|Once a week, usually on {day}.|I'll need it in about an hour.|It's on the shared drive.|how often이 묻는 것은 빈도다. once a week가 그 정보를 준다.
+How much does it cost to replace the {tool}?|About fifty dollars, including delivery.|We need {count} replacements.|It's less than a meter long.|how much와 cost는 여기서 금액을 묻는다. 수량이나 크기가 아니다.
+Do we have to attend the {event} in person?|No, the organizer will provide a video link.|It takes place in {room}.|{count} people have registered.|대면 참석 의무를 묻는다. 온라인 링크가 대안을 제시한다.
+Could we move the {event} to a later time?|I can check whether the room is free after {time}.|We moved the chairs yesterday.|I don't live far from {room}.|일정을 미루자는 요청이다. 더 늦은 시각에 공간을 확인하겠다는 답이 적절하다.
+I think I left my {tool} in {room}.|I'll check the lost-and-found desk for you.|I usually turn left at the stairs.|The {event} ended at {time}.|left는 여기서 물건을 두고 왔다는 뜻이다. 분실물 확인이 적절하다.
+Could you tell me how to get to {room}?|Take the elevator to the third floor.|I got the {doc} yesterday.|It's free until {time}.|장소까지 가는 방법을 물으므로 엘리베이터 방향 안내가 맞다.
+Have you decided who will present the {doc}?|Yes, {person} will go first.|I decided to print two copies.|The present was from the {dept}.|발표할 사람을 골랐는지 묻는다. 발표자 이름을 직접 답한다.
+Are there any spare copies of the {doc}?|There should be a few in {room}.|I spared no expense.|It was changed on {day}.|spare copies는 여분의 사본이다. 수량과 위치를 알려 주는 답을 고른다.
+Can you stay until the {event} ends?|I have to catch the {time} train.|It ended last {day}.|The meeting room has {count} seats.|떠나야 할 이유를 밝히는 간접적인 거절이다. 종료 시점을 과거로 바꾼 보기에 주의한다.
+What's the best way to reach {person}?|Send a message through the staff portal.|It's only five minutes away.|We reached the sales target.|reach는 여기서 사람에게 연락하다라는 뜻이다. 물리적 거리와 목표 달성은 다른 의미다.

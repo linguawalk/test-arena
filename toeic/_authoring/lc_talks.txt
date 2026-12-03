@@ -1,0 +1,50 @@
+# 운영 공지
+Zira|Attention, staff. The {dept} will be testing the building's alarm system on {day} starting at {time}. During the test, you may hear the alarm more than once. Please stay at your desk unless a floor marshal tells you otherwise. If you are expecting a visitor, let them know about the test when they arrive. From {later}, regular operations will resume. Report any problems to {person} through the staff portal.
+? What is the speaker announcing?|A scheduled alarm test|A real fire emergency|An early building closure|A change in visitor fees|testing the building's alarm system이 목적이다.
+? What should employees do when they hear the test alarm?|Remain at their desks unless instructed otherwise|Use the nearest staircase immediately|Report to {room}|Call all visitors to cancel meetings|점검 중에는 층 안내 담당자의 별도 지시가 없으면 자리에 남는다.
+? Who should receive reports of problems?|{person}|A visitor at reception|A courier|The next floor marshal on duty|마지막 문장에서 사내 포털을 통해 {person}에게 보고하라고 한다.
+# 전화 메시지
+David|Hello, this is {person} calling from the {dept} about the {doc} you sent yesterday. We received it, but the last page was missing from the file. Could you send only that page before {time} on {day}? There's no need to submit the entire document again. Once we receive the missing page, we'll check the file and send you a confirmation. If you have questions, please reply to the email address that sent your receipt.
+? Why is the speaker calling?|A document is incomplete.|A payment has been declined.|A parcel was delivered to the wrong address.|An appointment has been canceled.|제출은 되었지만 마지막 쪽이 빠졌기 때문이다.
+? What is the listener asked to send?|Just the last page|The entire document again|A copy of the receipt|A new email address|only that page와 no need to submit the entire document가 범위를 제한한다.
+? What will the department do after receiving the requested item?|Send a confirmation|Make a telephone appointment|Request a new payment|Return the original receipt|누락 부분을 확인한 뒤 확인 메시지를 보낸다.
+# 행사 첫 안내
+Mark|Welcome to the {event}. Before we get started, please take a copy of the {doc} from the table near the entrance. You'll need it in the group activity after the break. At {time}, we'll begin with a short presentation by {person}. When the presentation finishes, please remain in {room}. We'll set up the groups here. If you need a pencil or extra paper, ask the staff member by the door.
+? Who is the most likely audience?|Event attendees|Delivery drivers|Job applicants waiting for interviews|Staff repairing the room|welcome과 group activity가 실제 행사 참가자에게 하는 안내임을 보여 준다.
+? Why should listeners take a copy of the document?|They will use it in a group activity.|They must sign it before leaving.|It contains a parking permit.|They have to pass it to the next speaker.|활동 시간에 문서를 사용한다고 안내한다.
+? Where should listeners go after the presentation?|They should stay in {room}.|They should wait in the hallway.|They should go back to the entrance.|They should move to the reception area.|remain in {room}에서 장소 이동이 없음을 확인한다.
+# 교통과 출입
+Zira|This is a transportation update for everyone attending the {event} on {day}. The parking lot near the main entrance will be closed while the surface is repaired. Please park in the gravel lot behind the building. A shuttle will leave that lot every ten minutes beginning at {time}. Anyone carrying equipment can still use the loading area, but vehicles must move to the gravel lot right after unloading. A building map is attached to your confirmation email.
+? Why will the usual parking lot be closed?|Its surface is being repaired.|It has been reserved for employees.|A shuttle will be parked there.|Visitors will be using the main entrance.|while the surface is repaired가 폐쇄 이유다.
+? How often will the shuttle run?|Every ten minutes|Every half hour|Once at {time}|Only once in the afternoon|beginning at의 시작 시각과 every ten minutes의 배차 간격을 구분한다.
+? Where can listeners find a building map?|With their confirmation email|On the shuttle|At the loading area|Inside {room}|attached to your confirmation email이 지도를 받을 곳이다.
+# 장비 관리
+David|A reminder from the {dept}. The {tool} in {room} will be unavailable on {day} while the software is updated. If you need it for a morning assignment, reserve the spare through the staff portal before you arrive. There is no need to bring it back until closing. After {later}, the original equipment should be ready to use again. Please contact {person} if the screen still shows an error after the update.
+? Why will the equipment be unavailable?|Its software will be updated.|It will be moved to another building.|A morning class has reserved it.|It is being returned to a supplier.|software is updated가 사용 제한의 이유다.
+? What should staff do before coming in for a morning assignment?|Reserve the spare equipment online|Bring in their own equipment|Move the assignment to {room}|Install the software themselves|포털에서 예비 장비를 예약하는 것이 아침 과제의 해결책이다.
+? When will the original equipment likely be ready?|After {later}|Before the building opens|During the morning assignment|At the end of next week|After {later}가 복귀 시점이다.
+# 표 연계 안내
+Mark|Here's an update about the {event}. If your department still needs a room on {day}, please choose an afternoon session in a room with a screen. The morning sessions are already full, and the rooms available on other days won't work for this event. The booking table shows the available rooms. When you've made your choice, please send the room number to {person} by the end of the day.
+? What kind of room do listeners need?|One with a screen|One beside the elevator|One with a separate entrance|One with additional storage|조건 중 장비에 해당하는 것은 화면이다.
+? Look at the graphic. Which room should listeners choose?|{fit}|{early_room}|{no_screen}|{wrong_day}|요일과 오후 시간, 화면 유무를 표에 함께 적용한다.
+? What information should listeners send?|The chosen room number|All participants' names|The final presentation file|The name of the next event|send the room number가 요청한 정보다.
+# 물품 회수
+Zira|This announcement is for staff who borrowed materials from the {dept} for the {event}. Please return all items to {room} no later than {time} on {day}. The office has a list of who borrowed each item. If an item was damaged, leave it in the marked container and add a short note explaining what happened. You'll receive an email once your return has been recorded. Thank you for helping us get the supplies ready for the next group.
+? Who is the message intended for?|Staff who borrowed materials|People registering for an upcoming event|Customers returning purchases|Technicians inspecting a conference room|안내 첫 문장은 행사 물품을 빌린 직원을 청중으로 지정한다.
+? What should someone do with a damaged item?|Put it in a marked container with a note|Repair it before bringing it back|Throw it away|Leave it at their desk|파손 시 지정된 통에 넣고 상황을 적은 메모를 남긴다.
+? How will the return be confirmed?|By email|By a posted list|By telephone|On a printed event ticket|회수 기록이 처리되면 이메일로 확인해 준다.
+# 숙박·장소 교체
+David|This is {person} with a change to the plan for the {event}. We have to move the event to {room} because the original room will be used for a live broadcast. We are keeping the same start time, {time}, on {day}. If you printed the old {doc}, please discard it and download the revised version from the staff portal. The new version includes the location and instructions for visitors entering the building after business hours.
+? Why is the event moving?|The original room is needed for a broadcast.|The event attracted too many participants.|The building closes earlier than usual.|The staff portal is offline.|기존 행사실을 방송에 써야 하기 때문이다.
+? What remains the same?|The event start time|The room number|The visitor instructions|The document version|keeping the same start time에서 시간이 유지된다.
+? Where can the revised document be found?|On the staff portal|Near the main entrance|In the original room|In an email attachment|download the revised version from the staff portal이 근거다.
+# 말의 의도
+Mark|Before we publish the {doc}, there's one point I want to raise. More than half the respondents tested the new process during the quietest hours of the day. We should take the results with a grain of salt. On {day}, {person} will gather a second round of feedback during peak hours. If you have any notes about delays or equipment failures, send them to the {dept} before {later}. We'll then update the document before it is published.
+? What is the speaker discussing?|How to interpret some feedback|How to organize a safety workshop|How to purchase a replacement|How to choose a room|응답을 해석하는 데 표본의 시간대가 중요하다는 담화다.
+? What does “take the results with a grain of salt” mean here?|Do not draw a firm conclusion yet.|Remove all responses from the document.|Publish the results immediately.|Ask respondents to change their answers.|조용한 시간대에 시험한 응답자가 많아 혼잡 시간대 자료를 더 수집해야 한다는 뜻이다.
+? What should listeners submit?|Notes on delays or failures|A new meeting reservation|A list of survey volunteers|A copy of the final document|마지막 요청은 지연이나 장비 고장에 관한 메모다.
+# 훈련 등록
+Zira|Registration for the {event} opens on {day} at {time}. There are {count} places in the first session, and we'll open a second session if those places fill up. Please register through the staff portal using your work email address. If you are placed on the waiting list, do not submit a second registration. The system will send you a message when a place becomes available. Questions about eligibility should be sent to {person}.
+? What is the announcement mainly about?|How to register for an event|How to get an ID card|How to reserve office equipment|How to request travel reimbursement|registration의 개시 시점과 방법을 안내하는 담화다.
+? What might happen if the first session fills up?|A second session will open.|The event will be canceled.|Registrants will be asked to pay a fee.|The first session will be moved online.|자리가 모두 차면 두 번째 회차를 열겠다는 조건을 제시한다.
+? What should people on the waiting list do?|Wait for a message from the system|Send a registration every day|Use a personal address to apply again|Go to {room} without registering|대기자는 중복 등록하지 않고 공석 안내 메시지를 기다린다.

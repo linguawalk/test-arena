@@ -1,0 +1,11 @@
+# Document | Name | Event | Room | Department | Day | Early time | Later time | Equipment | Count
+repair request|Maya|safety workshop|Room 201|facilities department|Monday|nine thirty|eleven fifteen|label printer|six
+purchase order|Leo|supplier briefing|Room 312|purchasing department|Tuesday|ten o'clock|one thirty|projector|eight
+training schedule|Nina|orientation session|Studio Six|training department|Wednesday|eight forty-five|two fifteen|tablet|ten
+budget summary|Omar|budget review|Room 415|finance department|Thursday|eleven o'clock|three thirty|portable microphone|twelve
+delivery plan|Rosa|logistics briefing|Room 214|distribution department|Friday|nine fifteen|four o'clock|barcode scanner|four
+campaign brief|Keira|product demonstration|Studio Four|marketing department|Monday|ten thirty|three fifteen|display monitor|nine
+candidate list|Daniel|interview workshop|Room 508|personnel department|Tuesday|eight thirty|two forty-five|headset|seven
+service report|Lena|customer service seminar|Room 306|customer service department|Wednesday|eleven thirty|four fifteen|webcam|five
+booking confirmation|Marcus|visitor briefing|Room 211|events department|Thursday|nine forty-five|one fifteen|portable speaker|eleven
+inspection checklist|Rivera|maintenance meeting|Room 407|operations department|Friday|ten fifteen|three forty-five|document scanner|fifteen
