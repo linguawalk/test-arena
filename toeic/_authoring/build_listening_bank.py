@@ -42,7 +42,7 @@ def choices_audio(q, voice):
     return [line(voice, f"{letter}. {text}") for letter, text in zip(LETTERS, q["options"])]
 
 
-def photographs(rng):
+def original_photographs(rng):
     for round_index in range(4):
         for i, (file, region, evidence, true, false) in enumerate(records("photos")):
             if region == "-" and round_index == 3:
@@ -53,6 +53,18 @@ def photographs(rng):
             if region != "-":
                 image["region"] = region
             yield dict(questions=[q], lines=choices_audio(q, "Zira"), image=image)
+
+def distinct_photographs(rng):
+    # Keep the original recordings for the first appearance of each scene.
+    original = list(original_photographs(rng))
+    for index, group in enumerate(original[4:20], 9):
+        yield {**group, "id": f"p1-{index:03}"}
+
+    options_rng = Random(24109)
+    for index, (file, region, correct, incorrect, note) in enumerate(records("photos_distinct"), 21):
+        q = question(options_rng, "", correct, incorrect.split("~"), note)
+        scene = dict(file=file, alt=f"사진 묘사 연습 장면 {index}", region=region)
+        yield dict(id=f"p1-v2-{index:03}", questions=[q], lines=choices_audio(q, "Zira"), image=scene)
 
 
 def responses(rng, contexts):
@@ -103,7 +115,7 @@ def build():
     rng = Random(46820)
     contexts = [dict(zip(KEYS, row, strict=True)) for row in records("contexts")]
     parts = json.loads((AUTHORING / "listening_seed.json").read_text(encoding="utf-8-sig"))
-    groups = [photographs(rng), responses(rng, contexts),
+    groups = [distinct_photographs(rng), responses(rng, contexts),
               longer(rng, "dialogs", contexts), longer(rng, "talks", contexts)]
     folder = ROOT / "toeic" / "listening"
     for i, ((key, part), added) in enumerate(zip(parts.items(), groups), 1):
@@ -117,12 +129,19 @@ def build():
         number = 0
         for sequence, group in enumerate(sets, 1):
             if sequence > len(seeds):
-                group.update(id=f"p{i}-{sequence:03}", title=f"{label} {sequence}", extension="mp3")
+                group.setdefault("id", f"p{i}-{sequence:03}")
+                group.update(title=f"{label} {sequence}", extension="mp3")
             for q in group["questions"]:
                 number += 1
                 q["number"] = number
         assert number == (80,320,300,300)[i-1], (key, number)
         assert len({tuple(turn["text"] for turn in group["lines"]) for group in sets}) == len(sets)
+        if i == 1:
+            scenes = {(g["image"]["file"], g["image"].get("region")) for g in sets}
+            spoken_options = {option.casefold().strip() for g in sets for q in g["questions"]
+                              for option in q["options"]}
+            assert len(scenes) == number
+            assert len(spoken_options) == number * 4
         part.update(sets=sets, count=number, batch_size=size, batches=[])
         for batch, start in enumerate(range(0,len(sets),size),1):
             page = key if batch == 1 else f"{key}-set-{batch:02}"

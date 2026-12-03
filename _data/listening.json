@@ -172,170 +172,6 @@
           {
             "prompt": "",
             "options": [
-              "A box is balanced on the woman's shoulder.",
-              "A woman is standing beside a set of shelves.",
-              "The cartons are stacked on a wooden desk.",
-              "The woman is seated on the lowest shelf."
-            ],
-            "answer": "B",
-            "note": "직원이 상자를 두 손으로 잡고 있고, 철제 선반 여러 단에 종이 상자가 놓여 있습니다.",
-            "number": 5
-          }
-        ],
-        "lines": [
-          {
-            "speaker": "Zira",
-            "text": "A. A box is balanced on the woman's shoulder."
-          },
-          {
-            "speaker": "Zira",
-            "text": "B. A woman is standing beside a set of shelves."
-          },
-          {
-            "speaker": "Zira",
-            "text": "C. The cartons are stacked on a wooden desk."
-          },
-          {
-            "speaker": "Zira",
-            "text": "D. The woman is seated on the lowest shelf."
-          }
-        ],
-        "image": {
-          "file": "shelf.png",
-          "alt": "사진 묘사 연습 장면 1"
-        },
-        "id": "p1-005",
-        "title": "사진 5",
-        "extension": "mp3"
-      },
-      {
-        "questions": [
-          {
-            "prompt": "",
-            "options": [
-              "A bicycle is leaning against a bench.",
-              "The benches are unoccupied.",
-              "The path is covered with wooden boards.",
-              "People are resting on the benches."
-            ],
-            "answer": "B",
-            "note": "길가의 두 벤치는 비어 있고, 벤치 뒤에는 나무가 있으며 길은 포장되어 있습니다.",
-            "number": 6
-          }
-        ],
-        "lines": [
-          {
-            "speaker": "Zira",
-            "text": "A. A bicycle is leaning against a bench."
-          },
-          {
-            "speaker": "Zira",
-            "text": "B. The benches are unoccupied."
-          },
-          {
-            "speaker": "Zira",
-            "text": "C. The path is covered with wooden boards."
-          },
-          {
-            "speaker": "Zira",
-            "text": "D. People are resting on the benches."
-          }
-        ],
-        "image": {
-          "file": "bench.png",
-          "alt": "사진 묘사 연습 장면 2"
-        },
-        "id": "p1-006",
-        "title": "사진 6",
-        "extension": "mp3"
-      },
-      {
-        "questions": [
-          {
-            "prompt": "",
-            "options": [
-              "The people are seated across from each other.",
-              "The document is inside a closed drawer.",
-              "The woman is holding up a laptop.",
-              "A man is writing on a whiteboard."
-            ],
-            "answer": "A",
-            "note": "두 동료가 테이블 맞은편에 앉아 펼친 문서를 보고, 한 사람이 문서의 한 곳을 가리킵니다.",
-            "number": 7
-          }
-        ],
-        "lines": [
-          {
-            "speaker": "Zira",
-            "text": "A. The people are seated across from each other."
-          },
-          {
-            "speaker": "Zira",
-            "text": "B. The document is inside a closed drawer."
-          },
-          {
-            "speaker": "Zira",
-            "text": "C. The woman is holding up a laptop."
-          },
-          {
-            "speaker": "Zira",
-            "text": "D. A man is writing on a whiteboard."
-          }
-        ],
-        "image": {
-          "file": "meeting.png",
-          "alt": "사진 묘사 연습 장면 3"
-        },
-        "id": "p1-007",
-        "title": "사진 7",
-        "extension": "mp3"
-      },
-      {
-        "questions": [
-          {
-            "prompt": "",
-            "options": [
-              "A rider is fastening a helmet.",
-              "The rack is inside a shop.",
-              "A basket is attached to the front of one bicycle.",
-              "The basket is behind the rear wheel."
-            ],
-            "answer": "C",
-            "note": "보도에 자전거 두 대가 거치되어 있고 한 대에는 앞바구니가 달려 있습니다.",
-            "number": 8
-          }
-        ],
-        "lines": [
-          {
-            "speaker": "Zira",
-            "text": "A. A rider is fastening a helmet."
-          },
-          {
-            "speaker": "Zira",
-            "text": "B. The rack is inside a shop."
-          },
-          {
-            "speaker": "Zira",
-            "text": "C. A basket is attached to the front of one bicycle."
-          },
-          {
-            "speaker": "Zira",
-            "text": "D. The basket is behind the rear wheel."
-          }
-        ],
-        "image": {
-          "file": "bike.png",
-          "alt": "사진 묘사 연습 장면 4"
-        },
-        "id": "p1-008",
-        "title": "사진 8",
-        "extension": "mp3"
-      },
-      {
-        "questions": [
-          {
-            "prompt": "",
-            "options": [
               "A violin is resting in a case.",
               "The instrument is hanging on a wall.",
               "The lid is shut.",
@@ -343,7 +179,7 @@
             ],
             "answer": "A",
             "note": "열린 케이스 안에 현악기와 활이 있고, 케이스는 나무 탁자 위에 놓여 있습니다.",
-            "number": 9
+            "number": 5
           }
         ],
         "lines": [
@@ -370,7 +206,7 @@
           "region": "tl"
         },
         "id": "p1-009",
-        "title": "사진 9",
+        "title": "사진 5",
         "extension": "mp3"
       },
       {
@@ -385,7 +221,7 @@
             ],
             "answer": "A",
             "note": "앞치마를 입은 직원이 빈 금속 쟁반을 두 손으로 들고 있고 뒤에 오븐이 있습니다.",
-            "number": 10
+            "number": 6
           }
         ],
         "lines": [
@@ -412,7 +248,7 @@
           "region": "tr"
         },
         "id": "p1-010",
-        "title": "사진 10",
+        "title": "사진 6",
         "extension": "mp3"
       },
       {
@@ -427,7 +263,7 @@
             ],
             "answer": "C",
             "note": "빈 쇼핑 카트 두 대가 유리문 근처 바닥에 나란히 서 있습니다.",
-            "number": 11
+            "number": 7
           }
         ],
         "lines": [
@@ -454,7 +290,7 @@
           "region": "bl"
         },
         "id": "p1-011",
-        "title": "사진 11",
+        "title": "사진 7",
         "extension": "mp3"
       },
       {
@@ -469,7 +305,7 @@
             ],
             "answer": "A",
             "note": "앉아 있는 남성이 노트북 자판에 손을 두고 있고, 램프가 켜져 있으며 책이 책상에 놓여 있습니다.",
-            "number": 12
+            "number": 8
           }
         ],
         "lines": [
@@ -496,7 +332,7 @@
           "region": "br"
         },
         "id": "p1-012",
-        "title": "사진 12",
+        "title": "사진 8",
         "extension": "mp3"
       },
       {
@@ -511,7 +347,7 @@
             ],
             "answer": "B",
             "note": "캐리어 네 개가 나무 벽 앞에 세워져 있고 작은 가방들도 바닥에 있습니다.",
-            "number": 13
+            "number": 9
           }
         ],
         "lines": [
@@ -538,7 +374,7 @@
           "region": "tl"
         },
         "id": "p1-013",
-        "title": "사진 13",
+        "title": "사진 9",
         "extension": "mp3"
       },
       {
@@ -553,7 +389,7 @@
             ],
             "answer": "D",
             "note": "여성이 천으로 창문을 닦고 있고, 양동이는 바닥에 있으며 커튼이 한쪽에 모여 있습니다.",
-            "number": 14
+            "number": 10
           }
         ],
         "lines": [
@@ -580,7 +416,7 @@
           "region": "tr"
         },
         "id": "p1-014",
-        "title": "사진 14",
+        "title": "사진 10",
         "extension": "mp3"
       },
       {
@@ -595,7 +431,7 @@
             ],
             "answer": "A",
             "note": "의자 네 개가 일렬로 있고, 벽에 빈 화이트보드가 달려 있습니다.",
-            "number": 15
+            "number": 11
           }
         ],
         "lines": [
@@ -622,7 +458,7 @@
           "region": "bl"
         },
         "id": "p1-015",
-        "title": "사진 15",
+        "title": "사진 11",
         "extension": "mp3"
       },
       {
@@ -637,7 +473,7 @@
             ],
             "answer": "A",
             "note": "보트 두 대가 나무 부두에 줄로 묶여 물에 떠 있습니다. 한 보트에는 모터가 보입니다.",
-            "number": 16
+            "number": 12
           }
         ],
         "lines": [
@@ -664,7 +500,7 @@
           "region": "br"
         },
         "id": "p1-016",
-        "title": "사진 16",
+        "title": "사진 12",
         "extension": "mp3"
       },
       {
@@ -679,7 +515,7 @@
             ],
             "answer": "D",
             "note": "배낭을 멘 사람이 계단 아래에 서 있고 계단 한쪽에 난간과 주변 식물이 보입니다.",
-            "number": 17
+            "number": 13
           }
         ],
         "lines": [
@@ -706,7 +542,7 @@
           "region": "tl"
         },
         "id": "p1-017",
-        "title": "사진 17",
+        "title": "사진 13",
         "extension": "mp3"
       },
       {
@@ -721,7 +557,7 @@
             ],
             "answer": "C",
             "note": "앞치마를 입은 남성이 물뿌리개로 화분에 물을 주고 있습니다.",
-            "number": 18
+            "number": 14
           }
         ],
         "lines": [
@@ -748,7 +584,7 @@
           "region": "tr"
         },
         "id": "p1-018",
-        "title": "사진 18",
+        "title": "사진 14",
         "extension": "mp3"
       },
       {
@@ -763,7 +599,7 @@
             ],
             "answer": "D",
             "note": "야외 탁자 위에 펼친 파라솔이 있고, 여러 의자가 탁자 주변에 비어 있습니다.",
-            "number": 19
+            "number": 15
           }
         ],
         "lines": [
@@ -790,7 +626,7 @@
           "region": "bl"
         },
         "id": "p1-019",
-        "title": "사진 19",
+        "title": "사진 15",
         "extension": "mp3"
       },
       {
@@ -805,7 +641,7 @@
             ],
             "answer": "A",
             "note": "접시가 층층이 쌓여 있고 머그잔은 그 옆에 놓여 있습니다. 벽에는 타일이 있습니다.",
-            "number": 20
+            "number": 16
           }
         ],
         "lines": [
@@ -832,7 +668,7 @@
           "region": "br"
         },
         "id": "p1-020",
-        "title": "사진 20",
+        "title": "사진 16",
         "extension": "mp3"
       },
       {
@@ -847,7 +683,7 @@
             ],
             "answer": "D",
             "note": "창고에서 여성이 빈 카트의 손잡이를 잡고 있고, 통로 양옆에 상자가 놓인 선반이 있습니다.",
-            "number": 21
+            "number": 17
           }
         ],
         "lines": [
@@ -874,7 +710,7 @@
           "region": "tl"
         },
         "id": "p1-021",
-        "title": "사진 21",
+        "title": "사진 17",
         "extension": "mp3"
       },
       {
@@ -889,7 +725,7 @@
             ],
             "answer": "D",
             "note": "작업자가 접이식 사다리에 올라 벽에 롤러를 대고 있고, 페인트 받침은 바닥에 있습니다.",
-            "number": 22
+            "number": 18
           }
         ],
         "lines": [
@@ -916,7 +752,7 @@
           "region": "tr"
         },
         "id": "p1-022",
-        "title": "사진 22",
+        "title": "사진 18",
         "extension": "mp3"
       },
       {
@@ -931,7 +767,7 @@
             ],
             "answer": "D",
             "note": "탁자에 사과 바구니 세 개가 놓여 있고 빈 나무 상자는 탁자 아래에 있습니다.",
-            "number": 23
+            "number": 19
           }
         ],
         "lines": [
@@ -958,7 +794,7 @@
           "region": "bl"
         },
         "id": "p1-023",
-        "title": "사진 23",
+        "title": "사진 19",
         "extension": "mp3"
       },
       {
@@ -973,7 +809,7 @@
             ],
             "answer": "D",
             "note": "남성이 야외 벤치에 앉아 몸을 숙여 신발 끈을 매고 있고, 벤치 뒤에는 나무가 보입니다.",
-            "number": 24
+            "number": 20
           }
         ],
         "lines": [
@@ -1000,2350 +836,2526 @@
           "region": "br"
         },
         "id": "p1-024",
-        "title": "사진 24",
+        "title": "사진 20",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-021",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The woman is pulling a cart.",
-              "Some cartons have been placed on different shelves.",
-              "A box is balanced on the woman's shoulder.",
-              "The woman is seated on the lowest shelf."
+              "A passenger is opening the trunk.",
+              "A person is fastening a seat belt.",
+              "A person is washing a car window.",
+              "A driver is checking a tire."
             ],
             "answer": "B",
-            "note": "직원이 상자를 두 손으로 잡고 있고, 철제 선반 여러 단에 종이 상자가 놓여 있습니다.",
+            "note": "좌석에 앉은 사람이 안전벨트를 당겨 채우고 있습니다.",
+            "number": 21
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Zira",
+            "text": "A. A passenger is opening the trunk."
+          },
+          {
+            "speaker": "Zira",
+            "text": "B. A person is fastening a seat belt."
+          },
+          {
+            "speaker": "Zira",
+            "text": "C. A person is washing a car window."
+          },
+          {
+            "speaker": "Zira",
+            "text": "D. A driver is checking a tire."
+          }
+        ],
+        "image": {
+          "file": "luggage.png",
+          "alt": "사진 묘사 연습 장면 21",
+          "region": "tl"
+        },
+        "title": "사진 21",
+        "extension": "mp3"
+      },
+      {
+        "id": "p1-v2-022",
+        "questions": [
+          {
+            "prompt": "",
+            "options": [
+              "An alarm clock is standing beside some books.",
+              "Some books are being put into a bag.",
+              "A clock is hanging above a bookshelf.",
+              "A watch is lying on top of an open book."
+            ],
+            "answer": "A",
+            "note": "탁자 위에 탁상시계와 책 더미가 나란히 놓여 있습니다.",
+            "number": 22
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Zira",
+            "text": "A. An alarm clock is standing beside some books."
+          },
+          {
+            "speaker": "Zira",
+            "text": "B. Some books are being put into a bag."
+          },
+          {
+            "speaker": "Zira",
+            "text": "C. A clock is hanging above a bookshelf."
+          },
+          {
+            "speaker": "Zira",
+            "text": "D. A watch is lying on top of an open book."
+          }
+        ],
+        "image": {
+          "file": "luggage.png",
+          "alt": "사진 묘사 연습 장면 22",
+          "region": "tr"
+        },
+        "title": "사진 22",
+        "extension": "mp3"
+      },
+      {
+        "id": "p1-v2-023",
+        "questions": [
+          {
+            "prompt": "",
+            "options": [
+              "A woman is pulling a suitcase across a floor.",
+              "A woman is sitting on a suitcase.",
+              "A woman is pushing a luggage cart.",
+              "A bag is being lifted onto an overhead shelf."
+            ],
+            "answer": "A",
+            "note": "여성이 바퀴 달린 여행 가방의 손잡이를 잡고 끌고 있습니다.",
+            "number": 23
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Zira",
+            "text": "A. A woman is pulling a suitcase across a floor."
+          },
+          {
+            "speaker": "Zira",
+            "text": "B. A woman is sitting on a suitcase."
+          },
+          {
+            "speaker": "Zira",
+            "text": "C. A woman is pushing a luggage cart."
+          },
+          {
+            "speaker": "Zira",
+            "text": "D. A bag is being lifted onto an overhead shelf."
+          }
+        ],
+        "image": {
+          "file": "luggage.png",
+          "alt": "사진 묘사 연습 장면 23",
+          "region": "bl"
+        },
+        "title": "사진 23",
+        "extension": "mp3"
+      },
+      {
+        "id": "p1-v2-024",
+        "questions": [
+          {
+            "prompt": "",
+            "options": [
+              "Bricks are piled on the steps of a ladder.",
+              "A worker is carrying a ladder away.",
+              "A ladder has been placed on a roof.",
+              "A ladder is leaning against a brick wall."
+            ],
+            "answer": "D",
+            "note": "사다리가 야외 벽돌 벽에 기대어 있습니다.",
+            "number": 24
+          }
+        ],
+        "lines": [
+          {
+            "speaker": "Zira",
+            "text": "A. Bricks are piled on the steps of a ladder."
+          },
+          {
+            "speaker": "Zira",
+            "text": "B. A worker is carrying a ladder away."
+          },
+          {
+            "speaker": "Zira",
+            "text": "C. A ladder has been placed on a roof."
+          },
+          {
+            "speaker": "Zira",
+            "text": "D. A ladder is leaning against a brick wall."
+          }
+        ],
+        "image": {
+          "file": "luggage.png",
+          "alt": "사진 묘사 연습 장면 24",
+          "region": "br"
+        },
+        "title": "사진 24",
+        "extension": "mp3"
+      },
+      {
+        "id": "p1-v2-025",
+        "questions": [
+          {
+            "prompt": "",
+            "options": [
+              "Some vegetables are being packed into a truck.",
+              "A man is cutting vegetables with a knife.",
+              "A man is spraying water on vegetables.",
+              "A man is weighing some produce."
+            ],
+            "answer": "D",
+            "note": "남성이 저울에 올린 농산물의 무게를 재고 있습니다.",
             "number": 25
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The woman is pulling a cart."
+            "text": "A. Some vegetables are being packed into a truck."
           },
           {
             "speaker": "Zira",
-            "text": "B. Some cartons have been placed on different shelves."
+            "text": "B. A man is cutting vegetables with a knife."
           },
           {
             "speaker": "Zira",
-            "text": "C. A box is balanced on the woman's shoulder."
+            "text": "C. A man is spraying water on vegetables."
           },
           {
             "speaker": "Zira",
-            "text": "D. The woman is seated on the lowest shelf."
+            "text": "D. A man is weighing some produce."
           }
         ],
         "image": {
-          "file": "shelf.png",
-          "alt": "사진 묘사 연습 장면 1"
+          "file": "market.png",
+          "alt": "사진 묘사 연습 장면 25",
+          "region": "tl"
         },
-        "id": "p1-025",
         "title": "사진 25",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-026",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A bicycle is leaning against a bench.",
-              "Trees are growing behind the benches.",
-              "The benches are facing a shop window.",
-              "The path is covered with wooden boards."
+              "Empty pots are stacked on the floor.",
+              "A woman is watering the flowers.",
+              "Flowerpots are suspended from the ceiling.",
+              "Flowerpots are arranged on a windowsill."
             ],
-            "answer": "B",
-            "note": "길가의 두 벤치는 비어 있고, 벤치 뒤에는 나무가 있으며 길은 포장되어 있습니다.",
+            "answer": "D",
+            "note": "화분들이 창턱에 줄지어 놓여 있습니다.",
             "number": 26
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A bicycle is leaning against a bench."
+            "text": "A. Empty pots are stacked on the floor."
           },
           {
             "speaker": "Zira",
-            "text": "B. Trees are growing behind the benches."
+            "text": "B. A woman is watering the flowers."
           },
           {
             "speaker": "Zira",
-            "text": "C. The benches are facing a shop window."
+            "text": "C. Flowerpots are suspended from the ceiling."
           },
           {
             "speaker": "Zira",
-            "text": "D. The path is covered with wooden boards."
+            "text": "D. Flowerpots are arranged on a windowsill."
           }
         ],
         "image": {
-          "file": "bench.png",
-          "alt": "사진 묘사 연습 장면 2"
+          "file": "market.png",
+          "alt": "사진 묘사 연습 장면 26",
+          "region": "tr"
         },
-        "id": "p1-026",
         "title": "사진 26",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-027",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A man is writing on a whiteboard.",
-              "The people are standing behind the same chair.",
-              "The woman is holding up a laptop.",
-              "An open document is lying on the table."
+              "Some bread is being taken out of an oven.",
+              "A bag is hanging from an oven handle.",
+              "A man is putting bread into a paper bag.",
+              "A man is cutting bread into slices."
             ],
-            "answer": "D",
-            "note": "두 동료가 테이블 맞은편에 앉아 펼친 문서를 보고, 한 사람이 문서의 한 곳을 가리킵니다.",
+            "answer": "C",
+            "note": "제빵사가 빵을 종이봉투에 담고 있습니다.",
             "number": 27
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A man is writing on a whiteboard."
+            "text": "A. Some bread is being taken out of an oven."
           },
           {
             "speaker": "Zira",
-            "text": "B. The people are standing behind the same chair."
+            "text": "B. A bag is hanging from an oven handle."
           },
           {
             "speaker": "Zira",
-            "text": "C. The woman is holding up a laptop."
+            "text": "C. A man is putting bread into a paper bag."
           },
           {
             "speaker": "Zira",
-            "text": "D. An open document is lying on the table."
+            "text": "D. A man is cutting bread into slices."
           }
         ],
         "image": {
-          "file": "meeting.png",
-          "alt": "사진 묘사 연습 장면 3"
+          "file": "market.png",
+          "alt": "사진 묘사 연습 장면 27",
+          "region": "bl"
         },
-        "id": "p1-027",
         "title": "사진 27",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-028",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The two bicycles are lying on the ground.",
-              "The rack is inside a shop.",
-              "The bicycles are standing near a metal rack.",
-              "The basket is behind the rear wheel."
+              "Bottles are being filled from a tap.",
+              "Glass bottles are lined up on a shelf.",
+              "Several bottles are lying on their sides.",
+              "Glass bottles are stacked inside a crate."
             ],
-            "answer": "C",
-            "note": "보도에 자전거 두 대가 거치되어 있고 한 대에는 앞바구니가 달려 있습니다.",
+            "answer": "B",
+            "note": "유리병이 선반 위에 세워진 채 줄지어 있습니다.",
             "number": 28
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The two bicycles are lying on the ground."
+            "text": "A. Bottles are being filled from a tap."
           },
           {
             "speaker": "Zira",
-            "text": "B. The rack is inside a shop."
+            "text": "B. Glass bottles are lined up on a shelf."
           },
           {
             "speaker": "Zira",
-            "text": "C. The bicycles are standing near a metal rack."
+            "text": "C. Several bottles are lying on their sides."
           },
           {
             "speaker": "Zira",
-            "text": "D. The basket is behind the rear wheel."
+            "text": "D. Glass bottles are stacked inside a crate."
           }
         ],
         "image": {
-          "file": "bike.png",
-          "alt": "사진 묘사 연습 장면 4"
+          "file": "market.png",
+          "alt": "사진 묘사 연습 장면 28",
+          "region": "br"
         },
-        "id": "p1-028",
         "title": "사진 28",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-029",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A musician is holding a violin.",
-              "The lid is shut.",
-              "The lid of the case is open.",
-              "The bow is being handed to someone."
+              "A bus is stopped beside a shelter.",
+              "A shelter is being built next to a parked car.",
+              "A bus is driving over a bridge.",
+              "Passengers are stepping off a bus."
             ],
-            "answer": "C",
-            "note": "열린 케이스 안에 현악기와 활이 있고, 케이스는 나무 탁자 위에 놓여 있습니다.",
+            "answer": "A",
+            "note": "버스가 정류장 쉼터 옆에 정차해 있습니다.",
             "number": 29
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A musician is holding a violin."
+            "text": "A. A bus is stopped beside a shelter."
           },
           {
             "speaker": "Zira",
-            "text": "B. The lid is shut."
+            "text": "B. A shelter is being built next to a parked car."
           },
           {
             "speaker": "Zira",
-            "text": "C. The lid of the case is open."
+            "text": "C. A bus is driving over a bridge."
           },
           {
             "speaker": "Zira",
-            "text": "D. The bow is being handed to someone."
+            "text": "D. Passengers are stepping off a bus."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 5",
+          "file": "transport.png",
+          "alt": "사진 묘사 연습 장면 29",
           "region": "tl"
         },
-        "id": "p1-029",
         "title": "사진 29",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-030",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "An oven is positioned behind the man.",
-              "The man is seated at a dining table.",
-              "The man is reaching into an open oven.",
-              "Two employees are lifting the tray together."
+              "A woman is storing a map in a backpack.",
+              "A woman is reading a notice on a wall.",
+              "A woman is looking at an unfolded map.",
+              "A woman is stepping into a train."
             ],
-            "answer": "A",
-            "note": "앞치마를 입은 직원이 빈 금속 쟁반을 두 손으로 들고 있고 뒤에 오븐이 있습니다.",
+            "answer": "C",
+            "note": "여성이 종이 지도를 펼쳐 들고 내용을 보고 있습니다.",
             "number": 30
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. An oven is positioned behind the man."
+            "text": "A. A woman is storing a map in a backpack."
           },
           {
             "speaker": "Zira",
-            "text": "B. The man is seated at a dining table."
+            "text": "B. A woman is reading a notice on a wall."
           },
           {
             "speaker": "Zira",
-            "text": "C. The man is reaching into an open oven."
+            "text": "C. A woman is looking at an unfolded map."
           },
           {
             "speaker": "Zira",
-            "text": "D. Two employees are lifting the tray together."
+            "text": "D. A woman is stepping into a train."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 6",
+          "file": "transport.png",
+          "alt": "사진 묘사 연습 장면 30",
           "region": "tr"
         },
-        "id": "p1-030",
         "title": "사진 30",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-031",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The carts are standing on stairs.",
-              "The two carts have been tipped onto their sides.",
-              "The carts are near glass doors.",
-              "The carts are filled with boxes."
+              "A roadway is being cleared of water.",
+              "Several people are fishing from a bridge.",
+              "A bridge spans a narrow stream.",
+              "A boat is passing beneath a bridge."
             ],
             "answer": "C",
-            "note": "빈 쇼핑 카트 두 대가 유리문 근처 바닥에 나란히 서 있습니다.",
+            "note": "좁은 물길 위로 다리가 놓여 있습니다.",
             "number": 31
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The carts are standing on stairs."
+            "text": "A. A roadway is being cleared of water."
           },
           {
             "speaker": "Zira",
-            "text": "B. The two carts have been tipped onto their sides."
+            "text": "B. Several people are fishing from a bridge."
           },
           {
             "speaker": "Zira",
-            "text": "C. The carts are near glass doors."
+            "text": "C. A bridge spans a narrow stream."
           },
           {
             "speaker": "Zira",
-            "text": "D. The carts are filled with boxes."
+            "text": "D. A boat is passing beneath a bridge."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 7",
+          "file": "transport.png",
+          "alt": "사진 묘사 연습 장면 31",
           "region": "bl"
         },
-        "id": "p1-031",
         "title": "사진 31",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-032",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A desk lamp is turned on.",
-              "A book is open in the man's lap.",
-              "The man is standing behind his chair.",
-              "The man is closing the laptop lid."
+              "A worker is watering plants along a street.",
+              "Some leaves are being blown with a machine.",
+              "A worker is sweeping leaves with a broom.",
+              "A broom is leaning against an empty bench."
             ],
-            "answer": "A",
-            "note": "앉아 있는 남성이 노트북 자판에 손을 두고 있고, 램프가 켜져 있으며 책이 책상에 놓여 있습니다.",
+            "answer": "C",
+            "note": "작업자가 손에 든 긴 빗자루로 낙엽을 쓸고 있습니다.",
             "number": 32
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A desk lamp is turned on."
+            "text": "A. A worker is watering plants along a street."
           },
           {
             "speaker": "Zira",
-            "text": "B. A book is open in the man's lap."
+            "text": "B. Some leaves are being blown with a machine."
           },
           {
             "speaker": "Zira",
-            "text": "C. The man is standing behind his chair."
+            "text": "C. A worker is sweeping leaves with a broom."
           },
           {
             "speaker": "Zira",
-            "text": "D. The man is closing the laptop lid."
+            "text": "D. A broom is leaning against an empty bench."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 8",
+          "file": "transport.png",
+          "alt": "사진 묘사 연습 장면 32",
           "region": "br"
         },
-        "id": "p1-032",
         "title": "사진 32",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-033",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The backpack is hanging from a hook.",
-              "The luggage is placed inside a vehicle.",
-              "The suitcases are piled on top of one another.",
-              "The suitcases are standing upright."
+              "A man is feeding paper into a shredder.",
+              "Some papers are spread across the floor.",
+              "A man is putting money into a machine.",
+              "A man is taking an envelope from a mailbox."
             ],
-            "answer": "D",
-            "note": "캐리어 네 개가 나무 벽 앞에 세워져 있고 작은 가방들도 바닥에 있습니다.",
+            "answer": "A",
+            "note": "남성이 종이를 파쇄기 투입구에 넣고 있습니다.",
             "number": 33
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The backpack is hanging from a hook."
+            "text": "A. A man is feeding paper into a shredder."
           },
           {
             "speaker": "Zira",
-            "text": "B. The luggage is placed inside a vehicle."
+            "text": "B. Some papers are spread across the floor."
           },
           {
             "speaker": "Zira",
-            "text": "C. The suitcases are piled on top of one another."
+            "text": "C. A man is putting money into a machine."
           },
           {
             "speaker": "Zira",
-            "text": "D. The suitcases are standing upright."
+            "text": "D. A man is taking an envelope from a mailbox."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 9",
+          "file": "office.png",
+          "alt": "사진 묘사 연습 장면 33",
           "region": "tl"
         },
-        "id": "p1-033",
         "title": "사진 33",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-034",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The bucket is on a windowsill.",
-              "The woman is sitting in an armchair.",
-              "The woman is carrying a bucket upstairs.",
-              "A bucket is on the floor near the window."
+              "A desk has been turned on its side.",
+              "Folders have been pinned to a wall.",
+              "The trays are being carried to a cabinet.",
+              "Several file trays are stacked on a desk."
             ],
             "answer": "D",
-            "note": "여성이 천으로 창문을 닦고 있고, 양동이는 바닥에 있으며 커튼이 한쪽에 모여 있습니다.",
+            "note": "서류 정리함 여러 개가 책상 위에 층층이 놓여 있습니다.",
             "number": 34
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The bucket is on a windowsill."
+            "text": "A. A desk has been turned on its side."
           },
           {
             "speaker": "Zira",
-            "text": "B. The woman is sitting in an armchair."
+            "text": "B. Folders have been pinned to a wall."
           },
           {
             "speaker": "Zira",
-            "text": "C. The woman is carrying a bucket upstairs."
+            "text": "C. The trays are being carried to a cabinet."
           },
           {
             "speaker": "Zira",
-            "text": "D. A bucket is on the floor near the window."
+            "text": "D. Several file trays are stacked on a desk."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 10",
+          "file": "office.png",
+          "alt": "사진 묘사 연습 장면 34",
           "region": "tr"
         },
-        "id": "p1-034",
         "title": "사진 34",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-035",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The board is covered with writing.",
-              "A whiteboard is mounted on a wall.",
-              "Some people are seated in the chairs.",
-              "A table is standing between the chairs."
+              "A woman is holding a microphone at a lectern.",
+              "A woman is sitting behind a desk.",
+              "A microphone has been left on an empty chair.",
+              "A woman is raising both hands above her head."
             ],
-            "answer": "B",
-            "note": "의자 네 개가 일렬로 있고, 벽에 빈 화이트보드가 달려 있습니다.",
+            "answer": "A",
+            "note": "여성이 연단에 서서 손에 마이크를 들고 있습니다.",
             "number": 35
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The board is covered with writing."
+            "text": "A. A woman is holding a microphone at a lectern."
           },
           {
             "speaker": "Zira",
-            "text": "B. A whiteboard is mounted on a wall."
+            "text": "B. A woman is sitting behind a desk."
           },
           {
             "speaker": "Zira",
-            "text": "C. Some people are seated in the chairs."
+            "text": "C. A microphone has been left on an empty chair."
           },
           {
             "speaker": "Zira",
-            "text": "D. A table is standing between the chairs."
+            "text": "D. A woman is raising both hands above her head."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 11",
+          "file": "office.png",
+          "alt": "사진 묘사 연습 장면 35",
           "region": "bl"
         },
-        "id": "p1-035",
         "title": "사진 35",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-036",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The dock is made of metal panels.",
-              "The boats are being carried along a road.",
-              "Ropes connect the boats to the dock.",
-              "The boats are tied to each other instead of the dock."
+              "The clock is resting on a desk beside the door.",
+              "A door is being held open by a chair.",
+              "A clock is mounted above a door.",
+              "A man is adjusting a wall clock."
             ],
             "answer": "C",
-            "note": "보트 두 대가 나무 부두에 줄로 묶여 물에 떠 있습니다. 한 보트에는 모터가 보입니다.",
+            "note": "벽시계가 닫힌 문 바로 위쪽에 달려 있습니다.",
             "number": 36
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The dock is made of metal panels."
+            "text": "A. The clock is resting on a desk beside the door."
           },
           {
             "speaker": "Zira",
-            "text": "B. The boats are being carried along a road."
+            "text": "B. A door is being held open by a chair."
           },
           {
             "speaker": "Zira",
-            "text": "C. Ropes connect the boats to the dock."
+            "text": "C. A clock is mounted above a door."
           },
           {
             "speaker": "Zira",
-            "text": "D. The boats are tied to each other instead of the dock."
+            "text": "D. A man is adjusting a wall clock."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 12",
+          "file": "office.png",
+          "alt": "사진 묘사 연습 장면 36",
           "region": "br"
         },
-        "id": "p1-036",
         "title": "사진 36",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-037",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The person is pushing a cart.",
-              "The person is seated on a high step.",
-              "A person is standing near the bottom of some stairs.",
-              "The railing crosses the center of the steps."
+              "A hedge is being watered with a hose.",
+              "A worker is lifting a watering can.",
+              "A worker is planting a tree in a pot.",
+              "A worker is trimming a hedge with shears."
             ],
-            "answer": "C",
-            "note": "배낭을 멘 사람이 계단 아래에 서 있고 계단 한쪽에 난간과 주변 식물이 보입니다.",
+            "answer": "D",
+            "note": "작업자가 긴 전정 가위로 생울타리를 다듬고 있습니다.",
             "number": 37
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The person is pushing a cart."
+            "text": "A. A hedge is being watered with a hose."
           },
           {
             "speaker": "Zira",
-            "text": "B. The person is seated on a high step."
+            "text": "B. A worker is lifting a watering can."
           },
           {
             "speaker": "Zira",
-            "text": "C. A person is standing near the bottom of some stairs."
+            "text": "C. A worker is planting a tree in a pot."
           },
           {
             "speaker": "Zira",
-            "text": "D. The railing crosses the center of the steps."
+            "text": "D. A worker is trimming a hedge with shears."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 13",
+          "file": "garden.png",
+          "alt": "사진 묘사 연습 장면 37",
           "region": "tl"
         },
-        "id": "p1-037",
         "title": "사진 37",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-038",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The plants are being moved in a cart.",
-              "The man is holding a watering can.",
-              "The man is standing on a ladder.",
-              "The man is filling a watering can from a tap."
+              "A watering can has been placed on a table.",
+              "The wheelbarrow is hanging on a wall.",
+              "Someone is emptying a wheelbarrow.",
+              "A watering can is standing next to a wheelbarrow."
             ],
-            "answer": "B",
-            "note": "앞치마를 입은 남성이 물뿌리개로 화분에 물을 주고 있습니다.",
+            "answer": "D",
+            "note": "물뿌리개가 자갈 바닥에서 손수레 옆에 놓여 있습니다.",
             "number": 38
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The plants are being moved in a cart."
+            "text": "A. A watering can has been placed on a table."
           },
           {
             "speaker": "Zira",
-            "text": "B. The man is holding a watering can."
+            "text": "B. The wheelbarrow is hanging on a wall."
           },
           {
             "speaker": "Zira",
-            "text": "C. The man is standing on a ladder."
+            "text": "C. Someone is emptying a wheelbarrow."
           },
           {
             "speaker": "Zira",
-            "text": "D. The man is filling a watering can from a tap."
+            "text": "D. A watering can is standing next to a wheelbarrow."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 14",
+          "file": "garden.png",
+          "alt": "사진 묘사 연습 장면 38",
           "region": "tr"
         },
-        "id": "p1-038",
         "title": "사진 38",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-039",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "Chairs are arranged around outdoor tables.",
-              "A waiter is carrying a tray across the patio.",
-              "The chairs are stacked on the tables.",
-              "Customers are sitting beneath the umbrellas."
+              "A woman is cutting flowers with a long pair of shears.",
+              "A wheelbarrow is being pushed through the flowers.",
+              "A woman is standing on a garden wall.",
+              "A woman is kneeling beside a flower bed."
             ],
-            "answer": "A",
-            "note": "야외 탁자 위에 펼친 파라솔이 있고, 여러 의자가 탁자 주변에 비어 있습니다.",
+            "answer": "D",
+            "note": "여성이 화단 옆에서 무릎을 굽히고 손 모종삽을 들고 있습니다.",
             "number": 39
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. Chairs are arranged around outdoor tables."
+            "text": "A. A woman is cutting flowers with a long pair of shears."
           },
           {
             "speaker": "Zira",
-            "text": "B. A waiter is carrying a tray across the patio."
+            "text": "B. A wheelbarrow is being pushed through the flowers."
           },
           {
             "speaker": "Zira",
-            "text": "C. The chairs are stacked on the tables."
+            "text": "C. A woman is standing on a garden wall."
           },
           {
             "speaker": "Zira",
-            "text": "D. Customers are sitting beneath the umbrellas."
+            "text": "D. A woman is kneeling beside a flower bed."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 15",
+          "file": "garden.png",
+          "alt": "사진 묘사 연습 장면 39",
           "region": "bl"
         },
-        "id": "p1-039",
         "title": "사진 39",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-040",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "Mugs have been placed beside the plates.",
-              "Someone is washing the dishes.",
-              "The plates are displayed upright in a rack.",
-              "The plates are inside an oven."
+              "A bucket is being filled from a faucet.",
+              "A hose is coiled near a faucet.",
+              "A person is holding the end of a hose.",
+              "A hose has been stretched across a doorway."
             ],
-            "answer": "A",
-            "note": "접시가 층층이 쌓여 있고 머그잔은 그 옆에 놓여 있습니다. 벽에는 타일이 있습니다.",
+            "answer": "B",
+            "note": "실외 수도꼭지 옆에 호스가 둥글게 감겨 있습니다.",
             "number": 40
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. Mugs have been placed beside the plates."
+            "text": "A. A bucket is being filled from a faucet."
           },
           {
             "speaker": "Zira",
-            "text": "B. Someone is washing the dishes."
+            "text": "B. A hose is coiled near a faucet."
           },
           {
             "speaker": "Zira",
-            "text": "C. The plates are displayed upright in a rack."
+            "text": "C. A person is holding the end of a hose."
           },
           {
             "speaker": "Zira",
-            "text": "D. The plates are inside an oven."
+            "text": "D. A hose has been stretched across a doorway."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 16",
+          "file": "garden.png",
+          "alt": "사진 묘사 연습 장면 40",
           "region": "br"
         },
-        "id": "p1-040",
         "title": "사진 40",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-041",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The basket of the cart is empty.",
-              "The shelves are being dismantled.",
-              "The woman is lifting a carton above her head.",
-              "A ladder is blocking the aisle."
+              "A woman is washing a glass in a sink.",
+              "A woman is placing a lid on a pitcher.",
+              "A woman is pouring water into a glass.",
+              "A glass has been turned upside down."
             ],
-            "answer": "A",
-            "note": "창고에서 여성이 빈 카트의 손잡이를 잡고 있고, 통로 양옆에 상자가 놓인 선반이 있습니다.",
+            "answer": "C",
+            "note": "여성이 물병을 기울여 컵에 물을 따르고 있습니다.",
             "number": 41
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The basket of the cart is empty."
+            "text": "A. A woman is washing a glass in a sink."
           },
           {
             "speaker": "Zira",
-            "text": "B. The shelves are being dismantled."
+            "text": "B. A woman is placing a lid on a pitcher."
           },
           {
             "speaker": "Zira",
-            "text": "C. The woman is lifting a carton above her head."
+            "text": "C. A woman is pouring water into a glass."
           },
           {
             "speaker": "Zira",
-            "text": "D. A ladder is blocking the aisle."
+            "text": "D. A glass has been turned upside down."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 17",
+          "file": "service.png",
+          "alt": "사진 묘사 연습 장면 41",
           "region": "tl"
         },
-        "id": "p1-041",
         "title": "사진 41",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-042",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The ladder is lying flat on the floor.",
-              "Two workers are holding the ladder.",
-              "The worker is painting a ceiling.",
-              "A roller is being used to paint a wall."
+              "Several people are putting on coats.",
+              "A coat is being folded on a table.",
+              "Some coats are stored in closed drawers.",
+              "Coats are hanging on a freestanding rack."
             ],
             "answer": "D",
-            "note": "작업자가 접이식 사다리에 올라 벽에 롤러를 대고 있고, 페인트 받침은 바닥에 있습니다.",
+            "note": "외투가 바닥에 세워진 옷걸이에 걸려 있습니다.",
             "number": 42
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The ladder is lying flat on the floor."
+            "text": "A. Several people are putting on coats."
           },
           {
             "speaker": "Zira",
-            "text": "B. Two workers are holding the ladder."
+            "text": "B. A coat is being folded on a table."
           },
           {
             "speaker": "Zira",
-            "text": "C. The worker is painting a ceiling."
+            "text": "C. Some coats are stored in closed drawers."
           },
           {
             "speaker": "Zira",
-            "text": "D. A roller is being used to paint a wall."
+            "text": "D. Coats are hanging on a freestanding rack."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 18",
+          "file": "service.png",
+          "alt": "사진 묘사 연습 장면 42",
           "region": "tr"
         },
-        "id": "p1-042",
         "title": "사진 42",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-043",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The apples are spread directly on the floor.",
-              "An empty crate is positioned beneath the table.",
-              "Someone is weighing the fruit.",
-              "The baskets have been stacked vertically."
+              "A worker is sweeping underneath a table.",
+              "A worker is serving cups of coffee.",
+              "A worker is wiping the surface of a table.",
+              "A worker is folding a chair."
             ],
-            "answer": "B",
-            "note": "탁자에 사과 바구니 세 개가 놓여 있고 빈 나무 상자는 탁자 아래에 있습니다.",
+            "answer": "C",
+            "note": "앞치마를 입은 직원이 천으로 탁자 표면을 닦고 있습니다.",
             "number": 43
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The apples are spread directly on the floor."
+            "text": "A. A worker is sweeping underneath a table."
           },
           {
             "speaker": "Zira",
-            "text": "B. An empty crate is positioned beneath the table."
+            "text": "B. A worker is serving cups of coffee."
           },
           {
             "speaker": "Zira",
-            "text": "C. Someone is weighing the fruit."
+            "text": "C. A worker is wiping the surface of a table."
           },
           {
             "speaker": "Zira",
-            "text": "D. The baskets have been stacked vertically."
+            "text": "D. A worker is folding a chair."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 19",
+          "file": "service.png",
+          "alt": "사진 묘사 연습 장면 43",
           "region": "bl"
         },
-        "id": "p1-043",
         "title": "사진 43",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-044",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A man is standing beside a bicycle.",
-              "The man is holding a bag above his head.",
-              "Two people are sitting together on the bench.",
-              "The man is seated on a bench."
+              "People are seated beneath an open umbrella.",
+              "The bench is being carried indoors.",
+              "A folded parasol stands beside an empty bench.",
+              "An umbrella is lying flat across the bench."
             ],
-            "answer": "D",
-            "note": "남성이 야외 벤치에 앉아 몸을 숙여 신발 끈을 매고 있고, 벤치 뒤에는 나무가 보입니다.",
+            "answer": "C",
+            "note": "접힌 파라솔이 사람이 없는 긴 벤치 옆에 세워져 있습니다.",
             "number": 44
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A man is standing beside a bicycle."
+            "text": "A. People are seated beneath an open umbrella."
           },
           {
             "speaker": "Zira",
-            "text": "B. The man is holding a bag above his head."
+            "text": "B. The bench is being carried indoors."
           },
           {
             "speaker": "Zira",
-            "text": "C. Two people are sitting together on the bench."
+            "text": "C. A folded parasol stands beside an empty bench."
           },
           {
             "speaker": "Zira",
-            "text": "D. The man is seated on a bench."
+            "text": "D. An umbrella is lying flat across the bench."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 20",
+          "file": "service.png",
+          "alt": "사진 묘사 연습 장면 44",
           "region": "br"
         },
-        "id": "p1-044",
         "title": "사진 44",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-045",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The woman is looking toward a box.",
-              "The cartons are stacked on a wooden desk.",
-              "The woman is pulling a cart.",
-              "The woman is seated on the lowest shelf."
+              "A person is riding a bicycle down a street.",
+              "A person is pumping air into a tire.",
+              "A wheel is being sprayed with water.",
+              "A person is using a wrench on a bicycle wheel."
             ],
-            "answer": "A",
-            "note": "직원이 상자를 두 손으로 잡고 있고, 철제 선반 여러 단에 종이 상자가 놓여 있습니다.",
+            "answer": "D",
+            "note": "작업자가 자전거 바퀴 부분에 렌치를 대고 있습니다.",
             "number": 45
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The woman is looking toward a box."
+            "text": "A. A person is riding a bicycle down a street."
           },
           {
             "speaker": "Zira",
-            "text": "B. The cartons are stacked on a wooden desk."
+            "text": "B. A person is pumping air into a tire."
           },
           {
             "speaker": "Zira",
-            "text": "C. The woman is pulling a cart."
+            "text": "C. A wheel is being sprayed with water."
           },
           {
             "speaker": "Zira",
-            "text": "D. The woman is seated on the lowest shelf."
+            "text": "D. A person is using a wrench on a bicycle wheel."
           }
         ],
         "image": {
-          "file": "shelf.png",
-          "alt": "사진 묘사 연습 장면 1"
+          "file": "tools.png",
+          "alt": "사진 묘사 연습 장면 45",
+          "region": "tl"
         },
-        "id": "p1-045",
         "title": "사진 45",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-046",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A bicycle is leaning against a bench.",
-              "People are resting on the benches.",
-              "The benches are facing a shop window.",
-              "There is a paved path in front of the benches."
+              "Hammers are hanging above a workbench.",
+              "A hammer is standing on the edge of a sink.",
+              "A workbench is being painted.",
+              "Tools are being packed into a toolbox."
             ],
-            "answer": "D",
-            "note": "길가의 두 벤치는 비어 있고, 벤치 뒤에는 나무가 있으며 길은 포장되어 있습니다.",
+            "answer": "A",
+            "note": "망치들이 작업대 위쪽의 타공판에 걸려 있습니다.",
             "number": 46
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A bicycle is leaning against a bench."
+            "text": "A. Hammers are hanging above a workbench."
           },
           {
             "speaker": "Zira",
-            "text": "B. People are resting on the benches."
+            "text": "B. A hammer is standing on the edge of a sink."
           },
           {
             "speaker": "Zira",
-            "text": "C. The benches are facing a shop window."
+            "text": "C. A workbench is being painted."
           },
           {
             "speaker": "Zira",
-            "text": "D. There is a paved path in front of the benches."
+            "text": "D. Tools are being packed into a toolbox."
           }
         ],
         "image": {
-          "file": "bench.png",
-          "alt": "사진 묘사 연습 장면 2"
+          "file": "tools.png",
+          "alt": "사진 묘사 연습 장면 46",
+          "region": "tr"
         },
-        "id": "p1-046",
         "title": "사진 46",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-047",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A man is writing on a whiteboard.",
-              "The people are standing behind the same chair.",
-              "The woman is pointing at a page.",
-              "The document is inside a closed drawer."
+              "A man is cutting the plank with a saw.",
+              "A man is measuring a plank with a tape measure.",
+              "A man is hammering a nail into the plank.",
+              "A plank is leaning against a window."
             ],
-            "answer": "C",
-            "note": "두 동료가 테이블 맞은편에 앉아 펼친 문서를 보고, 한 사람이 문서의 한 곳을 가리킵니다.",
+            "answer": "B",
+            "note": "남성이 나무판을 따라 줄자를 펼쳐 길이를 재고 있습니다.",
             "number": 47
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A man is writing on a whiteboard."
+            "text": "A. A man is cutting the plank with a saw."
           },
           {
             "speaker": "Zira",
-            "text": "B. The people are standing behind the same chair."
+            "text": "B. A man is measuring a plank with a tape measure."
           },
           {
             "speaker": "Zira",
-            "text": "C. The woman is pointing at a page."
+            "text": "C. A man is hammering a nail into the plank."
           },
           {
             "speaker": "Zira",
-            "text": "D. The document is inside a closed drawer."
+            "text": "D. A plank is leaning against a window."
           }
         ],
         "image": {
-          "file": "meeting.png",
-          "alt": "사진 묘사 연습 장면 3"
+          "file": "tools.png",
+          "alt": "사진 묘사 연습 장면 47",
+          "region": "bl"
         },
-        "id": "p1-047",
         "title": "사진 47",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-048",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The bicycles are side by side.",
-              "The two bicycles are lying on the ground.",
-              "A rider is fastening a helmet.",
-              "The rack is inside a shop."
+              "A drill is standing upright on a shelf.",
+              "A pair of gloves is hanging from a hook.",
+              "Someone is drilling into a wall.",
+              "A drill is lying beside a pair of gloves."
             ],
-            "answer": "A",
-            "note": "보도에 자전거 두 대가 거치되어 있고 한 대에는 앞바구니가 달려 있습니다.",
+            "answer": "D",
+            "note": "전동 드릴과 작업 장갑 한 켤레가 같은 작업면에 놓여 있습니다.",
             "number": 48
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The bicycles are side by side."
+            "text": "A. A drill is standing upright on a shelf."
           },
           {
             "speaker": "Zira",
-            "text": "B. The two bicycles are lying on the ground."
+            "text": "B. A pair of gloves is hanging from a hook."
           },
           {
             "speaker": "Zira",
-            "text": "C. A rider is fastening a helmet."
+            "text": "C. Someone is drilling into a wall."
           },
           {
             "speaker": "Zira",
-            "text": "D. The rack is inside a shop."
+            "text": "D. A drill is lying beside a pair of gloves."
           }
         ],
         "image": {
-          "file": "bike.png",
-          "alt": "사진 묘사 연습 장면 4"
+          "file": "tools.png",
+          "alt": "사진 묘사 연습 장면 48",
+          "region": "br"
         },
-        "id": "p1-048",
         "title": "사진 48",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-049",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The bow is being handed to someone.",
-              "A musician is holding a violin.",
-              "A bow is lying alongside the instrument.",
-              "The instrument is hanging on a wall."
+              "A shelf is being carried down an aisle.",
+              "A woman is reading a book at a table.",
+              "A woman is reaching for a book on a shelf.",
+              "The woman is placing books into a backpack."
             ],
             "answer": "C",
-            "note": "열린 케이스 안에 현악기와 활이 있고, 케이스는 나무 탁자 위에 놓여 있습니다.",
+            "note": "여성이 서가에 있는 책을 향해 손을 뻗고 있습니다.",
             "number": 49
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The bow is being handed to someone."
+            "text": "A. A shelf is being carried down an aisle."
           },
           {
             "speaker": "Zira",
-            "text": "B. A musician is holding a violin."
+            "text": "B. A woman is reading a book at a table."
           },
           {
             "speaker": "Zira",
-            "text": "C. A bow is lying alongside the instrument."
+            "text": "C. A woman is reaching for a book on a shelf."
           },
           {
             "speaker": "Zira",
-            "text": "D. The instrument is hanging on a wall."
+            "text": "D. The woman is placing books into a backpack."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 5",
+          "file": "study.png",
+          "alt": "사진 묘사 연습 장면 49",
           "region": "tl"
         },
-        "id": "p1-049",
         "title": "사진 49",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-050",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "Two employees are lifting the tray together.",
-              "The man is wearing an apron.",
-              "The tray is full of prepared meals.",
-              "The man is seated at a dining table."
+              "A pianist is turning a page.",
+              "A music stand is positioned next to a piano.",
+              "A chair has been stacked on a piano.",
+              "A guitar is resting against a music stand."
             ],
             "answer": "B",
-            "note": "앞치마를 입은 직원이 빈 금속 쟁반을 두 손으로 들고 있고 뒤에 오븐이 있습니다.",
+            "note": "피아노 옆에 악보대가 세워져 있습니다.",
             "number": 50
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. Two employees are lifting the tray together."
+            "text": "A. A pianist is turning a page."
           },
           {
             "speaker": "Zira",
-            "text": "B. The man is wearing an apron."
+            "text": "B. A music stand is positioned next to a piano."
           },
           {
             "speaker": "Zira",
-            "text": "C. The tray is full of prepared meals."
+            "text": "C. A chair has been stacked on a piano."
           },
           {
             "speaker": "Zira",
-            "text": "D. The man is seated at a dining table."
+            "text": "D. A guitar is resting against a music stand."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 6",
+          "file": "study.png",
+          "alt": "사진 묘사 연습 장면 50",
           "region": "tr"
         },
-        "id": "p1-050",
         "title": "사진 50",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-051",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The carts are filled with boxes.",
-              "A shopper is loading bags into a cart.",
-              "The baskets of the carts are empty.",
-              "The two carts have been tipped onto their sides."
+              "A notebook is lying closed on the floor.",
+              "A seated man is writing in a notebook.",
+              "A man is typing on a laptop.",
+              "A man is erasing a board."
             ],
-            "answer": "C",
-            "note": "빈 쇼핑 카트 두 대가 유리문 근처 바닥에 나란히 서 있습니다.",
+            "answer": "B",
+            "note": "남성이 앉아서 펜으로 공책에 쓰고 있습니다.",
             "number": 51
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The carts are filled with boxes."
+            "text": "A. A notebook is lying closed on the floor."
           },
           {
             "speaker": "Zira",
-            "text": "B. A shopper is loading bags into a cart."
+            "text": "B. A seated man is writing in a notebook."
           },
           {
             "speaker": "Zira",
-            "text": "C. The baskets of the carts are empty."
+            "text": "C. A man is typing on a laptop."
           },
           {
             "speaker": "Zira",
-            "text": "D. The two carts have been tipped onto their sides."
+            "text": "D. A man is erasing a board."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 7",
+          "file": "study.png",
+          "alt": "사진 묘사 연습 장면 51",
           "region": "bl"
         },
-        "id": "p1-051",
         "title": "사진 51",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-052",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The lamp is hanging from the ceiling.",
-              "The man is closing the laptop lid.",
-              "A book is open in the man's lap.",
-              "The man is sitting in a chair."
+              "A man is unfolding a newspaper.",
+              "Newspapers are hanging from clips.",
+              "A newspaper has been left on a sofa cushion.",
+              "Newspapers are stacked on a low table."
             ],
             "answer": "D",
-            "note": "앉아 있는 남성이 노트북 자판에 손을 두고 있고, 램프가 켜져 있으며 책이 책상에 놓여 있습니다.",
+            "note": "접힌 신문들이 낮은 탁자 위에 포개져 있습니다.",
             "number": 52
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The lamp is hanging from the ceiling."
+            "text": "A. A man is unfolding a newspaper."
           },
           {
             "speaker": "Zira",
-            "text": "B. The man is closing the laptop lid."
+            "text": "B. Newspapers are hanging from clips."
           },
           {
             "speaker": "Zira",
-            "text": "C. A book is open in the man's lap."
+            "text": "C. A newspaper has been left on a sofa cushion."
           },
           {
             "speaker": "Zira",
-            "text": "D. The man is sitting in a chair."
+            "text": "D. Newspapers are stacked on a low table."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 8",
+          "file": "study.png",
+          "alt": "사진 묘사 연습 장면 52",
           "region": "br"
         },
-        "id": "p1-052",
         "title": "사진 52",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-053",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The suitcases are piled on top of one another.",
-              "A traveler is pulling a suitcase.",
-              "The luggage is placed inside a vehicle.",
-              "A backpack is on the floor beside the luggage."
+              "A cook is sprinkling flour on a tray.",
+              "A cook is peeling a potato over a sink.",
+              "A cook is slicing a cucumber.",
+              "Some cucumbers are piled in a baking pan."
             ],
-            "answer": "D",
-            "note": "캐리어 네 개가 나무 벽 앞에 세워져 있고 작은 가방들도 바닥에 있습니다.",
+            "answer": "C",
+            "note": "조리사가 도마 위의 오이를 자르고 있습니다.",
             "number": 53
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The suitcases are piled on top of one another."
+            "text": "A. A cook is sprinkling flour on a tray."
           },
           {
             "speaker": "Zira",
-            "text": "B. A traveler is pulling a suitcase."
+            "text": "B. A cook is peeling a potato over a sink."
           },
           {
             "speaker": "Zira",
-            "text": "C. The luggage is placed inside a vehicle."
+            "text": "C. A cook is slicing a cucumber."
           },
           {
             "speaker": "Zira",
-            "text": "D. A backpack is on the floor beside the luggage."
+            "text": "D. Some cucumbers are piled in a baking pan."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 9",
+          "file": "kitchen.png",
+          "alt": "사진 묘사 연습 장면 53",
           "region": "tl"
         },
-        "id": "p1-053",
         "title": "사진 53",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-054",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The woman is sitting in an armchair.",
-              "The window is covered by closed curtains.",
-              "The curtains have been drawn to one side of the window.",
-              "The woman is carrying a bucket upstairs."
+              "Some toast is being spread with butter.",
+              "A kettle has been placed next to a toaster.",
+              "A toaster is stored underneath the sink.",
+              "A kettle is being filled in a sink."
             ],
-            "answer": "C",
-            "note": "여성이 천으로 창문을 닦고 있고, 양동이는 바닥에 있으며 커튼이 한쪽에 모여 있습니다.",
+            "answer": "B",
+            "note": "주전자와 토스터가 조리대 위에 나란히 있습니다.",
             "number": 54
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The woman is sitting in an armchair."
+            "text": "A. Some toast is being spread with butter."
           },
           {
             "speaker": "Zira",
-            "text": "B. The window is covered by closed curtains."
+            "text": "B. A kettle has been placed next to a toaster."
           },
           {
             "speaker": "Zira",
-            "text": "C. The curtains have been drawn to one side of the window."
+            "text": "C. A toaster is stored underneath the sink."
           },
           {
             "speaker": "Zira",
-            "text": "D. The woman is carrying a bucket upstairs."
+            "text": "D. A kettle is being filled in a sink."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 10",
+          "file": "kitchen.png",
+          "alt": "사진 묘사 연습 장면 54",
           "region": "tr"
         },
-        "id": "p1-054",
         "title": "사진 54",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-055",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A table is standing between the chairs.",
-              "Some people are seated in the chairs.",
-              "The seats are all empty.",
-              "The chairs are stacked in a corner."
+              "A woman is emptying the bowl into a sink.",
+              "A woman is washing the outside of a bowl.",
+              "A woman is setting bowls on a shelf.",
+              "A woman is whisking ingredients in a bowl."
             ],
-            "answer": "C",
-            "note": "의자 네 개가 일렬로 있고, 벽에 빈 화이트보드가 달려 있습니다.",
+            "answer": "D",
+            "note": "여성이 믹싱 볼을 잡고 거품기로 내용물을 섞고 있습니다.",
             "number": 55
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A table is standing between the chairs."
+            "text": "A. A woman is emptying the bowl into a sink."
           },
           {
             "speaker": "Zira",
-            "text": "B. Some people are seated in the chairs."
+            "text": "B. A woman is washing the outside of a bowl."
           },
           {
             "speaker": "Zira",
-            "text": "C. The seats are all empty."
+            "text": "C. A woman is setting bowls on a shelf."
           },
           {
             "speaker": "Zira",
-            "text": "D. The chairs are stacked in a corner."
+            "text": "D. A woman is whisking ingredients in a bowl."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 11",
+          "file": "kitchen.png",
+          "alt": "사진 묘사 연습 장면 55",
           "region": "bl"
         },
-        "id": "p1-055",
         "title": "사진 55",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-056",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "One of the boats has a motor.",
-              "The boats are being carried along a road.",
-              "The dock is made of metal panels.",
-              "People are climbing into the boats."
+              "A cook is scrubbing a saucepan.",
+              "Kitchen utensils are hanging below a shelf.",
+              "A pot is being lifted onto a burner.",
+              "Utensils are scattered across a stovetop."
             ],
-            "answer": "A",
-            "note": "보트 두 대가 나무 부두에 줄로 묶여 물에 떠 있습니다. 한 보트에는 모터가 보입니다.",
+            "answer": "B",
+            "note": "주방 도구들이 선반 아래 고리에 걸려 있습니다.",
             "number": 56
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. One of the boats has a motor."
+            "text": "A. A cook is scrubbing a saucepan."
           },
           {
             "speaker": "Zira",
-            "text": "B. The boats are being carried along a road."
+            "text": "B. Kitchen utensils are hanging below a shelf."
           },
           {
             "speaker": "Zira",
-            "text": "C. The dock is made of metal panels."
+            "text": "C. A pot is being lifted onto a burner."
           },
           {
             "speaker": "Zira",
-            "text": "D. People are climbing into the boats."
+            "text": "D. Utensils are scattered across a stovetop."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 12",
+          "file": "kitchen.png",
+          "alt": "사진 묘사 연습 장면 56",
           "region": "br"
         },
-        "id": "p1-056",
         "title": "사진 56",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-057",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A railing runs along one side of the steps.",
-              "The person is pushing a cart.",
-              "A suitcase is resting halfway up the stairs.",
-              "The person is seated on a high step."
+              "A coat is being folded into a suitcase.",
+              "A worker is carrying a rack out of a shop.",
+              "A worker is hanging a coat on a rack.",
+              "A worker is putting on a coat."
             ],
-            "answer": "A",
-            "note": "배낭을 멘 사람이 계단 아래에 서 있고 계단 한쪽에 난간과 주변 식물이 보입니다.",
+            "answer": "C",
+            "note": "직원이 옷걸이에 달린 외투를 의류 진열대에 걸고 있습니다.",
             "number": 57
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A railing runs along one side of the steps."
+            "text": "A. A coat is being folded into a suitcase."
           },
           {
             "speaker": "Zira",
-            "text": "B. The person is pushing a cart."
+            "text": "B. A worker is carrying a rack out of a shop."
           },
           {
             "speaker": "Zira",
-            "text": "C. A suitcase is resting halfway up the stairs."
+            "text": "C. A worker is hanging a coat on a rack."
           },
           {
             "speaker": "Zira",
-            "text": "D. The person is seated on a high step."
+            "text": "D. A worker is putting on a coat."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 13",
+          "file": "retail.png",
+          "alt": "사진 묘사 연습 장면 57",
           "region": "tl"
         },
-        "id": "p1-057",
         "title": "사진 57",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-058",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The man is using a garden hose.",
-              "Some plants are growing in pots.",
-              "The man is filling a watering can from a tap.",
-              "The plants are being moved in a cart."
+              "Folded towels are stacked on shelves.",
+              "A customer is unfolding a towel.",
+              "Wet towels are hanging from a clothesline.",
+              "Some towels are lying on the shop floor."
             ],
-            "answer": "B",
-            "note": "앞치마를 입은 남성이 물뿌리개로 화분에 물을 주고 있습니다.",
+            "answer": "A",
+            "note": "접어 놓은 수건이 진열 선반에 층층이 쌓여 있습니다.",
             "number": 58
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The man is using a garden hose."
+            "text": "A. Folded towels are stacked on shelves."
           },
           {
             "speaker": "Zira",
-            "text": "B. Some plants are growing in pots."
+            "text": "B. A customer is unfolding a towel."
           },
           {
             "speaker": "Zira",
-            "text": "C. The man is filling a watering can from a tap."
+            "text": "C. Wet towels are hanging from a clothesline."
           },
           {
             "speaker": "Zira",
-            "text": "D. The plants are being moved in a cart."
+            "text": "D. Some towels are lying on the shop floor."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 14",
+          "file": "retail.png",
+          "alt": "사진 묘사 연습 장면 58",
           "region": "tr"
         },
-        "id": "p1-058",
         "title": "사진 58",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-059",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The seating area is unoccupied.",
-              "Customers are sitting beneath the umbrellas.",
-              "A waiter is carrying a tray across the patio.",
-              "The umbrellas have been folded up."
+              "A person is putting a shoe into a box.",
+              "A person is examining a shoe held in both hands.",
+              "Two shoes are hanging from a shop ceiling.",
+              "A person is tying their shoelaces."
             ],
-            "answer": "A",
-            "note": "야외 탁자 위에 펼친 파라솔이 있고, 여러 의자가 탁자 주변에 비어 있습니다.",
+            "answer": "B",
+            "note": "손님이 신발 한 짝을 두 손으로 들고 살펴봅니다.",
             "number": 59
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The seating area is unoccupied."
+            "text": "A. A person is putting a shoe into a box."
           },
           {
             "speaker": "Zira",
-            "text": "B. Customers are sitting beneath the umbrellas."
+            "text": "B. A person is examining a shoe held in both hands."
           },
           {
             "speaker": "Zira",
-            "text": "C. A waiter is carrying a tray across the patio."
+            "text": "C. Two shoes are hanging from a shop ceiling."
           },
           {
             "speaker": "Zira",
-            "text": "D. The umbrellas have been folded up."
+            "text": "D. A person is tying their shoelaces."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 15",
+          "file": "retail.png",
+          "alt": "사진 묘사 연습 장면 59",
           "region": "bl"
         },
-        "id": "p1-059",
         "title": "사진 59",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-060",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The dishes are resting on a counter.",
-              "The mugs have been stacked on top of one another.",
-              "The plates are displayed upright in a rack.",
-              "The plates are inside an oven."
+              "Two shoppers are leaving the store.",
+              "A display window is being cleaned.",
+              "Mannequins are standing behind a shop window.",
+              "Mannequins are lying on a shop floor."
             ],
-            "answer": "A",
-            "note": "접시가 층층이 쌓여 있고 머그잔은 그 옆에 놓여 있습니다. 벽에는 타일이 있습니다.",
+            "answer": "C",
+            "note": "유리 상점 창 안쪽에 마네킹이 세워져 있습니다.",
             "number": 60
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The dishes are resting on a counter."
+            "text": "A. Two shoppers are leaving the store."
           },
           {
             "speaker": "Zira",
-            "text": "B. The mugs have been stacked on top of one another."
+            "text": "B. A display window is being cleaned."
           },
           {
             "speaker": "Zira",
-            "text": "C. The plates are displayed upright in a rack."
+            "text": "C. Mannequins are standing behind a shop window."
           },
           {
             "speaker": "Zira",
-            "text": "D. The plates are inside an oven."
+            "text": "D. Mannequins are lying on a shop floor."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 16",
+          "file": "retail.png",
+          "alt": "사진 묘사 연습 장면 60",
           "region": "br"
         },
-        "id": "p1-060",
         "title": "사진 60",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-061",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The shelves are being dismantled.",
-              "The woman is lifting a carton above her head.",
-              "There are shelves on both sides of the aisle.",
-              "The cart is filled with cartons."
+              "A woman is holding a camera up to her eye.",
+              "A woman is opening a camera bag.",
+              "A woman is cleaning a camera lens with a cloth.",
+              "A camera has been mounted on a tripod."
             ],
-            "answer": "C",
-            "note": "창고에서 여성이 빈 카트의 손잡이를 잡고 있고, 통로 양옆에 상자가 놓인 선반이 있습니다.",
+            "answer": "A",
+            "note": "여성이 카메라를 눈에 대고 구도를 잡고 있습니다.",
             "number": 61
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The shelves are being dismantled."
+            "text": "A. A woman is holding a camera up to her eye."
           },
           {
             "speaker": "Zira",
-            "text": "B. The woman is lifting a carton above her head."
+            "text": "B. A woman is opening a camera bag."
           },
           {
             "speaker": "Zira",
-            "text": "C. There are shelves on both sides of the aisle."
+            "text": "C. A woman is cleaning a camera lens with a cloth."
           },
           {
             "speaker": "Zira",
-            "text": "D. The cart is filled with cartons."
+            "text": "D. A camera has been mounted on a tripod."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 17",
+          "file": "outdoors.png",
+          "alt": "사진 묘사 연습 장면 61",
           "region": "tl"
         },
-        "id": "p1-061",
         "title": "사진 61",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-062",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The paint tray is balanced on a ladder step.",
-              "A paint tray is on the floor near the ladder.",
-              "Two workers are holding the ladder.",
-              "The ladder is lying flat on the floor."
+              "A picnic table is positioned beneath a shelter.",
+              "A picnic table is being moved across a lawn.",
+              "A tent is being folded beside a table.",
+              "The shelter is filled with bicycles."
             ],
-            "answer": "B",
-            "note": "작업자가 접이식 사다리에 올라 벽에 롤러를 대고 있고, 페인트 받침은 바닥에 있습니다.",
+            "answer": "A",
+            "note": "기둥으로 지탱하는 지붕 아래에 피크닉 테이블이 있습니다.",
             "number": 62
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The paint tray is balanced on a ladder step."
+            "text": "A. A picnic table is positioned beneath a shelter."
           },
           {
             "speaker": "Zira",
-            "text": "B. A paint tray is on the floor near the ladder."
+            "text": "B. A picnic table is being moved across a lawn."
           },
           {
             "speaker": "Zira",
-            "text": "C. Two workers are holding the ladder."
+            "text": "C. A tent is being folded beside a table."
           },
           {
             "speaker": "Zira",
-            "text": "D. The ladder is lying flat on the floor."
+            "text": "D. The shelter is filled with bicycles."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 18",
+          "file": "outdoors.png",
+          "alt": "사진 묘사 연습 장면 62",
           "region": "tr"
         },
-        "id": "p1-062",
         "title": "사진 62",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-063",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The crate is filled with apples.",
-              "Three baskets are arranged across the tabletop.",
-              "The baskets have been stacked vertically.",
-              "The apples are spread directly on the floor."
+              "A person is sitting with both feet on a wall.",
+              "A person is jumping over a wall.",
+              "A person is stretching with one foot elevated.",
+              "A person is carrying a pair of shoes."
             ],
-            "answer": "B",
-            "note": "탁자에 사과 바구니 세 개가 놓여 있고 빈 나무 상자는 탁자 아래에 있습니다.",
+            "answer": "C",
+            "note": "한쪽 발을 낮은 벽 위에 얹고 몸을 늘이고 있습니다.",
             "number": 63
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The crate is filled with apples."
+            "text": "A. A person is sitting with both feet on a wall."
           },
           {
             "speaker": "Zira",
-            "text": "B. Three baskets are arranged across the tabletop."
+            "text": "B. A person is jumping over a wall."
           },
           {
             "speaker": "Zira",
-            "text": "C. The baskets have been stacked vertically."
+            "text": "C. A person is stretching with one foot elevated."
           },
           {
             "speaker": "Zira",
-            "text": "D. The apples are spread directly on the floor."
+            "text": "D. A person is carrying a pair of shoes."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 19",
+          "file": "outdoors.png",
+          "alt": "사진 묘사 연습 장면 63",
           "region": "bl"
         },
-        "id": "p1-063",
         "title": "사진 63",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-064",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A man is standing beside a bicycle.",
-              "The man is leaning forward.",
-              "A man is sweeping the path.",
-              "The man is holding a bag above his head."
+              "A person is moving a traffic cone.",
+              "Traffic cones are stacked inside a vehicle.",
+              "Traffic cones form a line on the pavement.",
+              "A barrier has been placed across a doorway."
             ],
-            "answer": "B",
-            "note": "남성이 야외 벤치에 앉아 몸을 숙여 신발 끈을 매고 있고, 벤치 뒤에는 나무가 보입니다.",
+            "answer": "C",
+            "note": "교통 콘이 포장된 바닥에 줄을 이루고 있습니다.",
             "number": 64
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A man is standing beside a bicycle."
+            "text": "A. A person is moving a traffic cone."
           },
           {
             "speaker": "Zira",
-            "text": "B. The man is leaning forward."
+            "text": "B. Traffic cones are stacked inside a vehicle."
           },
           {
             "speaker": "Zira",
-            "text": "C. A man is sweeping the path."
+            "text": "C. Traffic cones form a line on the pavement."
           },
           {
             "speaker": "Zira",
-            "text": "D. The man is holding a bag above his head."
+            "text": "D. A barrier has been placed across a doorway."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 20",
+          "file": "outdoors.png",
+          "alt": "사진 묘사 연습 장면 64",
           "region": "br"
         },
-        "id": "p1-064",
         "title": "사진 64",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-065",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The instrument is hanging on a wall.",
-              "The lid is shut.",
-              "A musician is holding a violin.",
-              "The case is resting on a wooden surface."
+              "A man is using a key at a door.",
+              "A worker is repainting the door.",
+              "A man is knocking with both hands.",
+              "A man is carrying a door away from a wall."
             ],
-            "answer": "D",
-            "note": "열린 케이스 안에 현악기와 활이 있고, 케이스는 나무 탁자 위에 놓여 있습니다.",
+            "answer": "A",
+            "note": "남성이 문 잠금장치에 열쇠를 사용하고 있습니다.",
             "number": 65
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The instrument is hanging on a wall."
+            "text": "A. A man is using a key at a door."
           },
           {
             "speaker": "Zira",
-            "text": "B. The lid is shut."
+            "text": "B. A worker is repainting the door."
           },
           {
             "speaker": "Zira",
-            "text": "C. A musician is holding a violin."
+            "text": "C. A man is knocking with both hands."
           },
           {
             "speaker": "Zira",
-            "text": "D. The case is resting on a wooden surface."
+            "text": "D. A man is carrying a door away from a wall."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 5",
+          "file": "building.png",
+          "alt": "사진 묘사 연습 장면 65",
           "region": "tl"
         },
-        "id": "p1-065",
         "title": "사진 65",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-066",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The tray is full of prepared meals.",
-              "The tray he is holding is empty.",
-              "The man is reaching into an open oven.",
-              "The man is seated at a dining table."
+              "A frame is leaning against a closed door.",
+              "A window has been covered with a picture.",
+              "A framed picture is being carried upstairs.",
+              "A framed picture hangs between two windows."
             ],
-            "answer": "B",
-            "note": "앞치마를 입은 직원이 빈 금속 쟁반을 두 손으로 들고 있고 뒤에 오븐이 있습니다.",
+            "answer": "D",
+            "note": "두 창문 사이의 벽에 액자가 걸려 있습니다.",
             "number": 66
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The tray is full of prepared meals."
+            "text": "A. A frame is leaning against a closed door."
           },
           {
             "speaker": "Zira",
-            "text": "B. The tray he is holding is empty."
+            "text": "B. A window has been covered with a picture."
           },
           {
             "speaker": "Zira",
-            "text": "C. The man is reaching into an open oven."
+            "text": "C. A framed picture is being carried upstairs."
           },
           {
             "speaker": "Zira",
-            "text": "D. The man is seated at a dining table."
+            "text": "D. A framed picture hangs between two windows."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 6",
+          "file": "building.png",
+          "alt": "사진 묘사 연습 장면 66",
           "region": "tr"
         },
-        "id": "p1-066",
         "title": "사진 66",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-067",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A shopper is loading bags into a cart.",
-              "The cart wheels are resting on a tiled surface.",
-              "The two carts have been tipped onto their sides.",
-              "The carts are standing on stairs."
+              "A person is adjusting a window blind.",
+              "A person is cleaning the floor near a window.",
+              "A window is being covered with paint.",
+              "Curtains are being taken off a rod."
             ],
-            "answer": "B",
-            "note": "빈 쇼핑 카트 두 대가 유리문 근처 바닥에 나란히 서 있습니다.",
+            "answer": "A",
+            "note": "작업자가 블라인드 줄을 잡아 블라인드를 조절하고 있습니다.",
             "number": 67
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A shopper is loading bags into a cart."
+            "text": "A. A person is adjusting a window blind."
           },
           {
             "speaker": "Zira",
-            "text": "B. The cart wheels are resting on a tiled surface."
+            "text": "B. A person is cleaning the floor near a window."
           },
           {
             "speaker": "Zira",
-            "text": "C. The two carts have been tipped onto their sides."
+            "text": "C. A window is being covered with paint."
           },
           {
             "speaker": "Zira",
-            "text": "D. The carts are standing on stairs."
+            "text": "D. Curtains are being taken off a rod."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 7",
+          "file": "building.png",
+          "alt": "사진 묘사 연습 장면 67",
           "region": "bl"
         },
-        "id": "p1-067",
         "title": "사진 67",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-068",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "A book is lying on the desk.",
-              "The man is closing the laptop lid.",
-              "The man is standing behind his chair.",
-              "The lamp is hanging from the ceiling."
+              "A person is polishing a mirror with a cloth.",
+              "A mirror is hanging from the ceiling.",
+              "A mirror is resting on a desk.",
+              "A mirror is leaning against a wall."
             ],
-            "answer": "A",
-            "note": "앉아 있는 남성이 노트북 자판에 손을 두고 있고, 램프가 켜져 있으며 책이 책상에 놓여 있습니다.",
+            "answer": "D",
+            "note": "큰 거울이 바닥에 닿은 채 벽에 기대어 있습니다.",
             "number": 68
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. A book is lying on the desk."
+            "text": "A. A person is polishing a mirror with a cloth."
           },
           {
             "speaker": "Zira",
-            "text": "B. The man is closing the laptop lid."
+            "text": "B. A mirror is hanging from the ceiling."
           },
           {
             "speaker": "Zira",
-            "text": "C. The man is standing behind his chair."
+            "text": "C. A mirror is resting on a desk."
           },
           {
             "speaker": "Zira",
-            "text": "D. The lamp is hanging from the ceiling."
+            "text": "D. A mirror is leaning against a wall."
           }
         ],
         "image": {
-          "file": "music.png",
-          "alt": "사진 묘사 연습 장면 8",
+          "file": "building.png",
+          "alt": "사진 묘사 연습 장면 68",
           "region": "br"
         },
-        "id": "p1-068",
         "title": "사진 68",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-069",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The backpack is hanging from a hook.",
-              "A traveler is pulling a suitcase.",
-              "The suitcases have extended handles.",
-              "The suitcases are piled on top of one another."
+              "A worker is lifting a box over their head.",
+              "The worker is stacking boxes on a ladder.",
+              "A worker is cutting open a box with a knife.",
+              "A worker is sealing a box with tape."
             ],
-            "answer": "C",
-            "note": "캐리어 네 개가 나무 벽 앞에 세워져 있고 작은 가방들도 바닥에 있습니다.",
+            "answer": "D",
+            "note": "직원이 상자 윗부분에 포장 테이프를 붙이고 있습니다.",
             "number": 69
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The backpack is hanging from a hook."
+            "text": "A. A worker is lifting a box over their head."
           },
           {
             "speaker": "Zira",
-            "text": "B. A traveler is pulling a suitcase."
+            "text": "B. The worker is stacking boxes on a ladder."
           },
           {
             "speaker": "Zira",
-            "text": "C. The suitcases have extended handles."
+            "text": "C. A worker is cutting open a box with a knife."
           },
           {
             "speaker": "Zira",
-            "text": "D. The suitcases are piled on top of one another."
+            "text": "D. A worker is sealing a box with tape."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 9",
+          "file": "packing.png",
+          "alt": "사진 묘사 연습 장면 69",
           "region": "tl"
         },
-        "id": "p1-069",
         "title": "사진 69",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-070",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The bucket is on a windowsill.",
-              "The window is covered by closed curtains.",
-              "The woman is standing with one arm raised.",
-              "The woman is carrying a bucket upstairs."
+              "Someone is cutting a sheet of paper.",
+              "Scissors are hanging on a wall.",
+              "The wrapping paper is inside a closed drawer.",
+              "Scissors are lying beside some wrapping paper."
             ],
-            "answer": "C",
-            "note": "여성이 천으로 창문을 닦고 있고, 양동이는 바닥에 있으며 커튼이 한쪽에 모여 있습니다.",
+            "answer": "D",
+            "note": "가위가 펼쳐 놓은 포장지 옆에 놓여 있습니다.",
             "number": 70
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The bucket is on a windowsill."
+            "text": "A. Someone is cutting a sheet of paper."
           },
           {
             "speaker": "Zira",
-            "text": "B. The window is covered by closed curtains."
+            "text": "B. Scissors are hanging on a wall."
           },
           {
             "speaker": "Zira",
-            "text": "C. The woman is standing with one arm raised."
+            "text": "C. The wrapping paper is inside a closed drawer."
           },
           {
             "speaker": "Zira",
-            "text": "D. The woman is carrying a bucket upstairs."
+            "text": "D. Scissors are lying beside some wrapping paper."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 10",
+          "file": "packing.png",
+          "alt": "사진 묘사 연습 장면 70",
           "region": "tr"
         },
-        "id": "p1-070",
         "title": "사진 70",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-071",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The board is covered with writing.",
-              "Some people are seated in the chairs.",
-              "The whiteboard is positioned above the chairs.",
-              "The chairs are stacked in a corner."
+              "A man is sitting on a wooden crate.",
+              "A man is filling one crate with fruit.",
+              "A man is carrying a stack of plastic crates.",
+              "A crate is being loaded onto a conveyor belt."
             ],
             "answer": "C",
-            "note": "의자 네 개가 일렬로 있고, 벽에 빈 화이트보드가 달려 있습니다.",
+            "note": "남성이 플라스틱 상자 두 개를 포갠 채 안고 있습니다.",
             "number": 71
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The board is covered with writing."
+            "text": "A. A man is sitting on a wooden crate."
           },
           {
             "speaker": "Zira",
-            "text": "B. Some people are seated in the chairs."
+            "text": "B. A man is filling one crate with fruit."
           },
           {
             "speaker": "Zira",
-            "text": "C. The whiteboard is positioned above the chairs."
+            "text": "C. A man is carrying a stack of plastic crates."
           },
           {
             "speaker": "Zira",
-            "text": "D. The chairs are stacked in a corner."
+            "text": "D. A crate is being loaded onto a conveyor belt."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 11",
+          "file": "packing.png",
+          "alt": "사진 묘사 연습 장면 71",
           "region": "bl"
         },
-        "id": "p1-071",
         "title": "사진 71",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-072",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The dock has a wooden surface.",
-              "The boats are tied to each other instead of the dock.",
-              "People are climbing into the boats.",
-              "The boats are being carried along a road."
+              "A pallet has been set vertically against a window.",
+              "Flattened boxes are stacked beside a pallet.",
+              "Open boxes are filled with bottles.",
+              "Boxes are being unpacked by two workers."
             ],
-            "answer": "A",
-            "note": "보트 두 대가 나무 부두에 줄로 묶여 물에 떠 있습니다. 한 보트에는 모터가 보입니다.",
+            "answer": "B",
+            "note": "접어 납작해진 종이 상자가 받침대 옆에 쌓여 있습니다.",
             "number": 72
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The dock has a wooden surface."
+            "text": "A. A pallet has been set vertically against a window."
           },
           {
             "speaker": "Zira",
-            "text": "B. The boats are tied to each other instead of the dock."
+            "text": "B. Flattened boxes are stacked beside a pallet."
           },
           {
             "speaker": "Zira",
-            "text": "C. People are climbing into the boats."
+            "text": "C. Open boxes are filled with bottles."
           },
           {
             "speaker": "Zira",
-            "text": "D. The boats are being carried along a road."
+            "text": "D. Boxes are being unpacked by two workers."
           }
         ],
         "image": {
-          "file": "travel.png",
-          "alt": "사진 묘사 연습 장면 12",
+          "file": "packing.png",
+          "alt": "사진 묘사 연습 장면 72",
           "region": "br"
         },
-        "id": "p1-072",
         "title": "사진 72",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-073",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The person is seated on a high step.",
-              "The railing crosses the center of the steps.",
-              "A suitcase is resting halfway up the stairs.",
-              "Plants are growing next to the stairway."
+              "A woman is collecting mail from a basket.",
+              "A woman is putting an envelope into a mail slot.",
+              "A woman is opening an envelope with scissors.",
+              "An envelope is lying on a table."
             ],
-            "answer": "D",
-            "note": "배낭을 멘 사람이 계단 아래에 서 있고 계단 한쪽에 난간과 주변 식물이 보입니다.",
+            "answer": "B",
+            "note": "여성이 벽의 우편 투입구 쪽으로 봉투를 넣고 있습니다.",
             "number": 73
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The person is seated on a high step."
+            "text": "A. A woman is collecting mail from a basket."
           },
           {
             "speaker": "Zira",
-            "text": "B. The railing crosses the center of the steps."
+            "text": "B. A woman is putting an envelope into a mail slot."
           },
           {
             "speaker": "Zira",
-            "text": "C. A suitcase is resting halfway up the stairs."
+            "text": "C. A woman is opening an envelope with scissors."
           },
           {
             "speaker": "Zira",
-            "text": "D. Plants are growing next to the stairway."
+            "text": "D. An envelope is lying on a table."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 13",
+          "file": "public.png",
+          "alt": "사진 묘사 연습 장면 73",
           "region": "tl"
         },
-        "id": "p1-073",
         "title": "사진 73",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-074",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The man is using a garden hose.",
-              "The plants are being moved in a cart.",
-              "The man is standing on a ladder.",
-              "The man is wearing an apron."
+              "A notice board is covered with papers.",
+              "A drinking fountain is mounted on a wall.",
+              "A fountain is standing in the middle of a garden.",
+              "Someone is refilling a water bottle."
             ],
-            "answer": "D",
-            "note": "앞치마를 입은 남성이 물뿌리개로 화분에 물을 주고 있습니다.",
+            "answer": "B",
+            "note": "벽에 음수대가 설치되어 있습니다.",
             "number": 74
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The man is using a garden hose."
+            "text": "A. A notice board is covered with papers."
           },
           {
             "speaker": "Zira",
-            "text": "B. The plants are being moved in a cart."
+            "text": "B. A drinking fountain is mounted on a wall."
           },
           {
             "speaker": "Zira",
-            "text": "C. The man is standing on a ladder."
+            "text": "C. A fountain is standing in the middle of a garden."
           },
           {
             "speaker": "Zira",
-            "text": "D. The man is wearing an apron."
+            "text": "D. Someone is refilling a water bottle."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 14",
+          "file": "public.png",
+          "alt": "사진 묘사 연습 장면 74",
           "region": "tr"
         },
-        "id": "p1-074",
         "title": "사진 74",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-075",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The chairs are stacked on the tables.",
-              "Customers are sitting beneath the umbrellas.",
-              "The tables stand on a paved patio.",
-              "The umbrellas have been folded up."
+              "A man is taking a picture off a shelf.",
+              "A notice board is lying flat on a table.",
+              "A man is attaching a sheet to a notice board.",
+              "A man is wiping a whiteboard."
             ],
             "answer": "C",
-            "note": "야외 탁자 위에 펼친 파라솔이 있고, 여러 의자가 탁자 주변에 비어 있습니다.",
+            "note": "남성이 코르크 게시판에 종이를 고정하고 있습니다.",
             "number": 75
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The chairs are stacked on the tables."
+            "text": "A. A man is taking a picture off a shelf."
           },
           {
             "speaker": "Zira",
-            "text": "B. Customers are sitting beneath the umbrellas."
+            "text": "B. A notice board is lying flat on a table."
           },
           {
             "speaker": "Zira",
-            "text": "C. The tables stand on a paved patio."
+            "text": "C. A man is attaching a sheet to a notice board."
           },
           {
             "speaker": "Zira",
-            "text": "D. The umbrellas have been folded up."
+            "text": "D. A man is wiping a whiteboard."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 15",
+          "file": "public.png",
+          "alt": "사진 묘사 연습 장면 75",
           "region": "bl"
         },
-        "id": "p1-075",
         "title": "사진 75",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-076",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "Tiles are visible behind the dishes.",
-              "The plates are displayed upright in a rack.",
-              "Someone is washing the dishes.",
-              "The mugs have been stacked on top of one another."
+              "An umbrella has been placed on a high shelf.",
+              "Closed umbrellas are standing in a holder.",
+              "People are holding umbrellas above their heads.",
+              "Two open umbrellas are lying on a path."
             ],
-            "answer": "A",
-            "note": "접시가 층층이 쌓여 있고 머그잔은 그 옆에 놓여 있습니다. 벽에는 타일이 있습니다.",
+            "answer": "B",
+            "note": "접힌 우산들이 출입구 쪽 우산꽂이에 세워져 있습니다.",
             "number": 76
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. Tiles are visible behind the dishes."
+            "text": "A. An umbrella has been placed on a high shelf."
           },
           {
             "speaker": "Zira",
-            "text": "B. The plates are displayed upright in a rack."
+            "text": "B. Closed umbrellas are standing in a holder."
           },
           {
             "speaker": "Zira",
-            "text": "C. Someone is washing the dishes."
+            "text": "C. People are holding umbrellas above their heads."
           },
           {
             "speaker": "Zira",
-            "text": "D. The mugs have been stacked on top of one another."
+            "text": "D. Two open umbrellas are lying on a path."
           }
         ],
         "image": {
-          "file": "street.png",
-          "alt": "사진 묘사 연습 장면 16",
+          "file": "public.png",
+          "alt": "사진 묘사 연습 장면 76",
           "region": "br"
         },
-        "id": "p1-076",
         "title": "사진 76",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-077",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The woman is lifting a carton above her head.",
-              "A ladder is blocking the aisle.",
-              "The cart is filled with cartons.",
-              "Boxes have been stored on the shelves."
+              "A person is rolling a mat across the floor.",
+              "A person is using a stationary bike.",
+              "A person is lifting a dumbbell with one hand.",
+              "A pair of dumbbells is hanging from the ceiling."
             ],
-            "answer": "D",
-            "note": "창고에서 여성이 빈 카트의 손잡이를 잡고 있고, 통로 양옆에 상자가 놓인 선반이 있습니다.",
+            "answer": "C",
+            "note": "운동하는 사람이 한 손으로 아령 하나를 들어 올리고 있습니다.",
             "number": 77
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The woman is lifting a carton above her head."
+            "text": "A. A person is rolling a mat across the floor."
           },
           {
             "speaker": "Zira",
-            "text": "B. A ladder is blocking the aisle."
+            "text": "B. A person is using a stationary bike."
           },
           {
             "speaker": "Zira",
-            "text": "C. The cart is filled with cartons."
+            "text": "C. A person is lifting a dumbbell with one hand."
           },
           {
             "speaker": "Zira",
-            "text": "D. Boxes have been stored on the shelves."
+            "text": "D. A pair of dumbbells is hanging from the ceiling."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 17",
+          "file": "fitness.png",
+          "alt": "사진 묘사 연습 장면 77",
           "region": "tl"
         },
-        "id": "p1-077",
         "title": "사진 77",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-078",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "Two workers are holding the ladder.",
-              "The worker is painting a ceiling.",
-              "The paint tray is balanced on a ladder step.",
-              "A sheet has been spread across the floor."
+              "The rack is filled with shoes.",
+              "Exercise mats have been rolled up on a rack.",
+              "An exercise mat is spread across the floor.",
+              "A person is wiping a mat with a cloth."
             ],
-            "answer": "D",
-            "note": "작업자가 접이식 사다리에 올라 벽에 롤러를 대고 있고, 페인트 받침은 바닥에 있습니다.",
+            "answer": "B",
+            "note": "운동 매트가 둥글게 말린 채 선반에 놓여 있습니다.",
             "number": 78
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. Two workers are holding the ladder."
+            "text": "A. The rack is filled with shoes."
           },
           {
             "speaker": "Zira",
-            "text": "B. The worker is painting a ceiling."
+            "text": "B. Exercise mats have been rolled up on a rack."
           },
           {
             "speaker": "Zira",
-            "text": "C. The paint tray is balanced on a ladder step."
+            "text": "C. An exercise mat is spread across the floor."
           },
           {
             "speaker": "Zira",
-            "text": "D. A sheet has been spread across the floor."
+            "text": "D. A person is wiping a mat with a cloth."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 18",
+          "file": "fitness.png",
+          "alt": "사진 묘사 연습 장면 78",
           "region": "tr"
         },
-        "id": "p1-078",
         "title": "사진 78",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-079",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "The table is made of wood.",
-              "The baskets have been stacked vertically.",
-              "The crate is filled with apples.",
-              "Someone is weighing the fruit."
+              "A woman is tying her shoes on a bench.",
+              "A bicycle is lying flat on the floor.",
+              "A woman is adjusting a stationary bicycle.",
+              "A woman is cycling outdoors."
             ],
-            "answer": "A",
-            "note": "탁자에 사과 바구니 세 개가 놓여 있고 빈 나무 상자는 탁자 아래에 있습니다.",
+            "answer": "C",
+            "note": "여성이 실내 자전거에 손을 대고 장비를 조절하고 있습니다.",
             "number": 79
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. The table is made of wood."
+            "text": "A. A woman is tying her shoes on a bench."
           },
           {
             "speaker": "Zira",
-            "text": "B. The baskets have been stacked vertically."
+            "text": "B. A bicycle is lying flat on the floor."
           },
           {
             "speaker": "Zira",
-            "text": "C. The crate is filled with apples."
+            "text": "C. A woman is adjusting a stationary bicycle."
           },
           {
             "speaker": "Zira",
-            "text": "D. Someone is weighing the fruit."
+            "text": "D. A woman is cycling outdoors."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 19",
+          "file": "fitness.png",
+          "alt": "사진 묘사 연습 장면 79",
           "region": "bl"
         },
-        "id": "p1-079",
         "title": "사진 79",
         "extension": "mp3"
       },
       {
+        "id": "p1-v2-080",
         "questions": [
           {
             "prompt": "",
             "options": [
-              "Trees can be seen behind the bench.",
-              "A man is standing beside a bicycle.",
-              "Two people are sitting together on the bench.",
-              "A man is sweeping the path."
+              "A man is putting shoes into a locker.",
+              "Shoes are hanging from the ceiling.",
+              "Several people are sitting on the bench.",
+              "Running shoes are resting on a bench."
             ],
-            "answer": "A",
-            "note": "남성이 야외 벤치에 앉아 몸을 숙여 신발 끈을 매고 있고, 벤치 뒤에는 나무가 보입니다.",
+            "answer": "D",
+            "note": "운동화 한 켤레가 탈의실 벤치 위에 놓여 있습니다.",
             "number": 80
           }
         ],
         "lines": [
           {
             "speaker": "Zira",
-            "text": "A. Trees can be seen behind the bench."
+            "text": "A. A man is putting shoes into a locker."
           },
           {
             "speaker": "Zira",
-            "text": "B. A man is standing beside a bicycle."
+            "text": "B. Shoes are hanging from the ceiling."
           },
           {
             "speaker": "Zira",
-            "text": "C. Two people are sitting together on the bench."
+            "text": "C. Several people are sitting on the bench."
           },
           {
             "speaker": "Zira",
-            "text": "D. A man is sweeping the path."
+            "text": "D. Running shoes are resting on a bench."
           }
         ],
         "image": {
-          "file": "work.png",
-          "alt": "사진 묘사 연습 장면 20",
+          "file": "fitness.png",
+          "alt": "사진 묘사 연습 장면 80",
           "region": "br"
         },
-        "id": "p1-080",
         "title": "사진 80",
         "extension": "mp3"
       }
