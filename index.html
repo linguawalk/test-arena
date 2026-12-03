@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>test-arena</title>
-  <meta name="description" content="토익 문법을 개념, 대표 예제, 유형별 문제로 학습하는 test-arena">
+  <meta name="description" content="토익 문법 교재와 Part 1~4 듣기 연습을 제공하는 test-arena">
   <style>
     :root{color-scheme:light;--paper:#fafbfd;--ink:#172033;--muted:#4a5670;--accent:#7a1f3d;--line:#dce4f0}
     *{box-sizing:border-box}
@@ -12,7 +12,7 @@
     .wrap{width:min(100% - 2rem,59rem);margin-inline:auto}
     header{border-bottom:1px solid var(--line);background:#fff}
     nav{min-height:4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-    .courses{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+    .header-links,.study-links{display:flex;flex-wrap:wrap;gap:.6rem 1rem}
     a{color:var(--accent);text-underline-offset:.2em}
     a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
     .brand{font-size:1.15rem;color:var(--ink);text-decoration:none;font-weight:700;background:linear-gradient(transparent 58%,#ffd84d 58%)}
@@ -26,18 +26,20 @@
   <header>
     <nav class="wrap" aria-label="상위 메뉴">
       <a class="brand" href="/">test-arena</a>
-      <div class="courses">
+      <div class="header-links">
         <a href="/toeic-grammar.html?view=study">토익 문법</a>
-        <a href="/toeic/vocabulary.html">TOEIC Vocabulary</a>
+        <a href="/toeic/vocabulary.html">토익 어휘</a>
+        <a href="/toeic/listening.html">토익 듣기</a>
       </div>
     </nav>
   </header>
   <main class="wrap">
-    <h1>토익 문법</h1>
-    <p>문장 구조부터 비교와 병렬까지, 16개 단원에서 개념을 익히고 유형별 문제로 정답의 근거를 찾아보세요.</p>
-    <div class="courses">
-      <a class="button" href="/toeic-grammar.html?view=study">교재 열기</a>
-      <a class="button" href="/toeic/vocabulary.html">Vocabulary 열기</a>
+    <h1>토익 학습</h1>
+    <p>문법과 어휘를 익히고, Part 1~4의 사진·질의응답·대화·담화 문제를 음성으로 풀어 보세요.</p>
+    <div class="study-links">
+      <a class="button" href="/toeic-grammar.html?view=study">문법 교재 열기</a>
+      <a class="button" href="/toeic/vocabulary.html">어휘 교재 열기</a>
+      <a class="button" href="/toeic/listening.html">듣기 연습 시작</a>
     </div>
   </main>
 </body>

@@ -4,26 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }} · test-arena</title>
-  <meta name="description" content="토익 문법 개념, 출제 유형, 정답 판단 과정과 연습 문제를 담은 무료 교재">
+  <meta name="description" content="{% if page.url contains '/toeic/listening' %}토익 듣기 Part 1~4 자체 제작 음성과 연습 문제{% else %}토익 문법 개념, 출제 유형, 정답 판단 과정과 연습 문제를 담은 무료 교재{% endif %}">
   <link rel="stylesheet" href="/toeic/study-layout.css">
+  <style>.header-links{display:flex;flex-wrap:wrap;gap:.3rem 1rem}</style>
+  {% if page.lc_part %}
+    <link rel="stylesheet" href="/assets/listening.css">
+    <script src="/assets/listening.js" defer></script>
+  {% endif %}
 </head>
 <body>
   <a class="skip-link" href="#learning-content">학습 내용으로 건너뛰기</a>
   <header>
     <nav class="wrap header-nav" aria-label="상위 메뉴">
       <a class="brand" href="/">test-arena</a>
-      <a href="/toeic-grammar.html?view=study">토익 문법</a>
+      <div class="header-links">
+        <a href="/toeic-grammar.html?view=study">토익 문법</a>
+        <a href="/toeic/vocabulary.html">토익 어휘</a>
+        <a href="/toeic/listening.html">토익 듣기</a>
+      </div>
     </nav>
   </header>
   {% assign pages = site.pages | sort: "url" %}
   {% assign active_number = page.url | remove: "/toeic/chapter-" | remove: "/toeic/drill-" | slice: 0, 2 %}
   <div class="wrap study-layout">
-    <aside class="sidebar" aria-label="토익 문법 교재 탐색">
+    <aside class="sidebar" aria-label="토익 교재 탐색">
       <div class="sidebar-panel" id="lesson-menu">
         <p class="sidebar-heading">학습 메뉴</p>
         <button type="button" class="menu-toggle" aria-controls="lesson-navigation" aria-expanded="false">학습 메뉴 펼치기</button>
         <nav class="lesson-nav" id="lesson-navigation" aria-label="단원 및 연습">
-          <a href="/toeic-grammar.html"{% if page.url == "/toeic-grammar.html" %} aria-current="page"{% endif %}>교재 안내</a>
+          <a href="/toeic-grammar.html"{% if page.url == "/toeic-grammar.html" %} aria-current="page"{% endif %}>문법 교재</a>
+          <p class="nav-label">듣기</p>
+          <ul>
+            <li><a href="/toeic/listening.html"{% if page.url == "/toeic/listening.html" %} aria-current="page"{% endif %}>듣기 안내</a></li>
+            {% for item in site.data.listening %}
+              {% assign lc_url = "/toeic/listening/" | append: item[0] | append: ".html" %}
+              <li><a href="{{ lc_url }}"{% if page.url == lc_url %} aria-current="page"{% endif %}>{{ item[1].title | escape }}</a></li>
+            {% endfor %}
+          </ul>
+          {% unless page.url contains "/toeic/listening" %}
           <p class="nav-label">문법 단원</p>
           <ul>
             {% for lesson in pages %}
@@ -48,6 +66,7 @@
             <li><a href="/toeic/practice-sentences.html"{% if page.url == "/toeic/practice-sentences.html" %} aria-current="page"{% endif %}>문장 완성</a></li>
             <li><a href="/toeic/practice-passages.html"{% if page.url == "/toeic/practice-passages.html" %} aria-current="page"{% endif %}>지문 완성</a></li>
           </ul>
+          {% endunless %}
         </nav>
       </div>
     </aside>
@@ -55,7 +74,13 @@
       {{ content }}
     </main>
   </div>
-  <footer class="wrap"><a href="/toeic-grammar.html#contents">교재 목차</a></footer>
+  <footer class="wrap">
+    {% if page.url contains "/toeic/listening" %}
+      <a href="/toeic/listening.html">듣기 목차</a>
+    {% else %}
+      <a href="/toeic-grammar.html#contents">교재 목차</a>
+    {% endif %}
+  </footer>
   <script src="/toeic/study-menu.js"></script>
 </body>
 </html>

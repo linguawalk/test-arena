@@ -1,0 +1,92 @@
+---
+layout: toeic-grammar
+---
+{% assign part = site.data.listening[page.lc_part] %}
+{% assign letters = "A,B,C,D" | split: "," %}
+{% assign media = "/toeic/listening/media/" %}
+
+<h1>{{ part.title | escape }}</h1>
+<p>{{ part.instruction | escape }}</p>
+<details>
+  <summary>듣기 전략</summary>
+  <ul>
+    {% for tip in part.strategy %}<li>{{ tip | escape }}</li>{% endfor %}
+  </ul>
+</details>
+<nav class="lc-jumps" aria-label="연습 세트로 이동">
+  {% for set in part.sets %}<a href="#{{ set.id }}">{{ set.title | escape }}</a>{% endfor %}
+</nav>
+
+{% for set in part.sets %}
+<section class="lc-set" id="{{ set.id }}" aria-labelledby="{{ set.id }}-title">
+  <h2 id="{{ set.id }}-title">{{ set.title | escape }}</h2>
+  {% if set.image %}
+    <img class="lc-photo" src="{{ media }}{{ set.image.file }}" alt="{{ set.image.alt | escape }}" width="1536" height="1024" loading="lazy">
+  {% endif %}
+  {% if set.graphic %}
+    <div class="lc-table-wrap">
+      <table class="lc-table" lang="en">
+        <caption>{{ set.graphic.caption | escape }}</caption>
+        <thead><tr>{% for column in set.graphic.head %}<th scope="col">{{ column | escape }}</th>{% endfor %}</tr></thead>
+        <tbody>
+          {% for row in set.graphic.rows %}
+            <tr>
+              {% for cell in row %}
+                {% if forloop.first %}<th scope="row">{{ cell | escape }}</th>{% else %}<td>{{ cell | escape }}</td>{% endif %}
+              {% endfor %}
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endif %}
+  <audio controls preload="none" aria-label="{{ set.title | escape }} 음성">
+    <source src="{{ media }}{{ set.id }}.wav" type="audio/wav">
+    <a href="{{ media }}{{ set.id }}.wav">음성 파일 열기</a>
+  </audio>
+  <form class="lc-form">
+    {% for question in set.questions %}
+      <fieldset data-answer="{{ question.answer }}">
+        <legend>
+          {{ question.number }}.
+          {% if question.prompt == "" %}정답을 고르세요{% else %}<span lang="en">{{ question.prompt | escape }}</span>{% endif %}
+        </legend>
+        <div class="lc-options{% if question.prompt == '' %} lc-letter-options{% endif %}">
+          {% for option in question.options %}
+            {% assign letter = letters[forloop.index0] %}
+            <label>
+              <input type="radio" name="{{ set.id }}-{{ question.number }}" value="{{ letter }}" required>
+              <span lang="en"><strong>{{ letter }}{% unless question.prompt == "" %}.{% endunless %}</strong>{% unless question.prompt == "" %} {{ option | escape }}{% endunless %}</span>
+            </label>
+          {% endfor %}
+        </div>
+      </fieldset>
+    {% endfor %}
+    <div class="lc-actions" hidden>
+      <button type="submit">채점하기</button>
+      <button type="reset">다시 풀기</button>
+    </div>
+    <p class="lc-result" role="status"></p>
+  </form>
+  <details>
+    <summary>스크립트와 해설</summary>
+    <div class="lc-transcript" lang="en">
+      {% for line in set.lines %}
+        <p>
+          {% if page.lc_part == "part3" %}
+            {% case line.speaker %}
+              {% when "Zira" %}<strong>Woman</strong>
+              {% when "David" %}<strong>Man 1</strong>
+              {% when "Mark" %}<strong>Man 2</strong>
+            {% endcase %}
+          {% endif %}
+          {{ line.text | escape }}
+        </p>
+      {% endfor %}
+    </div>
+    {% for question in set.questions %}
+      <p><strong>{{ question.number }}번 정답 {{ question.answer }}</strong> {{ question.note | escape }}</p>
+    {% endfor %}
+  </details>
+</section>
+{% endfor %}
