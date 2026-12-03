@@ -12,6 +12,7 @@
     .wrap{width:min(100% - 2rem,59rem);margin-inline:auto}
     header{border-bottom:1px solid var(--line);background:#fff}
     nav{min-height:4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .courses{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
     a{color:var(--accent);text-underline-offset:.2em}
     a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
     .brand{font-size:1.15rem;color:var(--ink);text-decoration:none;font-weight:700;background:linear-gradient(transparent 58%,#ffd84d 58%)}
@@ -25,13 +26,19 @@
   <header>
     <nav class="wrap" aria-label="상위 메뉴">
       <a class="brand" href="/">test-arena</a>
-      <a href="/toeic-grammar.html?view=study">토익 문법</a>
+      <div class="courses">
+        <a href="/toeic-grammar.html?view=study">토익 문법</a>
+        <a href="/toeic/vocabulary.html">TOEIC Vocabulary</a>
+      </div>
     </nav>
   </header>
   <main class="wrap">
     <h1>토익 문법</h1>
     <p>문장 구조부터 비교와 병렬까지, 16개 단원에서 개념을 익히고 유형별 문제로 정답의 근거를 찾아보세요.</p>
-    <a class="button" href="/toeic-grammar.html?view=study">교재 열기</a>
+    <div class="courses">
+      <a class="button" href="/toeic-grammar.html?view=study">교재 열기</a>
+      <a class="button" href="/toeic/vocabulary.html">Vocabulary 열기</a>
+    </div>
   </main>
 </body>
 </html>
