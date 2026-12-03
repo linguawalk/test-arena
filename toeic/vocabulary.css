@@ -1,0 +1,44 @@
+body { background: transparent; font: inherit; }
+header { max-width: none; margin: 0; padding: 0; }
+main { margin: 0; padding: 0; }
+.lesson-nav ul { display: block; }
+.lesson-nav .drill-links { padding-left: .35rem; }
+
+.vocab-forms {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+}
+
+.vocab-forms > div {
+  padding: .85rem;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: white;
+  overflow-wrap: anywhere;
+}
+
+.vocab-forms dt {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.vocab-forms small {
+  display: block;
+  color: var(--accent);
+}
+
+.vocab-forms dd {
+  margin: .35rem 0 0;
+}
+
+.vocab-phrase,
+.vocab-example {
+  margin: .55rem 0 0;
+}
+
+@media (max-width: 42rem) {
+  .vocab-forms {
+    grid-template-columns: 1fr;
+  }
+}
