@@ -1,0 +1,131 @@
+# @ 유형 ID | 제목 | 풀이 전략
+# 문장 | 정답 | 오답 3개를 ~로 구분 | 해설
+@ forms | 품사와 파생어 | 관사, 수식어, 동사를 먼저 표시하고 빈칸이 명사·동사·형용사·부사 중 어느 자리인지 판단합니다.
+The board granted final _____ for the new training center.|approval|approve~approved~approving|granted의 목적어로 쓰이는 명사구 final approval을 완성합니다.
+All workshop supplies are stored in a clearly _____ cabinet.|labeled|label~labeling~labels|cabinet이 라벨을 붙이는 주체가 아니므로 clearly labeled가 명사를 수식합니다.
+The upgraded scanner reads damaged bar codes more _____ than the old model.|reliably|reliable~reliability~rely|reads를 수식하고 more와 함께 비교급을 이루는 부사 reliably가 필요합니다.
+The selection committee considered the proposal highly _____.|practical|practice~practically~practicality|considered의 목적어 the proposal을 설명하는 목적격 보어는 형용사 practical입니다.
+The sudden _____ in energy costs affected every branch.|increase|increasingly~increased~increasing|sudden 뒤의 주어 중심어는 명사 increase입니다. in energy costs가 증가 대상을 설명합니다.
+Please _____ the accuracy of the figures before the report goes to print.|verify|verification~verifiable~verifiably|Please 뒤에 명령문의 동사 원형 verify를 씁니다.
+The reception staff handled the unusually _____ request with patience.|complex|complexity~complexities~complexly|부사 unusually의 수식을 받으면서 request를 꾸미는 형용사가 필요합니다.
+The documentary follows the island’s gradual _____ from a fishing village into a tourist destination.|transformation|transform~transformative~transformed|소유격과 형용사 gradual 뒤에 과정의 이름인 명사 transformation이 옵니다.
+
+@ agreement | 수 일치와 대명사 | 전치사구와 관계절을 잠시 빼고 주어의 중심어를 찾습니다. 대명사는 격과 앞서 가리킨 대상까지 확인합니다.
+The list of approved suppliers _____ posted in the purchasing office.|is|are~have~were|of approved suppliers를 빼면 단수 주어 The list가 남으므로 is가 맞습니다.
+Neither of the two proposals _____ the air quality standard.|meets|meet~meeting~are meeting|neither of가 이끄는 주어는 단수형 meets와 결합합니다.
+Each employee must submit _____ own travel claim, even when several people share a taxi.|their|them~theirs~they|own travel claim 앞에는 소유 한정사 their가 필요합니다. each employee를 성별을 특정하지 않고 가리킵니다.
+An extra set of keys _____ available at the security desk.|is|are~have~being|가까운 keys 대신 주어 중심어 set과 수를 맞춥니다.
+Ms. Choi and I prepared the slides _____.|ourselves|our~us~ours|주어와 준비한 사람이 같음을 강조하는 재귀형 ourselves가 필요합니다.
+The final invoice was sent to Mr. Hall and _____ on Monday.|me|I~mine~myself|전치사 to가 연결된 두 사람을 목적어로 취하므로 목적격 me가 맞습니다.
+A number of applicants _____ requested a later interview date.|have|has~is~was|a number of + 복수명사는 ‘여러 ~’를 뜻해 복수 동사를 취합니다.
+The number of orders awaiting dispatch _____ increased since Monday.|has|have~are~were|the number of는 ‘~의 수’를 뜻합니다. 단수 주어를 복수형 orders와 혼동하지 말고 has increased를 고릅니다.
+
+@ tense | 시제와 시간 단서 | 과거의 완료 시점, 현재까지의 기간, 미래의 기준 시점을 구분합니다.
+The firm _____ its first overseas branch in 2018.|opened|has opened~opens~will open|in 2018은 일이 발생한 특정 과거 시점이므로 단순과거 opened를 씁니다.
+As of this morning, we _____ three complaints about the new form since it was introduced.|have received|had received~will receive~will have received|since가 과거부터 현재까지의 범위를 나타내므로 현재완료가 맞습니다.
+By the time the replacement parts arrived, the technicians _____ the leak with a temporary seal.|had stopped|have stopped~will stop~stop|부품이 도착한 과거 시점보다 앞선 조치를 나타내므로 과거완료를 씁니다.
+The website _____ automatically once the engineer activates the new settings later today.|will update|updated~had updated~has already updated|미래의 업데이트를 주절 will update로 나타내고, once절은 현재형 activates를 씁니다.
+At this time tomorrow, the audit team _____ records at the second warehouse.|will be reviewing|has been reviewing~had reviewed~was reviewing|at this time tomorrow는 미래의 특정 시점에 진행 중일 일을 나타냅니다.
+When I opened the folder, I found that someone _____ the figures the previous evening.|had revised|has revised~will revise~is revising|폴더를 연 시점 전에 수치가 수정되었으므로 had revised가 맞습니다.
+Under the current schedule, the gym _____ at six every weekday.|opens|had opened~will have opened~was opened|요일마다 반복되는 현재 운영 시간은 단순현재 opens로 표현합니다.
+The project team _____ weekly for the past two months and will continue doing so until June.|has been meeting|will be meeting~had been meeting~would be meeting|과거부터 현재까지 계속된 활동을 현재완료진행형으로 나타냅니다.
+
+@ voice | 능동태·수동태와 조동사 | 주어가 행동을 하는지 받는지 판단합니다. 조동사 뒤는 동사 원형, 수동형이면 be와 과거분사가 이어집니다.
+All expense claims must _____ by a supervisor before payment.|be approved|approve~approved~be approving|claims가 승인을 받는 대상입니다. must be approved가 조동사의 수동형입니다.
+The inventory team _____ each pallet when it arrives.|checks|is checked~has been checked~is checking by|team이 확인을 하는 주체이고 each pallet가 목적어입니다.
+The new employee _____ a desk near the window on her first day.|was assigned|assigned by~was assigning to~assignments|직원이 책상을 배정받았으므로 was assigned가 맞습니다.
+The two workshops may _____ online if the roads are closed.|be held|hold~be holding~held|workshops가 열리는 행사입니다. may be held로 나타냅니다.
+The contractor cannot _____ the equipment without a signed release.|remove|removes~removing~removed|cannot 뒤에는 원형 remove를 쓰고 the equipment를 목적어로 취합니다.
+The samples _____ at a constant temperature until they can be tested.|are kept|keep~have keeping~are keep|samples는 보관되는 대상이며 복수형 are kept가 필요합니다.
+The terms should _____ carefully before any payment is made.|be reviewed|review~reviewed~reviewing|terms는 검토하는 사람이 아닌 검토 대상이므로 should be reviewed를 씁니다.
+The director could _____ the delay simply by checking the delivery schedule earlier.|have avoided|has avoided~had avoiding~avoided|could have + 과거분사는 과거에 할 수 있었던 행동을 나타냅니다.
+
+@ connectors | 전치사·접속사·연결 부사 | 뒤에 명사구가 오는지 절이 오는지 확인한 뒤 대조·원인·조건 관계를 판단합니다.
+The shipment arrived on time _____ the closure of the coastal highway.|despite|although~even though~because|뒤에 명사구 the closure가 오고 뜻은 양보이므로 despite가 맞습니다.
+The seminar will go ahead _____ at least twelve people register.|provided that|during~in spite of~due to|등록 인원이라는 조건을 나타내고 뒤에 완전한 절이 옵니다.
+Please remain in the lobby _____ a member of staff calls your name.|until|during~throughout~within|뒤에 주어와 동사를 갖춘 절이 오며 기다림이 끝나는 시점을 제시합니다.
+The samples were collected in March. _____, they were not analyzed until August.|However|Therefore~Likewise~For example|수집은 일찍 했지만 분석은 늦었다는 대조를 연결합니다.
+Keep the spare key in the lockbox _____ the receptionist is away from the desk.|in case|apart from~in addition to~ahead of|접수 담당자가 자리를 비울 가능성에 대비한다는 뜻으로 in case를 씁니다.
+_____ the temperature has fallen below freezing, the fitting must be checked for leaks.|Since|Despite~Regardless of~Alongside|완전한 절이 뒤따르고, 기온 하강이 점검의 이유입니다.
+The parts arrived three days after dispatch _____ an error in the carrier’s tracking system.|because of|because~while~even if|an error는 명사구입니다. 원인을 이끄는 because of가 맞습니다.
+The front desk is closed on Monday. _____, guests should use the self-service terminal.|Therefore|Nevertheless~On the contrary~For instance|데스크가 닫힌 결과로 대체 방법을 안내하므로 Therefore가 자연스럽습니다.
+
+@ verb-patterns | 부정사·동명사·분사 | 앞 동사의 결합 방식과 분사의 수식 대상, 전치사 뒤의 형태를 확인합니다.
+The renters agreed _____ the hall by ten each evening.|to vacate|vacating~vacated~vacate|agree to do는 ‘~하기로 동의하다’라는 결합입니다.
+The buyer requested an opportunity _____ the prototype before ordering.|to test|testing by~tested~test|opportunity to do는 ‘~할 기회’입니다.
+We are considering _____ a second customer service desk.|adding|to add~added~add|consider는 검토하는 행동을 동명사로 받습니다.
+Staff spent the afternoon _____ the old cabinets.|emptying|to empty~emptied~empty|spend time doing은 시간 동안 한 활동을 동명사로 표현합니다.
+The invoices _____ to the email are for the April orders only.|attached|attaching~attach~to attaching|인보이스가 첨부되는 대상이므로 attached가 과거분사 수식어입니다.
+Visitors interested in _____ the archive should book a weekday appointment.|using|use~to use~used|in은 전치사이므로 뒤에 동명사 using이 옵니다.
+The head chef asked the supplier _____ the missing boxes by noon.|to deliver|delivering~delivered~deliver|ask + 목적어 + to부정사 구조입니다.
+_____ by the client’s response, the team began planning the second phase.|Encouraged|Encouraging~Encourage~To encouraged|the team이 고객의 반응에 고무된 것이므로 수동 의미의 과거분사를 씁니다.
+
+@ clause | 관계절·명사절·병렬 | 절 안에 빠진 요소를 확인하고, 접속사로 연결된 품사와 구의 구조를 나란히 비교합니다.
+The operator _____ fixed the printer left a test page on the tray.|who|whose~which~where|사람 operator를 선행사로 하고 관계절의 주어가 필요하므로 who를 씁니다.
+The handbook explains _____ employees can request computer access.|how|whose~whoever~during|뒤에는 완전한 절이 오며 접근 권한 신청 방법을 설명합니다.
+Only tenants _____ leases expire this summer need to sign the new form.|whose|whom~which~where|leases가 tenants에게 속하므로 소유 관계를 표시하는 whose가 맞습니다.
+The task involves entering the data, verifying the records, and _____ the summary.|publishing|publish~published~to publish|entering, verifying과 병렬을 이루는 동명사입니다.
+The team has not decided _____ to postpone the product launch.|whether|what~that~whose|연기할지 여부를 나타내는 whether to 구조입니다.
+The hotel has converted the room _____ the local club once met into a library.|where|which~whose~whom|the local club once met가 완전한 절이고 장소를 보충하므로 where를 씁니다.
+Applicants must either upload the file _____ deliver it to the office in person.|or|and~nor~but|either A or B가 두 가지 선택을 제시합니다.
+What the committee needs most _____ a dependable record of each payment.|is|are~being~have been|What the committee needs most라는 명사절 전체가 주어이고 단수 보어 a record와 연결됩니다.
+
+@ compare | 비교·한정사·수량 | 비교 범위가 두 대상인지 집단 전체인지 확인하고, 수량 표현은 가산성과 단복수에 맞춥니다.
+The revised plan has _____ steps than the original one.|fewer|less~little~fewest|steps는 가산 복수이고 than이 비교를 표시하므로 fewer를 씁니다.
+There is _____ space in the new storage room than in the old one.|more|many~several~most|space는 불가산이고 than으로 연결된 두 장소를 비교하므로 more입니다.
+Of the two estimates, the local supplier’s is _____.|lower|lowest~lowly~the lowest of all|두 견적의 금액을 비교하므로 비교급 lower가 맞습니다.
+We have received very _____ feedback on the new booking form so far.|little|few~many~several|feedback은 불가산 명사이므로 little과 결합합니다.
+The new battery lasts twice _____ long as the previous one.|as|so~than~more|같은 기준의 배수 비교는 twice as long as로 표현합니다.
+Only _____ applicants met all the requirements, so four people were invited to interview.|a few|a little~much~an amount of|복수 가산명사 applicants에는 a few가 맞으며, 뒤에서 소수 인원이 면접을 봤다고 설명합니다.
+This is the _____ expensive option among the five proposals we reviewed.|least|less~little~lower|다섯 제안 중 비용이 가장 낮다는 뜻이므로 the least expensive입니다.
+There are two designs. One uses wood, and _____ uses recycled aluminum.|the other|others~another three~the others|둘 중 하나를 이미 말했으므로 나머지 하나는 the other입니다.
+
+@ collocation | 업무 어휘와 결합 표현 | 빈칸의 품사뿐 아니라 목적어와 전치사까지 함께 읽고, 상황에 맞는 관용적인 조합을 찾습니다.
+The supervisor will _____ an inspection of the ventilation system on Friday.|conduct|attend~mention~deduct|conduct an inspection은 점검을 실시한다는 표현입니다.
+The new policy will _____ into effect on the first of July.|come|make~carry~put|come into effect는 제도나 규정이 시행되기 시작한다는 고정 표현입니다.
+Staff may _____ a claim for travel expenses through the company portal.|submit|serve~extend~acquire|비용을 돌려받기 위해 신청서를 내므로 submit a claim이 자연스럽습니다.
+The bike shop is currently _____ of stock of the smaller helmets.|out|across~onto~beside|out of stock은 해당 상품이 품절이라는 뜻입니다.
+The rescue drill must take _____ before the new laboratory opens.|place|turn~time~action|주어가 행사나 훈련이고 ‘열리다’라는 뜻이므로 take place를 씁니다.
+The supplier agreed to _____ the delivery fee because the delay was its fault.|waive|levy~charge~raise|공급업체의 잘못 때문에 배송료를 면제하므로 waive가 맞습니다.
+The factory could not _____ the deadline because its main machine was out of service.|meet|reach out~miss~check in|기한을 지키지 못했다는 문장이므로 meet the deadline이 맞습니다.
+Employees should _____ their supervisors of any change in availability.|notify|describe~mention~suggest|notify someone of something은 ‘누구에게 무엇을 알리다’라는 결합입니다.
+
+@ vocabulary | 문맥으로 어휘 의미 고르기 | 같은 품사의 보기라도 행동의 목적과 결과가 다릅니다. 시간, 수치, 문제 상황을 의미의 근거로 삼습니다.
+After comparing three bids, the committee chose the most _____ supplier based on its record of meeting deadlines.|reliable|fragile~spacious~unanimous|기한 준수 실적은 신뢰성을 뒷받침합니다. 나머지 형용사는 이 판단 기준과 맞지 않습니다.
+Only staff with a valid badge are _____ to enter the loading area.|authorized|advertised~assembled~estimated|배지 소지 여부가 출입 권한을 결정하므로 authorized입니다.
+The manufacturer issued a _____ after discovering a fault in the heating element.|recall|deposit~survey~reservation|제품 결함을 발견한 뒤 제품을 회수하는 절차는 recall입니다.
+The total stated on the invoice is _____ because shipping costs have not yet been calculated.|provisional|overdue~deliberate~identical|배송비가 아직 확정되지 않아 총액도 잠정적이라는 뜻입니다.
+The installers placed a barrier around the work site as a safety _____.|precaution|negotiation~transaction~deduction|울타리는 사고를 막기 위한 사전 조치라는 문맥입니다.
+The cafe offers a _____ hot drink to guests whose rooms are not yet ready.|complimentary|compulsory~defective~consecutive|기다리는 투숙객에게 무료로 제공하는 음료이므로 complimentary가 맞습니다.
+The total was _____ between the two invoices because one supplier had included delivery.|different|identical~concurrent~mandatory|한 공급업체만 배송비를 포함해 두 총액이 달라졌습니다.
+Although the shop has closed, customers can still _____ unused gift cards at the neighboring branch.|redeem|issue~withdraw~allocate|상품권을 제시해 그 가치를 사용하는 행동은 redeem입니다.
+
+@ modifiers | 수식어 위치와 지시 표현 | 수식어가 어떤 단어에 걸리는지, 문장 앞 구문의 논리적 주어가 주절과 일치하는지 확인합니다.
+The report applies only to items purchased _____ the company’s online store.|through|between~unless~whichever|구매 경로를 나타내는 전치사 through가 적절합니다.
+The records must remain accessible to _____ who audits the accounts next month.|anyone|any~whatever~anywhere|who audits의 선행사가 될 사람을 뜻하는 대명사 anyone이 맞습니다.
+_____ the shipping label, the clerk placed the parcel on the outbound shelf.|After checking|After checked~Checking by~Having check|라벨을 확인하는 주체는 clerk입니다. After checking으로 순서를 표시합니다.
+The store canceled _____ orders that had not been paid for by the closing date.|those|that~this~either|복수명사 orders 앞에서 특정 주문들을 가리키므로 those가 맞습니다.
+The instructions are _____ clear that most users can set up the device without help.|so|such~too~enough|so + 형용사 + that절은 정도와 결과를 연결합니다.
+The distribution center is located _____ five miles of the airport.|within|during~among~alongside|within five miles of는 공항에서 5마일 이내라는 거리 범위입니다.
+Employees were asked to return the keys _____ to the security desk.|directly|directness~direction~directed|반납 경로를 수식하는 부사 directly가 맞습니다.
+_____ a mistake in the figures, the analyst issued a corrected version.|Having found|Having find~Found by~Being find|수치를 먼저 발견한 사람이 analyst입니다. 완료분사로 앞선 행동을 나타냅니다.
+
+@ mixed | 종합 문장 완성 | 구조로 보기 범위를 좁힌 다음 업무 문맥과 결합 표현으로 마지막 후보를 비교합니다.
+No sooner had the auditorium reopened _____ the next event sold out.|than|when~that~as|no sooner ... than은 한 일이 일어나자 곧 다른 일이 일어났다는 구조입니다.
+Had the order arrived earlier, we _____ it in the morning shipment.|could have included|can include~have included~had included|Had the order arrived는 과거 가정이고 결과절에는 could have included가 옵니다.
+Members are entitled _____ a replacement card at no additional cost.|to|for~with~by|be entitled to + 명사는 ‘~을 받을 권리가 있다’라는 표현입니다.
+The assistant has asked that the revised figures _____ before noon.|be circulated|are circulating~circulates~were circulated|요청을 나타내는 that절에서 동사 원형을 쓰며 figures는 배포되는 대상입니다.
+The notice will be removed once the road _____ to traffic.|reopens|will reopen~had reopened~will have reopened|once가 이끄는 시간절에서는 미래의 일을 현재형으로 나타냅니다.
+The two technicians _____ on site since seven this morning and are still waiting for the replacement part.|have been|will be~had been~would have been|since seven은 과거 기준점부터 현재까지 이어진 상태를 나타냅니다.
+Ms. Park supplied a schedule _____ the exact time of each inspection.|showing|shown~shows~was shown|일정표가 검사 시각을 보여 주므로 현재분사 showing이 schedule을 꾸밉니다.
+The committee approved the proposal, _____ that the extra costs would be covered by a grant.|assuming|assumed~assumption~assumes|위원회가 보조금으로 비용을 충당할 수 있다고 보고 승인했으므로 부가 설명을 잇는 현재분사 assuming이 맞습니다.
+
+@ nuance | 유사 어휘와 조건 표현 | 어휘의 뜻이 비슷해 보여도 권한, 시간 순서, 수치 범위가 달라질 수 있습니다.
+The parking permit is _____ for use only in spaces marked with a green sign.|valid|available~efficient~portable|valid는 허가증이 특정 공간에서 효력을 가진다는 뜻입니다.
+Because the tenant will move out in May, the landlord will _____ the security deposit after inspecting the property.|refund|reimburse~allocate~deduct|보증금 자체를 돌려주는 것이므로 refund the deposit이 적절합니다. reimburse는 보통 쓰인 비용을 상환합니다.
+Please _____ the maintenance records for at least five years after the equipment is removed.|retain|obtain~attain~detain|기존 기록을 기간 동안 보존하는 행동이므로 retain입니다.
+The event coordinator first _____ the meeting room and then confirmed the attendees.|reserved|preserved~conserved~observed|회의실을 미리 확보하는 행위는 reserve입니다.
+The freight company charges $40 for deliveries that _____ 25 kilograms.|exceed|precede~recede~proceed|화물 무게가 25kg을 넘는다는 뜻으로 exceed를 씁니다.
+The committee asked for a debriefing once the pilot program had _____ its course.|run|set~taken~put|run its course는 일이 예정된 흐름을 따라 끝에 이르다는 뜻입니다.
+With all copies sold, the publisher ordered a second _____ of the guide from the same printer.|printing|subscription~shipment~quotation|같은 안내서를 다시 인쇄하는 상황에서 a second printing이 적절합니다.
+The office will pay for repairs _____ the damage is reported within five working days.|as long as|in spite of~as a result of~apart from|완전한 절이 뒤따르며, 닷새 안에 신고하는 것이 비용 지급 조건입니다.

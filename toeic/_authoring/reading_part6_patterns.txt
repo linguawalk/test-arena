@@ -1,0 +1,109 @@
+# @ ID | 제목 | 문서 유형 | 풀이 단서
+# > 첫 줄은 문서 제목, 이후 문단. 문항 및 지문은 번호 순서.
+@ relocation | 장소 변경 | 공지·안내 | 이전 장소와 새 입구 안내를 연결합니다.
+> {org} / Room Change
+> We are moving {event} from {room} to {alt} because the original room is being inspected. The start time will [1] unchanged.
+> [2] In particular, allow time to find the new entrance before taking your seat. Staff from {team} will direct people who are [3] with the building. Please share this notice [4] anyone attending with you.
+? 동사 | remain | remains~remained~remaining | will 뒤에는 remain의 원형이 옵니다.
+? 문장 삽입 | Attendees should check the building map before arriving. | Bring the furniture from the old room with you.~The event took place in the original room yesterday.~Only people with a parking permit may take a seat. | 다음 문장이 특히 새 입구를 찾는 시간을 확보하라고 구체화합니다.
+? 어휘 | unfamiliar | available~punctual~satisfied | 건물에 익숙하지 않은 사람은 안내가 필요합니다.
+? 결합 | with | amid~above~outside | share A with B가 정보를 누구와 공유할지 나타냅니다.
+
+@ waiting | 대기 신청 | 모집·홍보 | 대기 등록과 좌석 보장의 차이를 구분합니다.
+> {org} / Waiting List
+> Places for {event} in {room} have all been [1]. We are keeping a waiting list for people who are still interested. [2]
+> If a place becomes available, you will receive an email from {team}. Reply within one working day to [3] it. After that, the place will be offered to the person [4] you on the list.
+? 수동태 | reserved | reserve~reserving~reservation | 장소나 좌석이 예약된 것이므로 have been reserved입니다.
+? 문장 삽입 | Adding your name to the list does not guarantee a seat. | All applications will be accepted without a limit.~Payment is required before the original event is announced.~Every seat on the list is already paid for. | 등록은 가능하지만 실제 빈자리가 생겼을 때 개별 연락한다는 흐름입니다.
+? 어휘 | accept | replace~donate~inspect | 확보된 자리를 제안받으면 수락해야 합니다.
+? 순서 | after | across~upon~beside | 대기 명단에서 그 사람 다음 순번을 가리킵니다.
+
+@ copy | 배부 자료 검수 | 사내 이메일 | 오류 수정과 최종 배부의 순서를 구분합니다.
+> {team} / Materials for {event}
+> Please check the {item} for {event} before they are [1] to participants. [2] We do not want the old location to appear on any document.
+> Mark any [3] in the shared checklist and leave the printed items in {room}. We will send corrected materials to {alt} [4] the updated labels arrive.
+? 수동태 | distributed | distribute~distribution~distributing | 자료가 배포되는 대상이므로 are distributed를 씁니다.
+? 문장 삽입 | Pay particular attention to the venue printed on each item. | Replace the event date with last year’s date.~Deliver all unreviewed items immediately.~The shared checklist has been permanently removed. | 다음 문장의 old location은 장소 표기에 주의를 기울이라는 지시와 연결됩니다.
+? 어휘 | errors | receipts~discounts~appointments | 검수 과정에서 찾은 오류를 점검표에 기록합니다.
+? 접속사 | after | despite~during~because of | 새 표기가 도착한 다음 수정 자료를 발송합니다.
+
+@ refund | 결제 취소 안내 | 고객 응대 | 처리 시점과 계좌 반영 시점을 구분합니다.
+> {org} / Refund Confirmation
+> We received your request to cancel your registration for {event}. The refund was [1] yesterday to the card used for the booking.
+> It may take up to five working days to appear on your statement. [2] If you still cannot see the payment [3] that period, send the original booking number to {team}. Please do not include your full card number in the [4].
+? 과거분사 | issued | issue~issuing~issuance | 환불 처리가 이루어진 일이므로 was issued입니다.
+? 문장 삽입 | Your card provider determines when the credit becomes visible. | All cancellations require a new credit card.~The refund will be paid in cash at the venue.~Your original booking was never canceled. | 앞 문장의 명세서 반영 지연을 카드사의 처리 시점으로 설명합니다.
+? 시점 | after | during~among~beneath | 5영업일을 기다린 뒤에도 보이지 않을 경우를 말합니다.
+? 어휘 | message | entrance~warehouse~receipt | 예약 번호를 전달하는 메시지에 카드번호를 쓰지 말라는 지시입니다.
+
+@ checkin | 참가자 접수 | 공지·안내 | 본인 확인과 등록 문제를 처리하는 경로를 나눕니다.
+> {org} / Check-in Instructions
+> To enter {event}, show your confirmation at the desk outside {room}. You may use either a digital copy [1] a printed one. The desk opens half an hour before the event.
+> [2] If you are unable to find your confirmation, our staff can usually [3] your name in the registration list. Visitors who have not booked should wait [4] the entrance until we know whether any seats remain.
+? 병렬 | or | and~nor~but | either A or B가 두 가지 허용 방식 중 하나를 표시합니다.
+? 문장 삽입 | Have the message ready before reaching the front of the line. | The desk will close before any attendees arrive.~Each guest must pay twice for the same ticket.~Check-in is no longer available for registered guests. | 앞서 제시한 확인 메시지를 줄에 서기 전에 준비하라는 지시입니다.
+? 결합 | locate | deliver~replace~cancel | 등록자 목록에서 이름을 찾는 일은 locate입니다.
+? 장소 | near | whenever~although~once | 입구 근처에서 기다리는 장소를 나타냅니다.
+
+@ interval | 정기 안전 점검 | 사내 이메일 | 점검 전 보관 조치와 점검 후 안내를 연결합니다.
+> {team} / Pre-event Inspection
+> The safety check for {event} will begin at 9 a.m. in {room}. Staff should move the {item} to {alt} beforehand so the exits are [1].
+> [2] The inspector needs to test the door mechanism without anyone passing through. Once the inspection has [3], the team will tell you whether the room can reopen. Please wait outside [4] that message arrives.
+? 보어 | clear | clearly~clearing~clearance | 출구에 방해물이 없는 상태이므로 형용사 clear입니다.
+? 문장 삽입 | Do not enter the room while the check is in progress. | Move the items back before the inspector arrives.~The exit doors do not need to be tested.~The room is now open to everyone. | 다음 문장이 통행 없이 문을 시험해야 한다는 출입 금지의 이유를 뒷받침합니다.
+? 완료 | ended | end~ending~ends | has 뒤에 과거분사 ended를 써 점검 완료를 나타냅니다.
+? 접속사 | until | because~although~whenever | 재개 안내가 오기까지 밖에서 기다립니다.
+
+@ access-needs | 특별 지원 요청 | 고객 응대 | 사전 요청과 당일 확인 절차를 구분합니다.
+> {org} / Arrangements for Your Visit
+> Thank you for asking about access to {event}. The route from the main entrance to {room} is step-free. A staff member will be available to [1] you if needed.
+> [2] We ask for advance notice so that we can reserve the space. On the day, simply check in with {team} [3] you enter the building. Please tell us if any of your requirements have [4].
+? 어휘 | assist | acquire~collect~exclude | staff가 방문객을 돕는 상황이므로 assist입니다.
+? 문장 삽입 | Let us know before the event if you need a reserved seating area. | All seating must be booked after the event finishes.~The main entrance is closed for the entire day.~The staff are unable to arrange any space in advance. | 다음 문장의 advance notice와 reserve the space에 연결되는 좌석 신청 안내입니다.
+? 접속사 | when | despite~during~because of | 건물에 들어올 때 담당 팀에 확인하라는 시간의 절입니다.
+? 완료 | changed | changes~changing~change | 요구 사항의 변화 여부는 have changed로 나타냅니다.
+
+@ collection | 주문 물품 수령 | 공지·안내 | 수령대 위치, 보관 기한, 대리 수령 절차를 읽습니다.
+> {org} / Materials Collection
+> The {item} for {event} are ready for collection. Go to {alt} and show your order confirmation at the desk. Our staff will [1] it against the collection list.
+> Someone else may collect the order on your behalf. [2] They will also need to show their own photo identification. Any items that remain [3] after Friday will be returned to storage. For a later pickup, contact {team} [4] Friday.
+? 어휘 | check | renew~allocate~reserve | 확인서를 수령 목록과 대조하는 상황으로 check A against B를 씁니다.
+? 문장 삽입 | Send them a copy of the confirmation before they visit. | They should leave without speaking to staff.~They do not need the order details for any reason.~Send your personal identity card by ordinary mail. | 대리인에게 주문 확인서를 사전에 공유하고, 대리인 본인의 신분증도 요구합니다.
+? 보어 | uncollected | collecting~collection~collect | remain 다음에 아직 수령되지 않은 상태를 나타냅니다.
+? 기한 | by | along~throughout~among | 수령을 미루려면 보관 기한인 금요일까지 연락합니다.
+
+@ reminder | 참가 전 준비 알림 | 사내 이메일 | 선택 준비물과 필수 서류를 분리합니다.
+> {team} / Reminder for {event}
+> Please review the schedule before you arrive in {room}. Staff will [1] a printed copy of the schedule at the entrance, so you do not need to print one yourself.
+> [2] This is the only document we need to verify your registration. The doors will close five minutes before the first activity [3]. If you are running late, wait [4] {alt} for a member of staff.
+? 동사 | provide | provided~providing~provision | will 뒤에는 동사 원형 provide가 맞습니다.
+? 문장 삽입 | Bring the registration confirmation from your email. | Print a new copy of the schedule for each visitor.~The session has been canceled permanently.~Leave every registration document at home. | This가 등록을 확인하는 데 쓸 이메일 확인서를 가리킵니다.
+? 주어와 동사 | starts | start~starting~had started | 단수 activity의 시작 시점을 현재형 starts로 표시합니다.
+? 전치사 | in | once~unless~among | 대기할 장소 {alt}를 이끄는 전치사입니다.
+
+@ feedback | 참가 후기 요청 | 모집·홍보 | 설문 목적과 응답 범위를 구분합니다.
+> {org} / Tell Us About Your Visit
+> Thank you for attending {event}. We are gathering feedback to improve the program. The survey takes about four minutes and can be completed [1] any device with internet access.
+> [2] We will use the ratings and comments to identify areas for improvement. If you wish to receive a response to a specific question, contact {team} directly [3] using the survey. The response window will [4] on Friday.
+? 전치사 | on | beneath~throughout~unless | on any device로 응답에 사용할 기기를 나타냅니다.
+? 문장 삽입 | The form does not ask you to provide your name. | Every respondent must display their name publicly.~Use the form only to buy a ticket.~The program will be reviewed without any feedback. | 익명 의견을 프로그램 개선에 활용하며 개별 답변 요청은 별도 연락하라고 안내합니다.
+? 대체 표현 | instead of | regardless of~in addition to~because of | 개별 답변을 받으려면 설문 대신 담당 팀에 연락하라는 안내입니다.
+? 동사 | close | closing~closure~closed | will 뒤에 동사 원형 close를 써 설문 마감을 나타냅니다.
+
+@ split-dates | 일정 분리 안내 | 공지·안내 | 기존 예약이 유효한 대상과 변경 신청 대상을 분리합니다.
+> {org} / Two Sessions
+> We have divided {event} into two sessions because registration exceeded the capacity of {room}. Anyone whose booking email lists the morning time should keep [1] original reservation.
+> [2] If the afternoon time is unsuitable, let {team} know as soon as possible. A place in the morning group can be [3] only if another participant cancels. Please do not arrive early [4] you have received written confirmation of a change.
+? 대명사 | their | theirs~them~they | original reservation 앞에는 소유 한정사 their가 필요합니다.
+? 문장 삽입 | All other registrants will receive an afternoon time by email. | The morning session will be replaced by a postal survey.~The original confirmation cannot list an arrival time.~All registrants must attend both sessions. | 다음 문장이 오후 시간 배정이 맞지 않을 때의 절차를 설명합니다.
+? 수동태 | offered | offer~offering~offers | 자리는 제안받는 것이므로 can be offered입니다.
+? 접속사 | unless | although~because~whenever | 서면 확인을 받은 경우에만 일찍 오도록 조건을 제한합니다.
+
+@ borrowed-items | 대여품 반납 | 고객 응대 | 반납 확인과 누락품 처리 방법을 연결합니다.
+> {org} / Returning Borrowed Items
+> Thank you for returning the items that were loaned to you for {event}. Our team counted the contents after your visit and found that the return was [1].
+> [2] Please check whether it is still among your belongings. If you find it, bring it to {alt} when the desk is open. Otherwise, contact {team} so we can discuss a [3]. Keep the receipt we gave you [4] the return is resolved.
+? 형용사 | incomplete | identical~available~routine | 다음 문장에서 누락된 한 품목을 찾아 달라고 하므로 반납이 불완전했습니다.
+? 문장 삽입 | One item on the original list is missing. | Every item listed has been returned.~The loan receipt was never issued to you.~You have already purchased all of the items. | 다음 문장의 it은 원래 목록에서 빠진 한 품목입니다.
+? 어휘 | replacement | registration~departure~discount | 누락품이 발견되지 않으면 대체품을 협의합니다.
+? 접속사 | until | although~because~when | 반납 처리가 해결될 때까지 영수증을 보관합니다.

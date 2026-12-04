@@ -1,0 +1,25 @@
+# 한국어 분야 | 단체 | 행사 | 기본 장소 | 대체 장소 | 물품 | 담당팀
+교육 연수 | Northbridge College | the teaching workshop | Elm Hall | Cedar Room | training folders | Training
+도서관 | West Quay Library | the local history talk | Reading Room | Map Room | guide booklets | Library Services
+기업 기술 | Arcfield Systems | the product demonstration | Studio A | Studio B | display stands | Technical Support
+공예 | Linden Makers | the craft workshop | Foundry Hall | Mill Room | sample kits | Events
+박물관 | Harbor Museum | the curator’s talk | East Gallery | Lecture Room | visitor guides | Visitor Services
+유통 | Summit Supplies | the supplier briefing | Maple Room | Oak Room | name badges | Purchasing
+디자인 | Studio Finch | the design showcase | Preview Hall | Corner Studio | display boards | Design
+문화 행사 | Brookside Arts | the festival briefing | Court Hall | Green Room | printed programs | Coordination
+교통 | Greenline Transit | the passenger forum | Station Hall | Platform Room | survey cards | Operations
+지역 복지 | Grove Community Center | the volunteer induction | Garden Room | Workshop Annex | welcome packs | Volunteer Services
+환경 | Riverwatch Association | the water quality seminar | Fen Hall | Reed Room | sampling guides | Research
+건축 | Stonegate Design | the planning presentation | North Studio | South Studio | drawing sets | Project Office
+출판 | Papertrail Press | the book launch | Archive Room | Reading Hall | catalog copies | Publicity
+여행 | Clearpath Travel | the itinerary briefing | Departure Hall | Summit Room | itinerary sheets | Reservations
+식음료 | Blue Apron Cooperative | the tasting session | Small Kitchen | Tasting Room | recipe cards | Front Desk
+전시 | Crown Exhibition Center | the exhibitor briefing | Crown Hall | West Annex | exhibitor badges | Exhibitor Services
+물류 | Dockside Freight | the routing workshop | Terminal Room | Dispatch Hall | route manuals | Dispatch
+스포츠 | Lakeside Club | the coaching clinic | Field House | Gym Hall | equipment tags | Coaching
+재무 | Meridian Accounts | the budgeting seminar | Finance Room | Conference Annex | workbook copies | Finance
+소매 | Orchard Retail | the seasonal preview | Showroom | Meeting Suite | product sheets | Sales
+공공 행정 | Hill District Office | the civic services forum | Council Chamber | Records Room | information packs | Administration
+운영 관리 | Cornerstone Facilities | the maintenance briefing | Operations Hall | Service Room | inspection cards | Facilities
+도시 농업 | Corner Plot Collective | the gardening demonstration | Seed Room | Glasshouse | seed packets | Program Office
+음악 | Lantern Music Society | the rehearsal workshop | Recital Hall | Practice Studio | score folders | Production

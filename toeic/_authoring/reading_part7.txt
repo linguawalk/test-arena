@@ -1,0 +1,284 @@
+# @ ID | 제목 | 학습 포인트
+# > 문서 제목, : 문단, ? 발문 | 정답 | 오답 3개 (~) | 해설
+@ hall | 도서관 행사실 이용 | 서로 다른 시간 제한을 구분합니다.
+> Library Event Room / Booking Terms
+: Local nonprofit groups may reserve the second-floor event room for up to two hours at no charge. Commercial organizations pay $40 per hour. The room seats 30 people and closes at 7 p.m.
+: A reservation includes use of chairs and tables. To use the projector, email the library at least two working days before the event. Groups must leave the room tidy and return the key at the ground-floor desk before closing.
+? Who may use the room for two hours at no charge? | A local nonprofit group | A commercial training company~An individual selling equipment~A touring theater company operating for profit | 첫 문장의 Local nonprofit groups와 at no charge가 무료 대상을 직접 제시합니다.
+? What must a group do to use the projector? | Send an email in advance | Pay $40 for the equipment~Collect it from the return desk~Reserve the room for more than two hours | 프로젝터는 행사 최소 2영업일 전 이메일을 보내야 합니다.
+? Where should the key be returned? | At the ground-floor desk | In the event room~At the library’s side entrance~On the second floor | 마지막 문장의 return the key at the ground-floor desk가 근거입니다.
+
+@ courier-letter | 배송 기사 채용 공고 | 자격 요건과 회사가 제공하는 조건을 나눠 읽습니다.
+> Job Posting / Evening Bicycle Courier
+: Westside Parcel seeks a courier for weekday shifts from 4 to 9 p.m. Applicants must be available at least three evenings per week and must know the downtown street network. Experience is welcome but not required.
+: The company supplies a bicycle, a helmet, and a phone. Each new courier completes a paid orientation shift. Send a short email explaining your availability by September 14. We will contact selected applicants the following week.
+? What is required of applicants? | Familiarity with downtown streets | Ownership of a bicycle~Prior courier experience~Availability every weekday evening | must know가 필수 조건이고 경험은 not required입니다.
+? Which item does the company provide? | A phone | A rail pass~A laptop~A set of maps | 두 번째 문단에 bicycle, helmet, phone이 명시되어 있습니다.
+? When will selected applicants be contacted? | The week after the application deadline | The day a message is sent~At the end of September~After their orientation shift | the following week는 9월 14일 마감 직후의 주를 가리킵니다.
+
+@ roof | 악천후 행사 일정 | 확정된 변경과 조건부 변경을 구별합니다.
+> Outdoor Film Series / Weather Update
+: Tonight’s screening will take place in City Hall because rain is expected. Doors will open at 6:30 p.m., and the film will begin at 7 p.m. Tickets originally issued for Lawn Section B will be accepted at the hall entrance.
+: Seating in the hall is unassigned. Visitors who cannot attend indoors may request a refund by noon tomorrow. The remaining films are still scheduled for the park, subject to weather conditions.
+? Why is tonight’s screening being moved? | Rain is expected | The park is under construction~The film has been replaced~The original tickets have expired | because rain is expected가 장소 변경의 이유입니다.
+? What is indicated about seating in City Hall? | Seats are not assigned. | Some rows are reserved for Section B.~Seats must be selected online.~Visitors may enter only after 7 p.m. | Seating in the hall is unassigned는 정해진 좌석이 없다는 뜻입니다.
+? What must a visitor do to obtain a refund? | Submit the request by noon tomorrow | Return a paper ticket before 6:30 p.m.~Attend a film in the park next week~Show that the ticket is for a different film | 마지막 문단이 환불 대상과 신청 기한을 제시합니다.
+
+@ train | 철도 임시 시간표 | 범위가 특정 요일과 구간에 한정되는지 확인합니다.
+> Saturday Rail Bulletin
+: Track repairs mean that trains will not run between Cedar and Bay Street before 11 a.m. this Saturday. Shuttle buses will leave Cedar every 20 minutes from 7 a.m. and stop at Bay Street. Rail tickets will be accepted on these buses.
+: Trains between Bay Street and Airport East will operate normally. Travelers going to the airport from Cedar should allow an additional 35 minutes. The Sunday schedule is unchanged.
+? What replaces early trains between Cedar and Bay Street? | Shuttle buses | Express taxis~An additional train~Ferry service | 첫 문단에 해당 구간의 대체 교통수단이 명시됩니다.
+? What is advised for airport travelers starting at Cedar? | Plan for extra travel time | Purchase a separate bus ticket~Change trains at a station beyond Airport East~Travel on Sunday instead | allow an additional 35 minutes가 시간 여유를 두라는 안내입니다.
+? Which service will operate normally on Saturday morning? | Trains from Bay Street to Airport East | Trains from Cedar to Bay Street~Trains starting at Cedar before 7 a.m.~Express buses to Airport East | 두 번째 문단의 will operate normally가 정답 구간을 특정합니다.
+
+@ catalog | 보관 용기 상품 안내 | 가격·호환 정보에 붙은 조건을 읽습니다.
+> Product Listing / ClearStack Storage Boxes
+: ClearStack 12-liter boxes come in packs of four. Each pack includes four matching lids. The boxes are designed for dry storage and should not be used to hold liquids.
+: Orders of three packs or more include free delivery within the city. Replacement lids are sold separately. The new lids fit all 12-liter ClearStack boxes made from 2022 onward, but do not fit the 8-liter model.
+? What is discouraged? | Using a box to store liquids | Buying additional lids~Ordering more than three packs~Stacking empty boxes | should not be used to hold liquids가 제한 사항입니다.
+? How can a city customer qualify for free delivery? | Order at least three packs | Buy only replacement lids~Choose the 8-liter model~Pay a delivery subscription | three packs or more와 within the city가 함께 적용됩니다.
+? Which boxes can use the replacement lids? | A 12-liter model made in 2023 | An 8-liter model made in 2024~A 12-liter model made in 2021~An 8-liter model made in 2022 | 크기는 12리터, 제조 시기는 2022년 이후라는 두 요건이 있습니다.
+
+@ message | 사내 채팅으로 인쇄 조율 | 요청, 작업 상태, 최종 합의를 발화자별로 구분합니다.
+> Team Chat / Training Handouts
+: 09:04 Mina: Have we printed the safety handouts for tomorrow?
+: 09:06 Joel: The printer finished only 18 copies before it jammed. We need 24.
+: 09:08 Mina: I can print the remaining copies upstairs. Please send the updated file, including the revised exit map.
+: 09:10 Joel: Just sent it. The first batch already includes the new map, so we can use those 18 copies.
+: 09:12 Mina: Great. I’ll bring the rest to the meeting room before lunch.
+? What caused the shortage of copies? | A printer jam | A missing file~A shortage of paper~A last-minute increase in attendance | Joel의 before it jammed가 문제 원인입니다.
+? How many more copies will Mina print? | Six | Eighteen~Twenty-four~Forty-two | 총 24부에서 기존 18부를 빼면 6부입니다.
+? What does Joel indicate about the first batch? | It contains the updated map. | It must be printed again.~It was printed upstairs.~It will be ready after lunch. | Joel의 already includes the new map에 따르면 기존 인쇄본도 유효합니다.
+
+@ article | 수리 교실 소개 | 목적을 먼저 파악한 뒤 문장 삽입의 연결 단서를 찾습니다.
+> City Newsletter / Repair Mondays
+: A neighborhood workshop now opens every Monday evening to help residents repair small household items. [1] Visitors bring one item, and a volunteer explains how to assess the problem. [2] If a spare part is needed, the volunteer notes its size and suggests where to buy it. [3] Residents can bring that part to a later session and finish the repair. [4]
+: The workshop is funded by the city’s waste reduction program. There is no charge for advice, but residents pay for any replacement parts themselves.
+? What is the main purpose of the article? | To introduce a community repair service | To announce a hardware shop sale~To recruit electricians for a private company~To explain a new collection fee | 첫 문단은 서비스를 소개하고 두 번째는 운영 목적과 비용을 알립니다.
+? Who pays for replacement parts? | The residents receiving help | The city newsletter staff~The workshop volunteers~A nearby supplier | residents pay for any replacement parts themselves에 명시됩니다.
+? Where does the sentence “That way, they can avoid ordering the wrong component.” best fit? | [3] | [1]~[2]~[4] | 부품 크기와 구입 장소를 적어 주는 바로 다음에 That way가 그 행동의 효과를 설명합니다.
+
+@ invoice | 청구서 발송 오류 | 문장 속 관용적 의미와 필요한 조치를 판단합니다.
+> Email / Invoice 7408
+: Dear H. Park, please disregard the copy of invoice 7408 sent at 9:12 this morning. The shipping fee appeared twice, bringing the total to $246 instead of $228. A corrected copy is attached.
+: If your accounts team has already scheduled payment, let us know before Friday. We can apply the extra amount to next month’s order or return it by bank transfer. No action is needed if the payment has not yet been scheduled.
+? What caused the invoice error? | The shipping fee was duplicated. | The wrong products were listed.~A payment was entered twice.~A discount was granted too late. | shipping fee appeared twice가 오청구의 이유입니다.
+? In the email, “disregard” is closest in meaning to | ignore | revise~forward~confirm | 오전에 발송한 사본은 무시하고 정정본을 사용하라는 문맥입니다.
+? What should the recipient do if payment is already scheduled? | Contact the sender before Friday | Submit a second payment~Return the products~Replace the order immediately | 이미 지급 일정이 잡혔다면 let us know before Friday가 적용됩니다.
+
+@ review | 체육관 이용 후기와 운영 방식 | 글쓴이의 경험과 실제 운영 안내를 구별합니다.
+> Online Review / Harbor Sports Center
+: I joined Harbor Sports Center to use the indoor pool before work. The staff were helpful, but on my first visit I arrived at 6:15 a.m. and found the pool closed. It opens at 7 on weekdays, even though gym equipment is available from 6.
+: I returned on Saturday. Lane swimming was available at 8, but I had to reserve a slot on the center’s website. The session was quiet and started on time. I will keep my membership, though I plan to swim on weekends.
+? Why could the reviewer not swim on the first visit? | The pool had not opened yet. | A trainer canceled the session.~All weekday lanes were booked.~The reviewer forgot a membership card. | 평일 수영장 운영은 7시부터이며 글쓴이는 6시 15분 도착했습니다.
+? What did the reviewer have to do before swimming on Saturday? | Make an online reservation | Show a medical form~Borrow equipment from a trainer~Pay an additional membership fee | reserve a slot on the center’s website가 근거입니다.
+? What does the reviewer intend to do? | Continue membership and swim on weekends | End membership after the current month~Use only the weekday gym~Ask the center to extend weekday hours | 마지막 문장이 회원권 유지와 주말 수영 계획을 함께 제시합니다.
+
+@ key | 회의실 키 대출 | 공지에서 한 문장으로 목적과 절차를 읽습니다.
+> Community Center / Room Keys
+: Starting on May 1, room keys will be held at the reception desk rather than in the wall-mounted boxes. The person named on the reservation must show identification when collecting the key. Keys must be returned within 15 minutes after the reservation ends.
+? What has changed? | The location where keys are kept | The maximum number of reservations~The center’s opening hours~The cost of reserving a room | rather than 앞뒤로 보관 장소 두 곳을 대비합니다.
+? Who must show identification? | The person named on the reservation | Every visitor entering the room~The reception employee~All members of the booking group | The person named on the reservation이 대상입니다.
+
+@ gallery | 전시장 봉사 교육 | 대명사와 일정 조건을 함께 봅니다.
+> Volunteer Training Notice
+: New volunteers must attend either the Tuesday evening session or the Friday morning session. Both cover admission procedures and visitor assistance. A separate training session on the ticketing tablet is offered next month. It is required only for volunteers who will staff the front desk.
+: To switch sessions, email the coordinator before 4 p.m. on the day preceding the session you originally chose.
+? What does “It” refer to? | Training on the ticketing tablet | Tuesday evening training~Visitor assistance~The admission procedure | It 앞 문장의 명사구 A separate training session on the ticketing tablet이 지시 대상입니다.
+? What do the Tuesday and Friday sessions have in common? | They cover the same topics. | They are both in the morning.~They are both restricted to front-desk volunteers.~They both take place next month. | Both cover admission procedures and visitor assistance에 명시되어 있습니다.
+? When must a volunteer who chose Friday request a switch? | Before 4 p.m. on Thursday | Before 4 p.m. on Friday~On Tuesday evening~Any time the following month | day preceding Friday는 목요일입니다.
+
+@ grant | 자전거 통근 보조금 | 한도, 예외, 증빙을 구별합니다.
+> Employee Benefits / Bicycle Commuting
+: Staff may claim up to $120 a year for repairs to a bicycle used to commute to work. Submit itemized receipts in the benefits portal. Bicycle purchases and accessories such as lights or locks are excluded from this program.
+: Claims are reviewed monthly. If several employees submit receipts from a group repair service, each receipt must state the individual employee’s name and share of the cost.
+? Which expense qualifies for the program? | Repairing the brakes on a commuter bicycle | Buying a new bicycle~Buying a bicycle lock~Installing new lights purchased as accessories | 수리비만 대상이고 구매비와 부속품은 제외됩니다.
+? What must a group-service receipt indicate? | Each employee’s share of the cost | The total price of each bicycle~The address of the benefits office~How often the employee cycles to work | 마지막 문장의 share of the cost가 근거입니다.
+? How often are claims reviewed? | Once a month | Once a week~Every two weeks~Once a year | reviewed monthly는 월 1회라는 뜻입니다. 연간 수치는 지원 한도에 관한 내용입니다.
+
+@ menu | 계절 메뉴 개편 | 선택지의 범위가 일부인지 전체인지 확인합니다.
+> Cafe Newsletter / Winter Menu
+: Starting December 1, the cafe will serve two soups each day. One will always be vegetarian. The chef will post that day’s flavors on the board at the counter by 11 a.m. Soup can be purchased on its own or with a half sandwich.
+: The salad bar will close for the winter. Three prepared salads will remain available in the display case. Guests who need ingredient information should ask a member of staff rather than rely on the menu photographs.
+? What is guaranteed about the soups? | At least one soup is vegetarian. | Both soups come with a sandwich.~The flavors are fixed all winter.~There is only one soup on weekends. | One will always be vegetarian가 보장되는 사항입니다.
+? What will happen to the salad bar? | It will close for the winter. | It will stay open until 11 a.m.~It will move to a different floor.~It will offer three soups each day. | 샐러드 바의 운영은 중단되고 케이스의 준비된 샐러드는 판매됩니다.
+? How should guests obtain ingredient information? | Ask a staff member | Read the menu photographs~Check the daily soup board only~Wait for the next edition of the newsletter | ask a member of staff가 안내된 방법입니다.
+
+@ invoice-seminar | 박물관 관람권 변경 | 적용 제외 조건을 명시적으로 확인합니다.
+> Museum Bulletin / Flexible Admission
+: From April 15, regular admission tickets may be moved to another available date once at no charge. Requests must be received at least 24 hours before the entry time. Tickets bought for special exhibitions may not be moved because those sessions have limited capacity.
+: To request a change, send the ticket number and two preferred dates to the admissions office. A new ticket will be issued after the office confirms availability.
+? Who cannot use flexible admission? | A visitor with a special-exhibition ticket | A visitor who bought a regular ticket~A visitor requesting a first change two days in advance~A visitor who lists two preferred dates | 특별전 관람권은 may not be moved로 명시됩니다.
+? What must accompany a change request? | A ticket number and two preferred dates | A photograph and proof of payment~A signed letter from the event organizer~A list of museum rooms to visit | 마지막 문단에 필요한 정보 두 가지가 함께 제시됩니다.
+? When will the new ticket be issued? | After the office checks availability | As soon as the visitor sends a request~At the beginning of the original session~Before the original ticket is purchased | 새 날짜의 가용성을 확인한 뒤 발급합니다.
+
+@ lamp | 전시 조명 주문과 변경 | 견적과 이메일의 제품 코드·배송비를 연결합니다.
+> Quotation / Brightline Supplies
+: Item L2: clip-on display lamp, $18 each, minimum order 6. Item L6: freestanding display lamp, $25 each, minimum order 4. Standard delivery is $12. Express delivery is $24. Add $5 per order for evening delivery after 6 p.m.
+> Buyer Email / Order Update
+: We originally planned to buy six L2 lamps, but the display shelves are too thick for their clips. Please send four L6 lamps instead. We can accept standard delivery as long as it takes place after 6 p.m. I will be at the venue, not our main office, so use the venue address on the order form.
+? Why did the buyer change the lamp model? | The clips would not fit the display shelves. | The original lamps were too expensive.~The supplier no longer sells L2 lamps.~The new model requires no electrical outlet. | 이메일의 shelves are too thick for their clips가 직접적인 변경 이유입니다.
+? How much will the order cost before tax? | $117 | $112~$124~$129 | L6 4개 100달러에 일반 배송 12달러와 야간 배송 5달러를 더합니다.
+? Where should the lamps be delivered? | To the event venue | To the customer’s main office~To the supplier’s showroom~To a temporary warehouse | 이메일에서 main office가 아니라 order form의 venue 주소를 요구합니다.
+? What is indicated about the updated quantity? | It meets the minimum for the new model. | It is below the minimum for L6.~It is the same quantity as the original plan.~It qualifies for free express delivery. | 견적상 L6 최소 4개이고 구매자는 4개를 요청합니다.
+? Which service does the buyer request? | Standard evening delivery | Express morning delivery~Standard daytime delivery~In-person collection | accept standard delivery와 after 6 p.m.을 함께 읽습니다.
+
+@ tickets | 음악제 시간표와 참가 확인 | 이전 선택, 대체 제안, 최종 선택을 구별합니다.
+> Workshop Schedule / Arts Weekend
+: Saturday 10:00 / Hall A / Sound Editing. Saturday 13:00 / Hall B / Poster Design. Sunday 10:00 / Hall A / Stage Lighting. Sunday 13:00 / Hall C / Sound Editing, repeated session.
+: All sessions last 90 minutes. Participants must collect a name badge at the information desk 15 minutes before their workshop.
+> Email / Registration R-306
+: Dear Mr. Neal, the Saturday Sound Editing session you selected has reached capacity. We have reserved a place for you in the repeated session. Please reply by Friday to accept it. You mentioned that you will arrive by train at noon on Sunday, so this is the only Sound Editing session you can attend.
+? Which session did Mr. Neal initially select? | Saturday Sound Editing | Saturday Poster Design~Sunday Stage Lighting~Sunday Sound Editing | 이메일의 The Saturday Sound Editing session you selected가 기존 신청입니다.
+? Where is his replacement session held? | Hall C | Hall A~Hall B~The information desk | 이메일의 repeated session을 시간표의 Sunday 13:00와 연결합니다.
+? What should Mr. Neal do by Friday? | Confirm that he accepts the replacement | Collect his name badge~Send evidence of his train booking~Arrive at Hall C | reply by Friday to accept it가 행동과 기한입니다.
+? When should he collect his badge for the replacement? | By 12:45 p.m. on Sunday | At 10 a.m. on Saturday~At 12:15 p.m. on Sunday~After 1 p.m. on Sunday | 13시 시작이며 시작 15분 전에 배지를 받아야 합니다.
+? How long is the replacement session? | 90 minutes | 15 minutes~45 minutes~120 minutes | All sessions last 90 minutes가 반복 세션에도 적용됩니다.
+
+@ hotel | 객실 시세표와 단체 문의 | 날짜별 비용과 단체 요건을 계산합니다.
+> Rate Sheet / Park Lane Hotel
+: Standard room: $92 on Sunday through Thursday, $118 on Friday and Saturday. Breakfast is $12 per guest. For groups booking five or more rooms for the same night, breakfast is included at no extra cost. The hotel does not offer free parking.
+> Message / Cycling Club Trip
+: We need five standard rooms for one Saturday in June. Six members will stay overnight and want breakfast the next morning. We will arrive by train. Please send a single invoice to our club secretary rather than separate bills to the guests.
+? How much are the five rooms and breakfast before tax? | $590 | $460~$650~$662 | 토요일 객실 5개는 118×5=590달러입니다. 객실 5개로 단체 조식이 포함됩니다.
+? How will the group arrive? | By train | By bus~By car~By bicycle | 클럽 이름은 Cycling Club이지만 이메일은 by train이라고 밝힙니다.
+? Why is breakfast included? | The group is booking five rooms for one night. | All weekend reservations include it.~The group is arriving by train.~Six breakfasts exceed the purchase threshold. | 객실 수와 같은 숙박일이라는 조건을 충족합니다.
+? Who should receive the invoice? | The club secretary | The six individual guests~The hotel’s parking operator~The railway company | single invoice to our club secretary라고 요청했습니다.
+? What is NOT included under the stated terms? | Free parking | A standard room rate~Breakfast for the qualifying group~A weekend room option | 요금표에서 무료 주차를 제공하지 않는다고 명시합니다.
+
+@ parcel | 주문 기록과 배송 상담 | 변경 가능한 조치와 주소 제한을 구분합니다.
+> Order Confirmation / Oakleaf Printing
+: Order P-416. Four boxes of postcards. Delivery: 8 Crane Street, Tuesday. A signature is required. Customers may request collection from the depot after the first unsuccessful delivery attempt. A change of address is not possible after dispatch.
+> Customer Service Chat
+: 10:06 Imran: The order has shipped, but nobody will be at Crane Street on Tuesday. Can you send it to the temporary office at 20 Mill Lane?
+: 10:09 Agent: I can’t change the address now. Once the courier has made an attempt, use the link in the tracking message to select depot collection. Please bring photo ID and the order number.
+: 10:11 Imran: Understood. I’ll collect it on Wednesday if the parcel is ready.
+? Why can the delivery address no longer be changed? | The order has been dispatched. | Imran has not paid for the order.~The temporary office is outside the city.~The courier has already returned all the postcards. | 주문 조건과 Imran의 has shipped를 교차 확인합니다.
+? When can Imran first request depot collection? | After the first failed delivery attempt | Before the order is dispatched~On Wednesday regardless of delivery status~As soon as the order number is issued | 두 문서 모두 첫 방문 시도가 실패한 이후라고 밝힙니다.
+? What should Imran bring to the depot? | Photo ID and the order number | A printed copy of the postcard design~A second delivery fee~The temporary office’s rental agreement | 상담원이 반드시 가져올 두 가지를 명시합니다.
+? What is the original delivery address? | 8 Crane Street | 20 Mill Lane~The depot~An address not shown in the order confirmation | 주문 확인서의 주소입니다. Mill Lane은 변경 요청 주소입니다.
+? What condition does Imran put on Wednesday collection? | The parcel must be ready. | A manager must sign for him.~A replacement order must be prepared.~The printing must be canceled on Tuesday. | if the parcel is ready가 조건입니다.
+
+@ magazine | 구독 광고와 갱신 요청 | 기존 상품과 새 배송 옵션을 구별합니다.
+> Subscription Plans / Trail Notes
+: Digital access: $30 per year. Print and digital: $54 per year. The print plan includes six issues delivered by mail. Overseas print customers pay an extra $18 yearly for postage. Renewal requests must arrive five days before the current subscription ends.
+> Renewal Email
+: My digital subscription ends on July 20. I have moved overseas and would like to switch to the print and digital plan. I am willing to pay the overseas postage fee. Please send the first issue to the new address in my account rather than to my previous address.
+? Which plan does the sender currently have? | Digital access only | Print and digital~Overseas print only~A free trial that includes six printed issues | My digital subscription ends가 현재 상품을 밝힙니다.
+? How much will the sender pay for the requested plan? | $72 per year | $54 per year~$48 per year~$84 per year | 인쇄·디지털 54달러에 해외 배송비 18달러를 더합니다.
+? By what date must the renewal request arrive? | July 15 | July 18~July 20~July 25 | 7월 20일보다 5일 전입니다.
+? What does the sender ask the company to change? | The mailing address for the print issue | The number of issues in the print plan~The end date of the current plan retroactively~The charge for overseas postage | 새 계정 주소로 우편을 보내 달라는 명시적 요청입니다.
+? How many printed issues are included annually? | Six | Five~Twelve~Eighteen | 광고의 includes six issues delivered by mail에 명시됩니다.
+
+@ fair | 채용 박람회 예약과 장소 변경 | 세 문서에서 동일한 행사와 가장 최신 장소를 확인합니다.
+> Events Page / Regional Career Fair
+: Morning workshops: 9:30 Interview Skills, Room 2. 10:45 Portfolio Clinic, Room 5. Exhibitor booths open in the main hall at noon. A badge from reception is required for workshop entry.
+> Confirmation Email / T-985
+: Ms. Moreno, you have a place in the 10:45 Portfolio Clinic. Bring two examples of your work and collect your badge no later than 10:30. Your registration is for the clinic and does not reserve a seat in Interview Skills.
+> Update Notice / Posted at 8:00 on event day
+: Due to a broken projector, Portfolio Clinic will move from Room 5 to Room 7. The start time and badge deadline are unchanged. Reception is now at the west entrance.
+? Where should Ms. Moreno attend the clinic? | Room 7 | Room 2~Room 5~The main hall | 최초 시간표의 Room 5를 최신 공지가 Room 7로 수정합니다.
+? What should she bring to her workshop? | Two examples of her work | A spare projector~A copy of an interview recording~A list of noon exhibitors | 확인 이메일에서 Bring two examples라고 안내합니다.
+? By what time should she collect her badge? | 10:30 | 9:30~10:45~Noon | 이메일의 10:30을 확인하고 최신 공지가 기한을 유지함을 함께 확인합니다.
+? Where is reception on the day of the event? | At the west entrance | Inside Room 5~In the main hall~At the east entrance | 최신 공지의 Reception is now at the west entrance가 근거입니다.
+? Which morning event has no seat reserved for her? | Interview Skills | Portfolio Clinic~Badge collection~The exhibitor booths | 확인 이메일이 Interview Skills 자리가 예약되지 않았다고 밝힙니다.
+
+@ parts | 설비 부품 조달 | 허용 규격, 재고, 회신의 새 요구를 통합합니다.
+> Maintenance Request / Ticket M-94
+: Replace the drive belt on Conveyor 3 before the Monday restart. The machine accepts belts 800 mm long and 30 mm wide. Four belts are needed: one for installation and three spares.
+> Supplier Stock Note / Friday
+: B830: 800 mm × 30 mm, $16 each, two in stock. More B830 belts arrive Tuesday. B835: 800 mm × 35 mm, $14 each, six in stock. All Friday shipments must be requested by 2 p.m.
+> Supervisor Email / Friday 11:45
+: Order the two compatible belts that are available now so we can restart on Monday. Place a separate order for the remaining two to ship after the Tuesday restock. Do not substitute a wider belt.
+? Which model can be installed on Conveyor 3? | B830 | B835~Either model without adjustment~Neither model | 정비 규격은 800×30이며 재고표에서 B830만 그 규격입니다.
+? How many compatible belts should ship on Friday? | Two | One~Four~Six | 금요일 재고 2개와 감독자의 주문 지시가 일치합니다.
+? What is the total merchandise cost for all four belts? | $64 | $56~$32~$60 | 적합한 B830만 16달러씩 4개를 주문하므로 64달러입니다.
+? When must the initial shipment be requested? | By 2 p.m. Friday | By 11:45 a.m. Friday~Before the Tuesday restock~After Monday’s restart | 주문 시각은 재고표의 Friday cutoff를 따릅니다.
+? Why is a second order necessary? | The supplier has only two compatible belts before restocking. | The wider belts cost less but take longer to ship.~The first two belts failed a test.~The supplier limits each customer to one belt. | 4개가 필요하지만 적합 규격은 현재 2개만 있습니다.
+
+@ venue-plan | 강연장 예약과 오디오 추가 | 패키지와 장비 계약, 수정 요청을 대조합니다.
+> Venue Guide / Riverside Center
+: Room Birch seats 40. Room Maple seats 80. Both rooms include a whiteboard and projector. Wireless microphones are $20 each. Doors open fifteen minutes before the reserved time unless an early access fee is paid.
+> Reservation Receipt
+: Account: Civic Design Forum. Room: Maple. Booking: Wednesday, 3:00–5:00 p.m. Equipment: one wireless microphone paid. Early access: none.
+> Organizer Email / Change Request
+: Attendance has fallen to 35, but please keep Maple because we need space for a demonstration table. The panel now has two presenters, so add one wireless microphone. The audience can still arrive at the normal opening time.
+? Why does the organizer keep Room Maple? | A demonstration table needs extra space. | The audience increased to 80 people.~Room Birch has no projector.~Changing rooms would require an early access fee. | 최신 이메일이 참석자가 줄어도 시연 공간이 필요하다고 설명합니다.
+? How much additional equipment cost does the email request? | $20 | $0~$40~$60 | 영수증에 마이크 1대가 지불되었고 이메일이 1대만 더 요청합니다.
+? When may the audience enter under the current plan? | 2:45 p.m. | 2:30 p.m.~3:00 p.m.~5:15 p.m. | 기본 개방은 예약 시각 15분 전이며 예약은 오후 3시입니다.
+? Which item comes with the room at no extra charge? | A projector | A second wireless microphone~Early access~A staffed recording booth | 장소 안내의 Both rooms include a whiteboard and projector에 명시됩니다.
+? How many microphones should be prepared in total? | Two | One~Three~Four | 기존 1대와 추가 1대를 합칩니다.
+
+@ printer | 프린터 사양과 계약 조건 | 필수 사양과 납품 기한을 하나씩 대조합니다.
+> Equipment Comparison
+: Model A: $270, automatic two-sided printing, USB only, in stock. Model B: $330, automatic two-sided printing, Ethernet, in stock. Model C: $280, manual two-sided printing, Ethernet, ships in three weeks.
+> Purchasing Memo
+: The design office needs one printer connected by Ethernet. It must print both sides automatically because staff regularly print 60-page manuals. The printer must arrive this week. The department may spend up to $350.
+? Which model satisfies all requirements? | Model B | Model A~Model C~None of the listed models | B만 이더넷·자동 양면·즉시 출고·예산을 모두 충족합니다.
+? Why is Model A unsuitable? | It lacks Ethernet connectivity. | It costs more than $350.~It prints both sides only manually.~It ships in three weeks. | A는 USB only이므로 네트워크 연결 요건이 맞지 않습니다.
+? What is said about Model C? | It is not available to ship this week. | It offers automatic two-sided printing.~It costs $330.~It can be connected only by USB. | ships in three weeks가 납기 조건과 충돌합니다.
+? How much below the budget is the suitable model? | $20 | $30~$70~$80 | 허용액 350달러에서 B의 가격 330달러를 뺍니다.
+? What will the office often print? | Long manuals | Single-page invoices exclusively~Plans larger than the printer tray~Color photographs for galleries | 구매 메모에 60-page manuals가 자동 양면의 이유입니다.
+
+@ awards | 시상식 공지와 식사 요청 | 참가 장소와 특별 요청의 처리 절차를 구분합니다.
+> Staff Awards Invitation
+: Friday, Oct. 9, 7–9 p.m., Greenhouse Hall. Dinner is included. Guests with special dietary requirements must email the caterer by Oct. 5. Parking is free after 6 p.m. in the Bolton Street lot only.
+> Email to the Caterer
+: I am bringing one guest to the awards dinner. She has a nut allergy. I sent this note on Oct. 4. If her meal can be prepared separately, please let me know when and where she should speak to the event staff.
+? What information is the sender providing? | A guest’s dietary requirement | A request to move the event~A billing address~The winner’s name | 이메일의 nut allergy가 전달하는 특별 식이 정보입니다.
+? Did the sender meet the stated deadline? | Yes, the message was sent one day early. | No, it was sent one day late.~No, it was sent after the event.~Yes, it was sent on the same day as the event. | 마감 10월 5일보다 10월 4일이 하루 빠릅니다.
+? Where is the event taking place? | Greenhouse Hall | In the Bolton Street lot~At the caterer’s office~In a company cafeteria | 초청장 첫 줄의 행사장입니다. Bolton Street는 주차장입니다.
+? What does the sender want to know? | When and where her guest should contact event staff | Whether the award ceremony will be recorded~How to cancel all guest bookings~Which car park opens at 6 a.m. | separately prepared meal이 가능할 때 직원에게 어떻게 연락할지 묻습니다.
+? When does the stated free parking begin? | After 6 p.m. | At noon~After 7 p.m.~At 9 p.m. | after 6 p.m. in the Bolton Street lot only가 시간과 장소를 모두 한정합니다.
+
+@ photos | 사진 공모전과 출품 문의 | 제출 형식과 작품 수 제한을 동시에 읽습니다.
+> Photo Competition / Streets of Our Town
+: Enter up to three original photographs taken within city limits. Upload JPEG files only, with each file under 10 MB. The judges do not accept photographs that were previously awarded a prize. The closing date is June 30.
+> Message to the Organizer
+: I plan to submit three photos from our town square. Two are 6 MB JPEGs that have never won a prize. The third is a 14 MB TIFF file that won a local award last year. Can I resize and convert it for this competition?
+? Which requirement would the third photograph still fail after resizing and conversion? | It has already won a prize. | It would exceed the number of permitted locations.~It was taken outside city limits.~It has no digital copy. | 변환과 크기 조절로 포맷·용량은 해결할 수 있지만 이전 수상 이력은 그대로입니다.
+? How many of the described photos already meet the stated requirements? | Two | None~One~Three | 두 JPEG 파일은 10 MB 미만, 시내 촬영, 미수상 조건을 만족합니다.
+? Which file type is accepted? | JPEG | TIFF~PNG~PDF | Upload JPEG files only로 형식이 제한됩니다.
+? What is the maximum number of photographs an entrant may submit? | Three | One~Two~Six | up to three original photographs가 제출 한도입니다.
+? What subject appears in all three planned submissions? | The town square | A coastal highway~An industrial warehouse~A national park outside the city | 메시지의 three photos from our town square가 근거입니다.
+
+@ festival | 축제 용기 구매·재고·조정 | 재고 부족에 대한 최신 조치를 계산합니다.
+> Event Order / Courtesy Cups
+: We need 200 reusable cups by Saturday. At least 150 must be green to match the main event logo. The remaining cups may be any color. The team’s budget for cups is $240.
+> Supplier Price List / Current Stock
+: Green cups: $1.20 each, 150 in stock. Blue cups: $1.00 each, 60 in stock. White cups: $1.30 each, 100 in stock. Same-week collection from the warehouse is free.
+> Purchasing Chat / Thursday
+: Zoe: Hold all the green cups. Use blue for the rest because we need the lowest-cost order that meets the conditions.
+: Sam: Understood. I’ll collect the full order Friday afternoon.
+? How many green cups will Sam collect? | 150 | 50~100~200 | 최소 150개가 초록색이고 재고도 정확히 150개입니다.
+? How many blue cups are needed? | 50 | 60~100~150 | 총 200개에서 초록색 150개를 뺍니다.
+? What is the total cost? | $230 | $200~$240~$245 | 초록색 150×1.20=180달러와 파랑 50×1.00=50달러의 합입니다.
+? Why was blue selected rather than white? | Blue cups cost less per unit. | White cups are out of stock.~White cups do not match the required minimum.~Blue cups carry the main event logo. | 1.00과 1.30을 비교하면 나머지 물량에는 파랑이 저렴합니다.
+? How will the cups reach the organizers? | Sam will pick them up Friday afternoon. | Zoe will pay for overnight shipping.~The supplier will deliver them Saturday.~The warehouse will send the white cups by rail. | 최신 채팅에서 Sam이 금요일 직접 수령한다고 합니다.
+
+@ breakfast | 케이터링 최초 요청과 최종 인원 | 수량 최소 기준과 가장 최근 변경 내역을 파악합니다.
+> Breakfast Options / Blue Door Kitchen
+: Standard box: $9, contains a roll and yogurt. Vegan box: $11, contains fruit and an oat bar. Free delivery is available for orders of at least 25 boxes. Order changes must be submitted by 3 p.m. on the previous working day.
+> Order Confirmation / Friday Staff Meeting
+: 20 standard boxes and 8 vegan boxes. Delivery requested at 8:30 a.m. Friday. The first invoice will be issued after the event.
+> Email to Catering / Thursday 2:20 p.m.
+: Three staff who requested standard boxes will be away. Please reduce the standard quantity by three and leave the vegan order unchanged. The delivery time remains 8:30.
+? How many standard boxes are now required? | Seventeen | Twenty~Twenty-three~Twenty-five | 기존 20개에서 목요일 변경 3개를 뺍니다.
+? Is the revised order eligible for free delivery? | Yes, because the revised order contains 25 boxes. | No, because the revised order has 17 boxes.~No, because it contains vegan boxes.~Yes, because all Friday orders are free. | 일반 17개와 비건 8개로 총 25개이며, 최소 기준에 해당합니다.
+? How much will the boxes cost before tax? | $241 | $225~$252~$268 | 17×9=153, 8×11=88, 합계 241달러입니다.
+? When did the client send the update relative to the deadline? | Before the Thursday cutoff | After the Thursday cutoff~On Friday morning~Before the original order was confirmed | 전날 오후 3시 이전인 목요일 오후 2시 20분에 보냈습니다.
+? What will the catering company deliver at 8:30? | Both standard and vegan boxes | Only the standard boxes~Only the vegan boxes~A revised invoice only | 수정 이메일은 일반 수량만 줄였고 비건 수량과 도착 시간은 그대로입니다.
+
+@ repair-plan | 자전거 점검과 승인 한도 | 비용 한도와 중간 결정이 최종 처리에 어떤 영향을 주는지 파악합니다.
+> Workshop Price Board
+: Brake cable replacement: $28. Wheel alignment: $34. Chain replacement: $46. General inspection: $15. If the repair budget would be exceeded, a technician must obtain approval before extra work.
+> Customer Intake Form
+: Bike 56. Authorize a general inspection and any required repairs up to $65 total. Rear brake feels loose. Pick-up requested on Thursday after 4 p.m. Contact by text if an additional repair is recommended.
+> Technician Text / Thursday 1:15 p.m.
+: The general inspection is complete and the brake cable has been replaced. The rear wheel is also out of alignment. The total including that adjustment would be $77. Reply if you approve the extra work. The bike can still be collected after four if you decline.
+? Which work was completed by 1:15? | An inspection and brake cable replacement | Wheel alignment and chain replacement~The inspection only~All listed repairs | 최신 문자에서 완료한 작업 두 가지를 직접 제시합니다.
+? How much has the completed work cost? | $43 | $28~$65~$77 | 점검 15달러와 브레이크 케이블 28달러의 합입니다.
+? Why does the technician request approval? | Adding wheel alignment would exceed the customer’s limit. | The customer did not authorize an inspection.~The workshop has closed for the day.~Wheel alignment is not listed on the price board. | 얼라인먼트 포함 77달러가 접수 한도 65달러를 넘습니다.
+? How will the technician obtain approval? | By waiting for a text reply | By sending a paper invoice by post~By calling another bicycle shop~By asking the customer to visit before 1:15 | 접수지의 Contact by text와 실제 문자의 Reply를 함께 읽습니다.
+? What can the customer still do if the adjustment is declined? | Pick up the bike after 4 p.m. | Collect the bike before 1 p.m.~Request all repairs free of charge~Return the brake cable unopened | 마지막 문장이 추가 수리를 거절해도 픽업 시각을 유지한다고 밝힙니다.
