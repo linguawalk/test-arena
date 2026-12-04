@@ -143,7 +143,7 @@ def shell(title, description, body, units, roots, chapter=None, section=None, ro
     prefix = "../" if chapter or root_slug else ""
     practice_script = '<script src="../practice.js"></script>' if section in ("sentences", "phrases", "root") else ""
     layout = f"""<header><nav class="wrap header-nav" aria-label="상위 메뉴">
-<a class="brand" href="https://lingua-arena.org/" lang="en"><span class="brand-mark" aria-hidden="true">LA</span>Lingua Arena</a>
+<a class="brand" href="https://lingua-arena.org/" lang="en">Lingua Arena</a>
 <div class="header-links">
 <a href="{prefix}../toeic-grammar.html?view=study">Grammar</a>
 <a href="{prefix}listening.html">L/C</a>
