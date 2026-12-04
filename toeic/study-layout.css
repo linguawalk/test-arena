@@ -7,6 +7,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .wrap{width:min(100% - 2rem,73rem);margin-inline:auto}
 header{background:#fff;border-bottom:1px solid var(--line)}
 .header-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem 1rem;padding-block:.65rem}
+.header-links{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
 .brand{color:var(--ink);font-weight:700;text-decoration:none;background:linear-gradient(transparent 61%,#ffd84d 61%)}
 .study-layout{display:grid;grid-template-columns:minmax(15rem,18rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start;padding-block:1.5rem 4rem}
 .sidebar{position:sticky;top:1rem;min-width:0}

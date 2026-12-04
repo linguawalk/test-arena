@@ -6,7 +6,6 @@
   <title>{{ page.title | escape }} · test-arena</title>
   <meta name="description" content="{% if page.url contains '/toeic/listening' %}토익 듣기 Part 1~4 자체 제작 음성과 연습 문제{% else %}토익 문법 개념, 출제 유형, 정답 판단 과정과 연습 문제를 담은 무료 교재{% endif %}">
   <link rel="stylesheet" href="/toeic/study-layout.css">
-  <style>.header-links{display:flex;flex-wrap:wrap;gap:.3rem 1rem}</style>
   {% if page.lc_part %}
     <link rel="stylesheet" href="/assets/listening.css?v=2">
     <script src="/assets/listening.js" defer></script>
@@ -18,9 +17,14 @@
     <nav class="wrap header-nav" aria-label="상위 메뉴">
       <a class="brand" href="/">test-arena</a>
       <div class="header-links">
-        <a href="/toeic-grammar.html?view=study">토익 문법</a>
-        <a href="/toeic/vocabulary.html">토익 어휘</a>
-        <a href="/toeic/listening.html">토익 듣기</a>
+        {% if page.url contains '/toeic/listening' %}
+          <a href="/toeic-grammar.html?view=study">Grammar</a>
+        {% endif %}
+        <a href="/toeic/vocabulary.html">Vocabulary</a>
+        {% unless page.url contains '/toeic/listening' %}
+          <a href="/toeic/listening.html">L/C</a>
+        {% endunless %}
+        <a href="/toeic/reading.html">R/C</a>
       </div>
     </nav>
   </header>

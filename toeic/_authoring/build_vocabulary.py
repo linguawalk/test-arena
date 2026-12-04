@@ -144,7 +144,11 @@ def shell(title, description, body, units, roots, chapter=None, section=None, ro
     practice_script = '<script src="../practice.js"></script>' if section in ("sentences", "phrases", "root") else ""
     layout = f"""<header><nav class="wrap header-nav" aria-label="상위 메뉴">
 <a class="brand" href="{prefix}../">test-arena</a>
-<a href="{prefix}vocabulary.html">토익 어휘</a>
+<div class="header-links">
+<a href="{prefix}../toeic-grammar.html?view=study">Grammar</a>
+<a href="{prefix}listening.html">L/C</a>
+<a href="{prefix}reading.html">R/C</a>
+</div>
 </nav></header>
 <div class="wrap study-layout">
 {sidebar(units, roots, chapter, section, root_slug)}

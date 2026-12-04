@@ -232,7 +232,11 @@ def html_page(title, body, banks, page, part=None, graded=False):
 <a class="skip-link" href="#learning-content">학습 내용으로 건너뛰기</a>
 <header><nav class="wrap header-nav" aria-label="상위 메뉴">
 <a class="brand" href="{assets}../">test-arena</a>
-{link(assets + "reading.html", "토익 읽기")}
+<div class="header-links">
+{link(assets + "../toeic-grammar.html?view=study", "Grammar")}
+{link(assets + "vocabulary.html", "Vocabulary")}
+{link(assets + "listening.html", "L/C")}
+</div>
 </nav></header>
 <div class="wrap study-layout">
 {sidebar(banks, page, part)}
