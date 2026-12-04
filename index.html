@@ -15,7 +15,8 @@
     .header-links,.study-links{display:flex;flex-wrap:wrap;gap:.6rem 1rem}
     a{color:var(--accent);text-underline-offset:.2em}
     a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-    .brand{font-size:1.15rem;color:var(--ink);text-decoration:none;font-weight:700;background:linear-gradient(transparent 58%,#ffd84d 58%)}
+    .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;text-decoration:none}
+    .brand-mark{display:grid;place-items:center;width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#f2a65a,#3fbfa6);color:#16224a;font:500 11px/1 "IBM Plex Mono",monospace}
     main{padding-block:clamp(3.5rem,11vw,8rem)}
     h1{font-size:clamp(2.4rem,7vw,4.65rem);line-height:1.13;letter-spacing:-.045em;margin:0 0 1.1rem}
     p{color:var(--muted);font-size:1.15rem;max-width:33rem;margin:0 0 1.6rem}
@@ -25,7 +26,7 @@
 <body>
   <header>
     <nav class="wrap" aria-label="상위 메뉴">
-      <a class="brand" href="/">test-arena</a>
+      <a class="brand" href="https://lingua-arena.org/" lang="en"><span class="brand-mark" aria-hidden="true">LA</span>Lingua Arena</a>
       <div class="header-links">
         <a href="/toeic-grammar.html?view=study">Grammar</a>
         <a href="/toeic/vocabulary.html">Vocabulary</a>

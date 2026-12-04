@@ -231,7 +231,7 @@ def html_page(title, body, banks, page, part=None, graded=False):
 <body>
 <a class="skip-link" href="#learning-content">학습 내용으로 건너뛰기</a>
 <header><nav class="wrap header-nav" aria-label="상위 메뉴">
-<a class="brand" href="{assets}../">test-arena</a>
+<a class="brand" href="https://lingua-arena.org/" lang="en"><span class="brand-mark" aria-hidden="true">LA</span>Lingua Arena</a>
 <div class="header-links">
 {link(assets + "../toeic-grammar.html?view=study", "Grammar")}
 {link(assets + "vocabulary.html", "Vocabulary")}

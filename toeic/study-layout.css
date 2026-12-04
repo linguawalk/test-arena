@@ -8,7 +8,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 header{background:#fff;border-bottom:1px solid var(--line)}
 .header-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem 1rem;padding-block:.65rem}
 .header-links{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
-.brand{color:var(--ink);font-weight:700;text-decoration:none;background:linear-gradient(transparent 61%,#ffd84d 61%)}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;text-decoration:none}
+.brand-mark{display:grid;place-items:center;width:26px;height:26px;border-radius:7px;background:linear-gradient(135deg,#f2a65a,#3fbfa6);color:#16224a;font:500 11px/1 "IBM Plex Mono",monospace}
 .study-layout{display:grid;grid-template-columns:minmax(15rem,18rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start;padding-block:1.5rem 4rem}
 .sidebar{position:sticky;top:1rem;min-width:0}
 .sidebar-panel{border:1px solid var(--line);border-radius:.5rem;background:#fff;max-height:calc(100vh - 2rem);overflow-y:auto;scrollbar-width:thin}
