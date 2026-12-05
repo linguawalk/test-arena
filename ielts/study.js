@@ -391,7 +391,7 @@ function practice(text, selectedType, first) {
   else panel.append(...text.paragraphs.map(source));
   let number = first;
   for (const group of text.groups) {
-    if (!selectedType || group.type === selectedType) panel.append(objective(group, number));
+    if (group.type === selectedType) panel.append(objective(group, number));
     number += group.questions.length;
   }
   if (text.audio) panel.append(details('음성 스크립트', ...text.audio.map(line => english(line.text))));
@@ -416,7 +416,7 @@ function pagination(area, type, current, position) {
 
 function overview() {
   content.append(node('h1', 'IELTS Academic 연습'), node('p',
-    '40회분을 회차별로 풀거나, 왼쪽 학습 메뉴에서 필요한 출제 유형을 골라 연습하세요.'));
+    '학습할 영역과 출제 유형을 고른 뒤 1~40회차를 선택하세요.'));
   const list = node('ul', undefined, { class: 'overview' });
   for (const [key, [title, en]] of Object.entries(areas)) {
     const unit = key === 'writing' ? '과제' : key === 'speaking' ? '파트' : '문항';
@@ -428,6 +428,19 @@ function overview() {
   content.append(list, node('p', '듣기·읽기는 채점과 해설을, 쓰기·말하기는 예시 답안과 자기 점검 항목을 제공합니다. 새 회차에서는 답안과 녹음이 초기화됩니다.'),
     node('p', '같은 프로젝트를 여러 형식으로 연습합니다. 듣기와 말하기 질문은 기기에서 제공하는 영어 음성으로 읽어 줍니다.'),
     node('a', 'IELTS 공식 시험 형식', { href: 'https://ielts.org/take-a-test/test-types/ielts-academic-test/' }));
+}
+
+function areaIndex(area, [title, englishTitle, types]) {
+  content.append(node('h1', title + ' · ' + englishTitle),
+    node('p', '연습할 출제 유형을 선택하세요.'));
+  const list = node('ul', undefined, { class: 'overview' });
+  const unit = area === 'writing' ? '과제' : area === 'speaking' ? '파트' : '문항';
+  for (const [key, label] of Object.entries(types)) {
+    const item = node('li');
+    item.append(link(label, route(area, key, 1)), node('span', num(counts[area][key]) + unit));
+    list.append(item);
+  }
+  content.append(list);
 }
 
 async function render() {
@@ -442,19 +455,18 @@ async function render() {
   const [area, filter, last] = hash.split('/');
   const setting = Object.hasOwn(areas, area) ? areas[area] : null;
   const type = setting && Object.hasOwn(setting[2], filter) ? filter : '';
-  const raw = type ? last : filter;
-  const page = /^\d+$/.test(raw) ? Math.max(1, Math.min(rounds, Number(raw))) : 1;
+  const page = /^\d+$/.test(last) ? Math.max(1, Math.min(rounds, Number(last))) : 1;
   for (const anchor of menu.querySelectorAll('a')) {
     if (anchor.hash === '#' + (setting ? route(area, type, 1) : 'start')) anchor.setAttribute('aria-current', 'page');
     else anchor.removeAttribute('aria-current');
   }
   if (compact.matches) menuPanel.open = false;
   if (!setting) overview();
+  else if (!type) areaIndex(area, setting);
   else {
-    content.append(node('h1', type ? setting[2][type] : setting[0] + ' · ' + setting[1]));
-    if (type) content.append(node('p', guidance[area][type], { class: 'tip' }),
+    content.append(node('h1', setting[2][type]),
+      node('p', guidance[area][type], { class: 'tip' }),
       node('p', '40회 전체 ' + num(counts[area][type]) + (area === 'writing' ? '과제' : area === 'speaking' ? '파트' : '문항')));
-    else content.append(node('p', '회차의 ' + setting[0] + ' 문항을 시험 순서로 풀어 보세요.', { class: 'tip' }));
     content.append(pagination(area, type, page, '상단'));
     const body = node('div');
     body.append(node('p', '문제를 불러오는 중입니다.', { role: 'status' }));
@@ -472,9 +484,9 @@ async function render() {
       let start = 1;
       for (const [index, exercise] of data[area].entries()) {
         if (exercise.groups) {
-          if (!type || exercise.groups.some(group => group.type === type)) body.append(practice(exercise, type, start));
+          if (exercise.groups.some(group => group.type === type)) body.append(practice(exercise, type, start));
           start += exercise.groups.reduce((amount, group) => amount + group.questions.length, 0);
-        } else if (!type || type === exercise.type) body.append(production(exercise, area, 'draft-' + index));
+        } else if (type === exercise.type) body.append(production(exercise, area, 'draft-' + index));
       }
       content.append(pagination(area, type, page, '하단'));
     } catch {
