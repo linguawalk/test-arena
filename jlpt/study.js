@@ -1,0 +1,225 @@
+const sections = {
+  vocabulary: ['문자·어휘', {
+    kanji: ['한자 읽기', '문장 속 한자의 읽는 법을 고르세요.', '54321'],
+    writing: ['한자 표기', '히라가나의 발음과 문장 속 의미에 맞는 표기를 고르세요.', '5432'],
+    formation: ['단어 형성', '앞뒤에 붙어 의미를 완성하는 요소를 찾으세요.', '2'],
+    context: ['문맥에 맞는 어휘', '빈칸 앞뒤의 의미와 자연스러운 결합을 확인하세요.', '54321'],
+    paraphrase: ['유의 표현', '밑줄 친 말이 문장 안에서 전달하는 의미를 다른 표현으로 찾아보세요.', '54321'],
+    usage: ['어휘 용법', '의미뿐 아니라 함께 쓰는 조사, 목적어, 상황도 확인하세요.', '4321'],
+  }],
+  grammar: ['문법', {
+    form: ['문법 형식 선택', '빈칸 앞뒤의 형태를 살피고 문장 전체의 의미에 맞는 표현을 고르세요.', '54321'],
+    order: ['문장 배열', '어구를 모두 한 번씩 사용해 문장을 완성한 뒤 ★ 자리에 오는 어구를 고르세요.', '54321'],
+    text: ['글의 문법', '앞뒤 문장의 관계가 대조, 결과, 보충 중 무엇인지 생각해 보세요.', '54321'],
+  }],
+  reading: ['독해', {
+    short: ['단문 이해', '질문이 요구하는 조건을 먼저 확인하고 근거 표현을 찾으세요.', '54321'],
+    medium: ['중문 이해', '문단별 요점을 잡고 이유나 판단을 뒷받침하는 문장을 찾으세요.', '54321'],
+    long: ['장문 이해', '사례와 결론의 관계를 중심으로 글의 흐름을 따라가세요.', '31'],
+    compare: ['통합 이해', '두 글의 주장이나 제안을 비교해 공통점과 차이점을 구분하세요.', '21'],
+    theme: ['장문의 주장 이해', '예시의 세부사항과 필자가 전달하려는 중심 주장을 구분하세요.', '21'],
+    search: ['정보 검색', '시간, 이용 조건, 비용을 하나씩 대조하세요.', '54321'],
+  }],
+  listening: ['청해', {
+    task: ['과제 이해', '누가 무엇을 해야 하는지, 행동의 순서가 바뀌는지 들으세요.', '54321'],
+    point: ['포인트 이해', '질문이 요구하는 수치, 조건이나 이유를 집중해서 들으세요.', '54321'],
+    'summary-listen': ['개요 이해', '개별 사례보다 화자가 마지막에 강조하는 내용을 들어보세요.', '321'],
+    utterance: ['발화 표현', '상황과 의도에 맞게 말하려면 어떤 표현이 자연스러운지 들어보세요.', '543'],
+    quick: ['즉시 응답', '질문이나 부탁의 의도를 듣고 대화가 자연스럽게 이어지는 응답을 고르세요.', '54321'],
+    integrated: ['통합 이해', '여러 선택지의 조건을 들으면서 필요한 조건을 모두 만족하는 답을 찾으세요.', '21'],
+  }],
+};
+
+const levels = {
+  N5: '기초 문장과 친숙한 일상 표현',
+  N4: '기본 문법과 일상생활의 글·대화',
+  N3: '일상생활의 다소 복잡한 글과 대화',
+  N2: '다양한 상황에서 쓰이는 글과 대화',
+  N1: '복잡한 논지와 함축적 표현',
+};
+const main = document.querySelector('#content');
+const gradeNav = document.querySelector('#levels');
+const typeNav = document.querySelector('#types');
+const menu = document.querySelector('#menu');
+const mobile = matchMedia('(max-width: 760px)');
+let playback;
+
+function el(tag, text, attrs = {}) {
+  const element = document.createElement(tag);
+  if (text !== undefined) element.textContent = text;
+  for (const [name, value] of Object.entries(attrs)) element.setAttribute(name, value);
+  return element;
+}
+
+const a = (text, hash) => el('a', text, { href: '#' + hash });
+const btn = (text, primary = false) => el('button', text, { type: 'button', class: primary ? 'primary' : '' });
+const jp = text => el('p', text, { lang: 'ja', class: 'japanese' });
+
+function disclosure(label, child) {
+  const panel = el('details');
+  panel.append(el('summary', label), child);
+  return panel;
+}
+
+function parse(raw) {
+  const bank = new Map();
+  for (const row of raw.trim().split(/\r?\n/)) {
+    if (!row || row.startsWith('#')) continue;
+    const [level, type, prompt, answer, wrongA, wrongB, wrongC, note, source] = row.split('|');
+    const key = level + '/' + type;
+    if (!bank.has(key)) bank.set(key, []);
+    const questions = bank.get(key);
+    const options = [answer, wrongA, wrongB, wrongC].filter(Boolean);
+    // Use a stable order across visits and distribute the position of the correct answer.
+    const offset = (bank.size * 7 + questions.length * 3) % options.length;
+    questions.push({ prompt, answer, options: [...options.slice(offset), ...options.slice(0, offset)],
+      note, source: source?.replaceAll('\\n', '\n') });
+  }
+  return bank;
+}
+
+function stopAudio() {
+  if (!playback) return;
+  playback.status.textContent = '';
+  playback = undefined;
+  window.speechSynthesis?.cancel();
+}
+
+function audio(text, options = []) {
+  const actions = el('div', undefined, { class: 'actions' });
+  const play = btn('음성 재생', true), stop = btn('정지'), status = el('p', undefined, { role: 'status', class: 'status' });
+  actions.append(play, stop, status);
+  play.onclick = () => {
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
+      status.textContent = '이 브라우저는 음성 재생을 지원하지 않습니다.';
+      return;
+    }
+    stopAudio();
+    const voices = speechSynthesis.getVoices().filter(voice => /^ja(?:-|_)/i.test(voice.lang));
+    const lines = [...text.split('／'), ...options.map((option, i) => (i + 1) + '番。' + option)];
+    const queue = lines.map((line, index) => {
+      const utterance = new SpeechSynthesisUtterance(line.replace(/^[男女]：/, ''));
+      utterance.lang = 'ja-JP';
+      utterance.rate = 0.92;
+      utterance.voice = voices[index % 2] ?? voices[0] ?? null;
+      return utterance;
+    });
+    const playing = { queue, status };
+    playback = playing;
+    status.textContent = '재생 중입니다.';
+    function next(index) {
+      if (playback !== playing) return;
+      if (index === queue.length) {
+        playback = undefined;
+        status.textContent = '재생 완료';
+        return;
+      }
+      const utterance = queue[index];
+      utterance.onend = () => next(index + 1);
+      utterance.onerror = () => {
+        if (playback !== playing) return;
+        stopAudio();
+        status.textContent = '일본어 음성을 재생할 수 없습니다. 기기의 일본어 음성 설정을 확인해 주세요.';
+      };
+      speechSynthesis.speak(utterance);
+    }
+    next(0);
+  };
+  stop.onclick = stopAudio;
+  return actions;
+}
+
+function exercise(item, index, type, isListening) {
+  const panel = el('section', undefined, { class: 'exercise' });
+  panel.append(el('h2', '문제 ' + (index + 1)));
+  if (isListening) {
+    const spokenChoices = type === 'quick' || type === 'utterance';
+    panel.append(audio(item.source ?? item.prompt, spokenChoices ? item.options : []));
+  } else if (item.source) panel.append(jp(item.source));
+  const field = el('fieldset', undefined, { lang: 'ja' });
+  field.append(el('legend', item.prompt));
+  for (const [i, option] of item.options.entries()) {
+    const label = el('label', undefined, { class: 'choice' });
+    label.append(el('input', undefined, { type: 'radio', name: 'answer-' + index, value: option }),
+      el('span', (i + 1) + '. ' + option));
+    field.append(label);
+  }
+  const score = el('p', undefined, { role: 'status', class: 'status' });
+  const check = btn('정답 확인', true);
+  check.onclick = () => {
+    const choice = field.querySelector('input:checked');
+    score.textContent = choice ? (choice.value === item.answer ? '정답입니다.' : '오답입니다. 아래 해설에서 근거를 확인하세요.') : '보기를 하나 선택해 주세요.';
+  };
+  field.onchange = () => { score.textContent = ''; };
+  const explanation = el('p');
+  explanation.append(el('strong', '정답 '), el('span', item.answer, { lang: 'ja' }), document.createTextNode(' · ' + item.note));
+  panel.append(field, check, score, disclosure('정답과 해설', explanation));
+  if (isListening && item.source) panel.append(disclosure('음성 스크립트', jp(item.source.replaceAll('／', '\n'))));
+  return panel;
+}
+
+function render(bank) {
+  if (location.hash === '#content') return;
+  const [requested, selected] = location.hash.slice(1).split('/');
+  const grade = Object.hasOwn(levels, requested) ? requested : 'N5';
+  stopAudio();
+  main.replaceChildren();
+  gradeNav.replaceChildren();
+  typeNav.replaceChildren();
+  for (const key of Object.keys(levels)) {
+    const tab = a(key, key);
+    if (grade === key) tab.setAttribute('aria-current', 'page');
+    gradeNav.append(tab);
+  }
+  let topic;
+  for (const [key, [title, types]] of Object.entries(sections)) {
+    const heading = el('p');
+    heading.append(a(title, grade + '/' + key));
+    typeNav.append(heading);
+    for (const [type, [label, tip, grades]] of Object.entries(types)) {
+      if (!grades.includes(grade[1])) continue;
+      const anchor = a(label, grade + '/' + type);
+      if (type === selected) {
+        anchor.setAttribute('aria-current', 'page');
+        topic = { label, tip, listening: key === 'listening', questions: bank.get(grade + '/' + type) };
+      }
+      typeNav.append(anchor);
+    }
+  }
+  if (topic?.questions?.length) {
+    main.append(el('h1', grade + ' ' + topic.label), el('p', topic.tip, { class: 'tip' }));
+    topic.questions.forEach((item, index) => main.append(exercise(item, index, selected, topic.listening)));
+  } else {
+    const area = Object.hasOwn(sections, selected) ? selected : '';
+    main.append(el('h1', 'JLPT ' + grade + (area ? ' ' + sections[area][0] : ' 연습')),
+      el('p', levels[grade] + '을 연습합니다. 풀어볼 출제 유형을 선택하세요.'));
+    for (const [key, [title, types]] of Object.entries(sections)) {
+      if (area && key !== area) continue;
+      main.append(el('h2', title));
+      const list = el('ul', undefined, { class: 'type-list' });
+      for (const [type, [label, , grades]] of Object.entries(types)) {
+        if (!grades.includes(grade[1])) continue;
+        const count = bank.get(grade + '/' + type)?.length ?? 0;
+        const li = el('li');
+        li.append(a(label, grade + '/' + type), el('span', count + '문항'));
+        list.append(li);
+      }
+      main.append(list);
+    }
+    if (!area) main.append(el('a', 'JLPT 공식 출제 구성', { href: 'https://www.jlpt.jp/guideline/testsections.html' }));
+  }
+  if (mobile.matches) menu.open = false;
+  main.focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+}
+
+try {
+  const response = await fetch('/jlpt/bank.txt');
+  if (!response.ok) throw new Error('Practice bank unavailable');
+  const bank = parse(await response.text());
+  mobile.addEventListener('change', ({ matches }) => { menu.open = !matches; });
+  addEventListener('hashchange', () => render(bank));
+  render(bank);
+} catch {
+  main.replaceChildren(el('p', '문제를 불러오지 못했습니다. 새로고침해 주세요.', { role: 'status' }));
+}
