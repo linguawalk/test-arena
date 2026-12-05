@@ -7,8 +7,12 @@ compact.addEventListener('change', ({ matches }) => { menuPanel.open = !matches;
 
 const sections = new Map();
 const topics = new Map();
+const pageSize = 8;
+const formatCount = number => number.toLocaleString('ko-KR');
+const itemCount = task => task.questions?.length ?? task.answers?.length ?? 1;
 let recorder;
 let recordingURL;
+let activeSpeech = [];
 
 function element(tag, text, attributes = {}) {
   const node = document.createElement(tag);
@@ -134,13 +138,71 @@ function orderSentence(group, task) {
 }
 
 function player(task) {
+  if (task.id.startsWith('plus-')) {
+    const panel = element('div');
+    const actions = element('div', undefined, { class: 'actions' });
+    const play = button('음성 재생', true), stop = button('정지'), result = status();
+    result.classList.add('speech-status');
+    actions.append(play, stop);
+    panel.append(actions, result);
+    play.addEventListener('click', () => {
+      if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
+        result.textContent = '이 브라우저에서는 음성 읽기를 지원하지 않습니다.';
+        return;
+      }
+      cancelSpeech();
+      for (const audio of content.querySelectorAll('audio')) audio.pause();
+      const voices = speechSynthesis.getVoices().filter(voice => /^en-(US|GB|AU|CA)/i.test(voice.lang));
+      const preferred = voices.filter(voice => voice.lang === 'en-US');
+      const speakers = preferred.length >= 2 ? preferred : voices;
+      const queue = task.lines.map(line => {
+        const speech = new SpeechSynthesisUtterance(line.text);
+        speech.voice = speakers[line.speaker] ?? speakers[0] ?? null;
+        speech.lang = speech.voice?.lang ?? 'en-US';
+        speech.rate = 0.94;
+        return speech;
+      });
+      activeSpeech = queue;
+      function speakLine(index) {
+        if (activeSpeech !== queue) return;
+        if (index === queue.length) {
+          activeSpeech = [];
+          result.textContent = '';
+          return;
+        }
+        const utterance = queue[index];
+        utterance.onend = () => speakLine(index + 1);
+        utterance.onerror = () => {
+          if (activeSpeech === queue) {
+            cancelSpeech();
+            result.textContent = '영어 음성을 재생할 수 없습니다. 브라우저 또는 기기의 영어 음성 설정을 확인하세요.';
+          }
+        };
+        speechSynthesis.speak(utterance);
+      }
+      result.textContent = '재생 중입니다.';
+      speakLine(0);
+    });
+    stop.addEventListener('click', () => { cancelSpeech(); });
+    panel.append(details('음성 스크립트', ...task.lines.map(line => paragraph(line.text, true))));
+    return panel;
+  }
   const audio = element('audio', undefined, {
     src: '/toefl/media/' + task.id + '.mp3', controls: '', preload: 'none', 'aria-label': '연습 음성'
   });
   audio.addEventListener('play', () => {
+    cancelSpeech();
     for (const other of content.querySelectorAll('audio')) if (other !== audio) other.pause();
   });
   return audio;
+}
+
+function cancelSpeech() {
+  if (activeSpeech.length) {
+    activeSpeech = [];
+    window.speechSynthesis?.cancel();
+    for (const status of content.querySelectorAll('.speech-status')) status.textContent = '';
+  }
 }
 
 function recordingControls(group) {
@@ -160,6 +222,7 @@ function recordingControls(group) {
       result.textContent = '진행 중인 녹음을 먼저 정지하세요.';
       return;
     }
+    cancelSpeech();
     for (const audio of content.querySelectorAll('audio')) audio.pause();
     start.disabled = true;
     let stream;
@@ -216,11 +279,32 @@ function openResponse(group, task, speaking) {
   group.append(details(speaking ? '예시 답안과 자기 점검' : '모범 답안과 자기 점검', paragraph(task.model, true), list));
 }
 
-function renderTopic(topic) {
+function pagination(slug, page, pages, position) {
+  const nav = element('nav', undefined, { class: 'pages', 'aria-label': position + ' 페이지 이동' });
+  if (page > 1) nav.append(link('이전', slug + '/' + (page - 1)));
+  const select = element('select', undefined, { 'aria-label': '연습 페이지' });
+  for (let index = 1; index <= pages; index++) {
+    select.append(element('option', index + ' / ' + pages + '쪽', { value: index }));
+  }
+  select.value = page;
+  select.addEventListener('change', () => { location.hash = slug + '/' + select.value; });
+  nav.append(select);
+  if (page < pages) nav.append(link('다음', slug + '/' + (page + 1)));
+  return nav;
+}
+
+function renderTopic(topic, slug, requestedPage) {
   content.append(element('h1', topic.ko), element('p', topic.label, { lang: 'en' }), element('p', topic.tip, { class: 'tip' }));
-  for (const [i, task] of topic.sets.entries()) {
+  const pages = Math.ceil(topic.sets.length / pageSize);
+  const page = Math.max(1, Math.min(pages, Number(requestedPage) || 1));
+  const first = (page - 1) * pageSize;
+  const visible = topic.sets.slice(first, first + pageSize);
+  content.append(paragraph('총 ' + formatCount(topic.sets.reduce((n, task) => n + itemCount(task), 0)) +
+    '문항 · 연습 ' + (first + 1) + '–' + (first + visible.length)));
+  if (pages > 1) content.append(pagination(slug, page, pages, '상단'));
+  for (const [i, task] of visible.entries()) {
     const group = element('section', undefined, { class: 'group', id: task.id });
-    group.append(element('h2', '연습 ' + (i + 1)));
+    group.append(element('h2', '연습 ' + (first + i + 1)));
     if (task.answers) missingWords(group, task);
     else if (task.tokens) orderSentence(group, task);
     else if (task.model) openResponse(group, task, topic.area === 'speaking');
@@ -228,15 +312,18 @@ function renderTopic(topic) {
       if (task.text) group.append(paragraph(task.text, true));
       if (task.lines) group.append(player(task));
       objective(group, task);
-      if (task.lines) group.append(details('음성 스크립트', ...task.lines.map(line => paragraph(line.text, true))));
+      if (task.lines && !task.id.startsWith('plus-')) group.append(details('음성 스크립트', ...task.lines.map(line => paragraph(line.text, true))));
     }
     content.append(group);
   }
+  if (pages > 1) content.append(pagination(slug, page, pages, '하단'));
 }
 
-function render() {
+async function render() {
   const hash = location.hash.slice(1);
   if (hash === 'content' || document.getElementById(hash)?.classList.contains('group')) return;
+  const [slug, page] = hash.split('/');
+  cancelSpeech();
   if (recorder?.state === 'recording') recorder.stop();
   for (const audio of content.querySelectorAll('audio')) {
     audio.pause();
@@ -245,17 +332,40 @@ function render() {
   if (recordingURL) { URL.revokeObjectURL(recordingURL); recordingURL = undefined; }
   content.replaceChildren();
   for (const anchor of menu.querySelectorAll('a')) {
-    if (anchor.hash === location.hash || (anchor.hash === '#start' && !hash)) anchor.setAttribute('aria-current', 'page');
+    if (anchor.hash === '#' + slug || (anchor.hash === '#start' && !hash)) anchor.setAttribute('aria-current', 'page');
     else anchor.removeAttribute('aria-current');
   }
-  const topic = topics.get(hash);
-  if (topic) renderTopic(topic);
+  const topic = topics.get(slug);
+  if (topic) {
+    if (!topic.expanded) {
+      content.append(element('p', '연습 문제를 불러오는 중입니다.', { role: 'status' }));
+      try {
+        topic.expansion ??= fetch('/toefl/practice/' + slug + '.json?v=2').then(response => {
+          if (!response.ok) throw new Error('Practice unavailable');
+          return response.json();
+        });
+        const extra = await topic.expansion;
+        if (location.hash.slice(1) !== hash) return;
+        if (!topic.expanded) {
+          topic.sets = [...topic.sets, ...extra];
+          topic.expanded = true;
+        }
+      } catch {
+        topic.expansion = undefined;
+        if (location.hash.slice(1) !== hash) return;
+        content.replaceChildren();
+        content.append(element('p', '추가 문제를 불러오지 못했습니다. 새로고침하면 다시 시도할 수 있습니다.', { role: 'status' }));
+      }
+      if (topic.expanded) content.replaceChildren();
+    }
+    renderTopic(topic, slug, /^\d+$/.test(page) ? page : 1);
+  }
   else {
     const area = sections.get(hash);
     content.append(element('h1', area ? 'TOEFL ' + area.title : 'TOEFL iBT 연습'));
     content.append(paragraph(area
       ? '출제 유형을 고른 뒤, 안내와 예제 문제를 순서대로 학습하세요.'
-      : '2026년 1월 개편 이후의 4개 영역, 12개 출제 유형을 연습합니다. 영역별 풀이 안내, 정답과 해설, 말하기·쓰기 자기 점검을 제공합니다.'));
+      : '2026년 1월 개편 이후의 4개 영역, 12개 출제 유형을 4,800문항으로 연습합니다. 읽기 2,000문항, 듣기 1,880문항, 말하기 440문항, 쓰기 480문항입니다.'));
     const areas = area ? [area] : [...sections.values()];
     for (const section of areas) {
       const list = element('ul');
@@ -268,7 +378,7 @@ function render() {
     }
     if (!area) {
       const source = element('a', 'ETS 시험 형식 안내', { href: 'https://www.ets.org/toefl/test-takers/ibt/about/content.html?version=after-jan-2026' });
-      content.append(paragraph('영역별 연습 교재입니다. 말하기 녹음과 쓰기 답안은 현재 화면에서만 확인할 수 있습니다.'), source);
+      content.append(paragraph('같은 주제를 여러 출제 방식으로 연습할 수 있습니다. 새 듣기·말하기 음성은 브라우저의 영어 음성을 사용합니다. 페이지를 이동하기 전에 말하기 녹음과 쓰기 답안을 확인하세요.'), source);
     }
   }
   if (compact.matches) menuPanel.open = false;

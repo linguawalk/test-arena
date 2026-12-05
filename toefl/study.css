@@ -41,3 +41,5 @@ audio[hidden]{display:none}
 .skip{position:absolute;left:.5rem;top:.35rem;background:#fff;padding:.4rem;transform:translateY(-200%)}
 .skip:focus{transform:none}
 @media(max-width:760px){.layout{grid-template-columns:minmax(0,1fr);gap:1rem}aside{position:static}aside details{max-height:none}}
+.pages { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-block: 1.25rem; }
+.pages select { font: inherit; padding: .35rem .5rem; }
