@@ -461,7 +461,7 @@ async function render() {
     content.append(body);
     try {
       if (!cache.has(page)) {
-        cache.set(page, fetch('/ielts/rounds/' + String(page).padStart(2, '0') + '.json').then(response => {
+        cache.set(page, fetch('/ielts/rounds/' + String(page).padStart(2, '0') + '.json?v=2').then(response => {
           if (!response.ok) throw new Error('Cannot load this round');
           return response.json();
         }));

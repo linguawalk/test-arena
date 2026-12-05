@@ -72,6 +72,12 @@ def listening(round_no, project, rng, evidence):
     entrance = ("courtyard", "garden", "arcade", "car park", "station")[k % 5]
     reason = ("to give beginners individual feedback", "to leave room for the equipment",
               "to make it easier for everyone to ask questions", "to keep the demonstration area clear")[k % 4]
+    fee_rule = (
+        ("When the participant arrives", "There’s no deposit, but pay the full fee when you arrive."),
+        ("When the participant registers", "We’ll ask you to pay when you register. There’s nothing to pay at the venue."),
+        ("After the session finishes", "You don’t need to pay when you book or arrive. We collect the fees at the end."),
+    )
+    fee_answer, fee_line = fee_rule[k % len(fee_rule)]
     p1 = lesson("Part 1 · Booking an introductory session", audio=record(
         f"Good morning, this is {name} at the information desk. How can I help?",
         f"I’m looking at your introductory session on {topic.lower()}. The flyer says {other_day}, but the online calendar says {day}. Which is right?",
@@ -79,7 +85,7 @@ def listening(round_no, project, rng, evidence):
         "Thanks. Is there still a charge, and how much time should I allow for the session itself?",
         f"It costs {fee} pounds. The information sheet says an hour, but that includes a break afterwards. The session takes {length} minutes. Please bring a {item}. We’ll provide the worksheet and anything needed for the demonstration.",
         "How do I get into the building? And I’m completely new to the subject. Would I get much chance to speak to the person running it?",
-        f"Use the entrance from the {entrance}; the door facing the main road will be locked. And yes, we cap the session at {capacity} participants {reason}. During the session we’ll explain the approach and show how it works. To register, {register_phrase}. There’s no deposit, but pay the full fee when you arrive.",
+        f"Use the entrance from the {entrance}; the door facing the main road will be locked. And yes, we cap the session at {capacity} participants {reason}. During the session we’ll explain the approach and show how it works. To register, {register_phrase}. {fee_line}",
         f"That sounds good. I wondered if I should bring my own equipment, but I’ll just bring the {item} you mentioned. Thanks for clearing up the day.",
     ), groups=[
         task("Booking form", "forms", [
@@ -94,7 +100,8 @@ def listening(round_no, project, rng, evidence):
             select(rng, "Which entrance should the caller use?", f"The entrance from the {entrance}", ["The entrance on the main road", "The entrance next to the staff office"], "정문 방향의 문이 잠긴다는 말과 실제 이용할 출입구를 구분합니다."),
             select(rng, "Why is the number of participants limited?", reason.capitalize(), ["To finish before another booking", "To keep enough places for members"], f"정원을 언급한 직후 그 이유를 설명합니다. {reason.capitalize()}."),
             select(rng, "How should the caller register?", f"Use the {registration}" if registration != "email" else "Send an email", [value for key, value in [("email", "Send an email"), ("website", "Use the website"), ("reception", "Use the reception desk"), ("telephone", "Use the telephone")] if key != registration][:2], "To register 다음에 나오는 방식을 고릅니다."),
-            select(rng, "When is the fee due?", "When the participant arrives", ["When the participant registers", "After the session finishes"], "예약금이 없으며 도착 시 전액을 낸다고 말합니다."),
+            select(rng, f"When is the fee for the {topic.lower()} session due?", fee_answer,
+                   [label for label, _ in fee_rule if label != fee_answer], "예약과 실제 결제 시점을 구분하세요. " + fee_line),
         ]),
     ])
 
@@ -212,12 +219,16 @@ def reading_a(project, round_no, rng, evidence):
     team = teams[(round_no - 1) % 4]
     weeks = 4 + round_no % 9
     before, after = 23 + round_no, 39 + round_no + round_no % 12
+    reported_weeks = weeks if round_no % 2 else weeks + 2
+    published_blank = round_no % 3 != 0
+    report_sheet = ("The final report included the coding rules and a blank observation sheet."
+                    if published_blank else "The final report reproduced the coding rules but omitted the observation sheet.")
     paragraphs = [
         f"{problem}. The {team} was asked to examine the issue, following a series of complaints about existing arrangements. Its first step was to observe what normally happened at {site}. One detail caught the observers’ attention. {observed}. The team did not notify regular users of the exact dates of those observations. There was concern that a public announcement might encourage people to alter their behaviour briefly, leaving the researchers with an unusually favourable picture of an ordinary week.",
         f"The intervention selected for assessment was {method}. {mechanism}. One reason for choosing the intervention was that staff could introduce it without rebuilding the site. The original arrangements remained in place during the baseline period so they could be compared with the revised arrangement later. Staff used the same definition of each recorded event throughout the study, even when field workers suggested a broader definition halfway through the project.",
         f"The primary measure was {metric}. The observations for the published analysis covered {weeks} weeks in total. The initial figure was {before}, and after the change the comparable figure was {after}. The researchers did not recruit extra staff during the second period, so changes in staffing were unlikely to explain the difference. However, other explanations remained possible. The report therefore described an association and called for a study that would test the proposed cause.",
         f"{limit}. There was also a concern about how the primary measure should be interpreted. {caution}. One reviewer proposed repeating the trial at a different site before expanding the scheme. Another suggested keeping the same site and changing the observation schedule. Both approaches would extend the evidence, but they would answer different questions. A new location would tell us something about how broadly the findings apply. A revised schedule might show whether daily or seasonal patterns had affected the original result.",
-        "The final report included the coding rules and a blank observation sheet. That made the study easier to repeat and allowed readers to see what had been counted. The researchers nevertheless advised against treating the new figure as a performance target. Once a measure becomes a target, staff may spend more effort improving the figure than addressing the problem that originally made the measure useful. The distinction is important for any organisation considering wider use of the scheme.",
+        f"{report_sheet} The rules allowed readers to see what had been counted and made the study easier to repeat. The researchers nevertheless advised against treating the new figure as a performance target. Once a measure becomes a target, staff may spend more effort improving the figure than addressing the problem that originally made the measure useful. The distinction is important for any organisation considering wider use of the scheme.",
     ]
     return passage(f"{topic} · A local trial", paragraphs, [
         task("Understand the study", "mc", [
@@ -231,12 +242,14 @@ def reading_a(project, round_no, rng, evidence):
         task("Check the facts", "tf", [
             judge(f"The {team} observed the existing situation before introducing the change.", "True", "첫 문단의 first step 설명이 진술과 일치합니다."),
             judge("The team changed the definition of the recorded events during the study.", "False", "둘째 문단은 도중에 제안이 있었지만 같은 정의를 유지했다고 합니다."),
-            judge(f"The published analysis was based on {weeks} weeks of observation.", "True", f"셋째 문단에 {weeks}주라고 명시됩니다."),
+            judge(f"The published analysis was based on {reported_weeks} weeks of observation.", "True" if weeks == reported_weeks else "False", f"셋째 문단의 실제 관찰 기간은 {weeks}주입니다."),
             judge("The research team received funding from a private foundation.", "Not Given", "연구비 출처는 지문에 나와 있지 않습니다."),
-            judge("The final report provided a blank observation sheet.", "True", "마지막 문단 첫 문장에서 관찰 기록지를 포함했다고 설명합니다."),
+            judge("The final report provided a blank observation sheet.", "True" if published_blank else "False",
+                  "마지막 문단 첫 문장에서 관찰 기록지를 포함했다고 설명합니다." if published_blank else
+                  "마지막 문단 첫 문장에서 관찰 기록지를 제외했다고 설명합니다."),
         ], "Choose TRUE if the statement agrees with the text, FALSE if it contradicts the text, or NOT GIVEN if the text does not say."),
         task("Complete the study summary", "summary", [
-            fill("The trial was conducted at ___.", site.removeprefix("a ").removeprefix("an "), f"첫 문단에서 관찰 장소를 {site}(으)로 밝힙니다.", site),
+            fill("Trial location: ___", site.removeprefix("a ").removeprefix("an "), f"첫 문단에서 관찰 장소를 {site}(으)로 밝힙니다.", site),
             fill("The main measure was ___.", metric, f"primary measure 뒤의 {metric}이 측정 지표입니다."),
             fill("The figure before the change was ___.", str(before), f"initial figure의 값은 {before}입니다."),
             fill("The comparable figure after the change was ___.", str(after), f"변경 후 대응하는 값은 {after}입니다."),
@@ -366,15 +379,21 @@ def writing_a(project, round_no):
             "That comparison is followed by publication. In the last stage, the team reports both the findings and the procedure used to obtain them, so readers can distinguish the basis of the evaluation from the result."
         )
     elif kind == "plans":
-        before = ["Storage", "Display", "Meeting room", "Reception"]
-        after = ["Workshop", "Display", "Quiet room", "Reception"]
-        visual = {"kind": kind, "labels": ["North west", "North east", "South west", "South east"], "before": before, "after": after}
+        previous_rooms = ["Storage", "Display", "Meeting room", "Reception"]
+        revised_rooms = ["Workshop", "Display", "Quiet room", "Reception"]
+        shift = (round_no // 6) % 4
+        before = previous_rooms[shift:] + previous_rooms[:shift]
+        after = revised_rooms[shift:] + revised_rooms[:shift]
+        directions = ["north-west", "north-east", "south-west", "south-east"]
+        storage, display, meeting, reception = [directions[before.index(room)] for room in previous_rooms]
+        visual = {"kind": kind, "labels": directions, "before": before, "after": after}
         prompt = f"The plans show {site} before and after a redesign for a public programme on {topic.lower()}."
         model = (
             f"The two plans show how {site} was rearranged for a public programme on {topic.lower()}. "
-            "Overall, the rooms on the eastern side retained their earlier functions, whereas both rooms in the western half were given new uses. The plans show a reallocation of existing areas, with the same four positions in both layouts.\n\n"
-            "The most substantial change in the northern half occurred in the north-west corner. This location originally contained the storage area, but the revised plan shows a workshop in its place. Across from it, the display remains in the north-east corner.\n\n"
-            "The southern half shows a similar contrast. The former meeting room in the south-west was converted into a quiet room, while reception continues to occupy the south-east corner. Consequently, the display and reception remain on the same side of the building, and the workshop and quiet room now occupy the two spaces opposite them. The plans do not indicate any additional rooms outside this four-room arrangement."
+            "Overall, two of the four rooms were given new uses, while the display and reception retained their previous locations. The plans show a reallocation of existing areas, with the same four positions in both layouts.\n\n"
+            f"One change occurred in the {storage} corner. This location originally contained the storage area, but the revised plan shows a workshop in its place. The display, by contrast, remains in the {display} corner. The map therefore identifies the workshop as a new use within an existing space.\n\n"
+            f"The former meeting room in the {meeting} was converted into a quiet room, while reception continues to occupy the {reception} corner. "
+            "The workshop and quiet room replace different facilities: one takes over a space used for storage, while the other takes over a room previously used for meetings. The plans do not indicate any additional rooms outside this four-room arrangement."
         )
     else:
         labels = ["2021", "2022", "2023", "2024"] if kind in {"line", "table"} else ["North", "East", "South", "West"]
@@ -454,15 +473,32 @@ def writing_b(project, round_no, evidence):
 
 def speaking(project, round_no):
     topic, problem, method, mechanism, limit, metric, site, policy = project
+    everyday = (
+        ("Do you often try new activities near where you live?",
+         "I do occasionally. I tend to go to short events on a Saturday afternoon because I can see whether I like an activity before signing up for a full course."),
+        ("What kind of place do you like to visit in your free time?",
+         "I like small exhibitions. They’re usually quiet, and I can look closely at something without feeling I have to follow a group."),
+        ("Have you ever taken a class outside a school or university?",
+         "Yes, I took a short photography class in a library. It was useful because we went outside and tried the techniques straight away."),
+        ("How do you usually hear about events in your neighbourhood?",
+         "Usually a friend tells me about them. I also check the noticeboard at the library when I return a book."),
+        ("What did you enjoy learning when you were younger?",
+         "I liked learning how things fitted together. I didn’t always understand the instructions, but I enjoyed trying again when the first attempt failed."),
+        ("Do you normally make plans for the weekend in advance?",
+         "I make one plan in advance and leave the rest open. That way I have something to look forward to without filling every hour."),
+        ("Do you prefer organised tours or visiting places on your own?",
+         "I prefer going on my own unless the place is very unfamiliar. A guide is helpful when there are details I would otherwise walk past."),
+        ("Do you ever ask other people to show you how to do something?",
+         "Yes, particularly if I need to use unfamiliar equipment. A short demonstration saves me time and gives me a chance to ask about safety."),
+    )
     part_1 = [
-        (f"Have you ever learnt anything about {topic.lower()}?",
-         f"Yes, I became curious about {topic.lower()} after reading a short article about it. I looked for an example near where I live because that made the topic easier to understand."),
+        everyday[(round_no - 1) % len(everyday)],
         ("How do you usually learn about a new topic?",
          "I start with a brief explanation and write down one thing I still don’t understand. Then I look for a practical example, which gives me something more concrete to remember."),
         ("Do you prefer learning alone or with other people?",
          "I usually read by myself first, so I can go at my own pace. Afterwards I like discussing what I found because other people often notice details I missed."),
-        ("Would you like to learn more about the subject in the future?",
-         f"Yes, especially if I could visit {site}. Seeing how the work is done would be more helpful than simply reading another description."),
+        (f"If you could visit {site}, what would you want to learn there?",
+         f"I’d ask what staff are doing about {topic.lower()}. Seeing how the work is done would be more helpful than simply reading another description."),
     ]
     cue = (f"Describe a practical idea you heard about related to {topic.lower()}.\n\n"
            "You should say:\n• where you heard about it\n• what problem it aimed to solve\n"
