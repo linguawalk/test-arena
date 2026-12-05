@@ -1,0 +1,32 @@
+{
+  "listening": {
+    "mc": 320,
+    "matching": 320,
+    "map": 200,
+    "forms": 520,
+    "sentence": 120,
+    "short": 120
+  },
+  "reading": {
+    "mc": 160,
+    "tf": 200,
+    "yn": 160,
+    "information": 160,
+    "headings": 160,
+    "features": 200,
+    "endings": 120,
+    "sentence": 120,
+    "summary": 160,
+    "diagram": 80,
+    "short": 80
+  },
+  "writing": {
+    "task-1": 40,
+    "task-2": 40
+  },
+  "speaking": {
+    "part-1": 40,
+    "part-2": 40,
+    "part-3": 40
+  }
+}
