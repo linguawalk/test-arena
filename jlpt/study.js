@@ -42,7 +42,11 @@ const gradeNav = document.querySelector('#levels');
 const typeNav = document.querySelector('#types');
 const menu = document.querySelector('#menu');
 const mobile = matchMedia('(max-width: 760px)');
+const pageSize = 10;
+const loaded = new Map();
+const format = count => count.toLocaleString('ko-KR');
 let playback;
+let renderVersion = 0;
 
 function el(tag, text, attrs = {}) {
   const element = document.createElement(tag);
@@ -61,21 +65,10 @@ function disclosure(label, child) {
   return panel;
 }
 
-function parse(raw) {
-  const bank = new Map();
-  for (const row of raw.trim().split(/\r?\n/)) {
-    if (!row || row.startsWith('#')) continue;
-    const [level, type, prompt, answer, wrongA, wrongB, wrongC, note, source] = row.split('|');
-    const key = level + '/' + type;
-    if (!bank.has(key)) bank.set(key, []);
-    const questions = bank.get(key);
-    const options = [answer, wrongA, wrongB, wrongC].filter(Boolean);
-    // Use a stable order across visits and distribute the position of the correct answer.
-    const offset = (bank.size * 7 + questions.length * 3) % options.length;
-    questions.push({ prompt, answer, options: [...options.slice(offset), ...options.slice(0, offset)],
-      note, source: source?.replaceAll('\\n', '\n') });
-  }
-  return bank;
+async function getJSON(path) {
+  const response = await fetch('/jlpt/' + path);
+  if (!response.ok) throw new Error('JLPT practice unavailable');
+  return response.json();
 }
 
 function stopAudio() {
@@ -158,10 +151,24 @@ function exercise(item, index, type, isListening) {
   return panel;
 }
 
-function render(bank) {
+function pagination(route, page, totalPages, position) {
+  const nav = el('nav', undefined, { class: 'pages', 'aria-label': position + ' 문제 페이지 이동' });
+  if (page > 1) nav.append(a('이전', route + '/' + (page - 1)));
+  const select = el('select', undefined, { 'aria-label': '문제 페이지' });
+  for (let i = 1; i <= totalPages; i++) select.append(el('option', i + ' / ' + totalPages + '쪽', { value: i }));
+  select.value = page;
+  select.onchange = () => { location.hash = route + '/' + select.value; };
+  nav.append(select);
+  if (page < totalPages) nav.append(a('다음', route + '/' + (page + 1)));
+  return nav;
+}
+
+async function render(counts) {
   if (location.hash === '#content') return;
-  const [requested, selected] = location.hash.slice(1).split('/');
+  const stamp = ++renderVersion;
+  const [requested, selected, requestedPage] = location.hash.slice(1).split('/');
   const grade = Object.hasOwn(levels, requested) ? requested : 'N5';
+  const gradeCounts = counts[grade];
   stopAudio();
   main.replaceChildren();
   gradeNav.replaceChildren();
@@ -174,52 +181,73 @@ function render(bank) {
   let topic;
   for (const [key, [title, types]] of Object.entries(sections)) {
     const heading = el('p');
-    heading.append(a(title, grade + '/' + key));
+    const sectionLink = a(title, grade + '/' + key);
+    if (key === selected) sectionLink.setAttribute('aria-current', 'page');
+    heading.append(sectionLink);
     typeNav.append(heading);
     for (const [type, [label, tip, grades]] of Object.entries(types)) {
       if (!grades.includes(grade[1])) continue;
       const anchor = a(label, grade + '/' + type);
       if (type === selected) {
         anchor.setAttribute('aria-current', 'page');
-        topic = { label, tip, listening: key === 'listening', questions: bank.get(grade + '/' + type) };
+        topic = { label, tip, listening: key === 'listening', count: gradeCounts[type] };
       }
       typeNav.append(anchor);
     }
   }
-  if (topic?.questions?.length) {
-    main.append(el('h1', grade + ' ' + topic.label), el('p', topic.tip, { class: 'tip' }));
-    topic.questions.forEach((item, index) => main.append(exercise(item, index, selected, topic.listening)));
+  if (mobile.matches) menu.open = false;
+  if (topic?.count) {
+    const route = grade + '/' + selected;
+    const pages = Math.ceil(topic.count / pageSize);
+    const page = /^\d+$/.test(requestedPage) ? Math.max(1, Math.min(pages, Number(requestedPage))) : 1;
+    const first = (page - 1) * pageSize;
+    const body = el('div');
+    body.append(el('p', '문항을 불러오는 중입니다.', { role: 'status' }));
+    main.append(el('h1', grade + ' ' + topic.label), el('p', topic.tip, { class: 'tip' }),
+      el('p', '총 ' + format(topic.count) + '문항 · 문제 ' + (first + 1) + '–' + Math.min(first + pageSize, topic.count)),
+      pagination(route, page, pages, '상단'), body, pagination(route, page, pages, '하단'));
+    try {
+      if (!loaded.has(route)) loaded.set(route, getJSON('practice/' + grade + '-' + selected + '.json'));
+      const questions = await loaded.get(route);
+      if (stamp !== renderVersion) return;
+      body.replaceChildren(...questions.slice(first, first + pageSize)
+        .map((item, index) => exercise(item, first + index, selected, topic.listening)));
+    } catch {
+      loaded.delete(route);
+      if (stamp !== renderVersion) return;
+      body.replaceChildren(el('p', '문항을 불러오지 못했습니다. 페이지를 새로고침해 주세요.', { role: 'status' }));
+    }
   } else {
     const area = Object.hasOwn(sections, selected) ? selected : '';
+    const shownTypes = area ? Object.keys(sections[area][1]) : Object.keys(gradeCounts);
+    const shownCount = shownTypes.reduce((sum, type) => sum + (gradeCounts[type] ?? 0), 0);
     main.append(el('h1', 'JLPT ' + grade + (area ? ' ' + sections[area][0] : ' 연습')),
-      el('p', levels[grade] + '을 연습합니다. 풀어볼 출제 유형을 선택하세요.'));
+      el('p', levels[grade] + ' · ' + format(shownCount) + '문항. 풀어볼 출제 유형을 선택하세요.'));
     for (const [key, [title, types]] of Object.entries(sections)) {
       if (area && key !== area) continue;
       main.append(el('h2', title));
       const list = el('ul', undefined, { class: 'type-list' });
       for (const [type, [label, , grades]] of Object.entries(types)) {
         if (!grades.includes(grade[1])) continue;
-        const count = bank.get(grade + '/' + type)?.length ?? 0;
+        const count = gradeCounts[type] ?? 0;
         const li = el('li');
-        li.append(a(label, grade + '/' + type), el('span', count + '문항'));
+        li.append(a(label, grade + '/' + type), el('span', format(count) + '문항'));
         list.append(li);
       }
       main.append(list);
     }
-    if (!area) main.append(el('a', 'JLPT 공식 출제 구성', { href: 'https://www.jlpt.jp/guideline/testsections.html' }));
+    if (!area) main.append(el('p', '같은 주제나 표현을 다른 문맥과 유형으로 다시 연습할 수 있습니다. 청해는 브라우저의 일본어 음성으로 재생합니다.'),
+      el('a', 'JLPT 공식 출제 구성', { href: 'https://www.jlpt.jp/guideline/testsections.html' }));
   }
-  if (mobile.matches) menu.open = false;
   main.focus({ preventScroll: true });
   window.scrollTo(0, 0);
 }
 
 try {
-  const response = await fetch('/jlpt/bank.txt');
-  if (!response.ok) throw new Error('Practice bank unavailable');
-  const bank = parse(await response.text());
+  const counts = await getJSON('counts.json');
   mobile.addEventListener('change', ({ matches }) => { menu.open = !matches; });
-  addEventListener('hashchange', () => render(bank));
-  render(bank);
+  addEventListener('hashchange', () => render(counts));
+  render(counts);
 } catch {
   main.replaceChildren(el('p', '문제를 불러오지 못했습니다. 새로고침해 주세요.', { role: 'status' }));
 }
