@@ -1,0 +1,22 @@
+[
+{"type":"answer","prompt":"你愿意和朋友一起去体育馆吗？你们会做什么？为什么？","model":"我愿意和朋友一起去体育馆。我们可以先踢球，然后找个地方聊聊天。我喜欢和朋友一起出门，因为有人可以一起商量。","exact":false,"note":"첫 문장에 입장을 밝힌 뒤 이유와 구체적인 예를 들어 마무리하세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意和朋友一起去水果店吗？你们会做什么？为什么？","model":"我愿意和朋友一起去水果店。我们可以先买苹果，然后找个地方聊聊天。我喜欢和朋友一起出门，因为有人可以一起商量。","exact":false,"note":"첫 문장에 입장을 밝힌 뒤 이유와 구체적인 예를 들어 마무리하세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意和朋友一起去火车站吗？你们会做什么？为什么？","model":"我愿意和朋友一起去火车站。我们可以先接朋友，然后找个地方聊聊天。我喜欢和朋友一起出门，因为有人可以一起商量。","exact":false,"note":"첫 문장에 입장을 밝힌 뒤 이유와 구체적인 예를 들어 마무리하세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去学校和朋友见面吗？见面以后你们会做什么？","model":"我愿意去学校见朋友。我们可以一起读课文，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去咖啡店和朋友见面吗？见面以后你们会做什么？","model":"我愿意去咖啡店见朋友。我们可以一起喝咖啡，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去家里和朋友见面吗？见面以后你们会做什么？","model":"我愿意去家里见朋友。我们可以一起吃饭，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去商场和朋友见面吗？见面以后你们会做什么？","model":"我愿意去商场见朋友。我们可以一起买鞋，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去菜市场和朋友见面吗？见面以后你们会做什么？","model":"我愿意去菜市场见朋友。我们可以一起买鸡蛋，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去博物馆和朋友见面吗？见面以后你们会做什么？","model":"我愿意去博物馆见朋友。我们可以一起参观博物馆，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去酒店和朋友见面吗？见面以后你们会做什么？","model":"我愿意去酒店见朋友。我们可以一起送行李，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去医院和朋友见面吗？见面以后你们会做什么？","model":"我愿意去医院见朋友。我们可以一起看医生，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去图书馆和朋友见面吗？见面以后你们会做什么？","model":"我愿意去图书馆见朋友。我们可以一起还书，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去游泳馆和朋友见面吗？见面以后你们会做什么？","model":"我愿意去游泳馆见朋友。我们可以一起游泳，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去朋友家和朋友见面吗？见面以后你们会做什么？","model":"我愿意去朋友家见朋友。我们可以一起过生日，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去奶茶店和朋友见面吗？见面以后你们会做什么？","model":"我愿意去奶茶店见朋友。我们可以一起买牛奶，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去公园和朋友见面吗？见面以后你们会做什么？","model":"我愿意去公园见朋友。我们可以一起喝水，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去快递站和朋友见面吗？见面以后你们会做什么？","model":"我愿意去快递站见朋友。我们可以一起寄东西，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去体育馆和朋友见面吗？见面以后你们会做什么？","model":"我愿意去体育馆见朋友。我们可以一起踢球，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去火车站和朋友见面吗？见面以后你们会做什么？","model":"我愿意去火车站见朋友。我们可以一起接朋友，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null},
+{"type":"answer","prompt":"你愿意去电影院和朋友见面吗？见面以后你们会做什么？","model":"我愿意去电影院见朋友。我们可以一起看电影，时间够的话，还能聊聊这一周的事。","exact":false,"note":"선택을 먼저 밝히고, 함께 할 행동과 이유를 덧붙이세요.","audio":[],"source":"","images":[],"minimum":0,"chart":null}
+]

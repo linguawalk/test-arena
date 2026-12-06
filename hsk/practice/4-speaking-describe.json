@@ -1,0 +1,12 @@
+[
+{"type":"describe","prompt":"请看图示，说说发生了什么，并补充一个合理的细节。","model":"一位旅客带着行李去站台找自己的车。","exact":false,"note":"그림에 표현된 사람이나 사물, 행동, 장소를 짚고 자연스러운 세부 묘사를 하나 덧붙이세요.","audio":[],"source":"","images":["🚉 🧳"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请看图示，说说发生了什么，并补充一个合理的细节。","model":"有人正在给公园里的小树浇水。","exact":false,"note":"그림에 표현된 사람이나 사물, 행동, 장소를 짚고 자연스러운 세부 묘사를 하나 덧붙이세요.","audio":[],"source":"","images":["🌳 💧"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请看图示，说说发生了什么，并补充一个合理的细节。","model":"两位同学在学校整理准备交换的书。","exact":false,"note":"그림에 표현된 사람이나 사물, 행동, 장소를 짚고 자연스러운 세부 묘사를 하나 덧붙이세요.","audio":[],"source":"","images":["📚 🏫"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请根据图示描述主要活动，并说明你认为接下来可能发生什么。","model":"游客在海边停下来阅读一块提示牌。一位游客转向身后的同伴，似乎在商量接下来走哪条路。","exact":false,"note":"예시로 관찰 내용을 점검한 뒤, 앞으로 일어날 일과 그 근거를 한 문장 더 말하세요.","audio":[],"source":"","images":["🌊 🪧 🚶"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请根据图示描述主要活动，并说明你认为接下来可能发生什么。","model":"一群人在学习做汤。厨师先把材料放在桌上，再请参加者按步骤操作。","exact":false,"note":"예시로 관찰 내용을 점검한 뒤, 앞으로 일어날 일과 그 근거를 한 문장 더 말하세요.","audio":[],"source":"","images":["🧑‍🍳 🍲 🥣"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请根据图示描述主要活动，并说明你认为接下来可能发生什么。","model":"等车的人撑着雨伞站在公交站旁。公交车已经进站，有人准备先收伞再上车。","exact":false,"note":"예시로 관찰 내용을 점검한 뒤, 앞으로 일어날 일과 그 근거를 한 문장 더 말하세요.","audio":[],"source":"","images":["🚏 ☔ 🚌"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请根据图示描述主要活动，并说明你认为接下来可能发生什么。","model":"老师在教孩子们怎样把借来的书放回正确的书架。有个孩子拿着书，正在看书架上的号码。","exact":false,"note":"예시로 관찰 내용을 점검한 뒤, 앞으로 일어날 일과 그 근거를 한 문장 더 말하세요.","audio":[],"source":"","images":["📚 🧒 🧑‍🏫"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请根据图示描述主要活动，并说明你认为接下来可能发生什么。","model":"顾客在水果店里挑选苹果。店员把苹果放上秤，顾客抬头看着标价。","exact":false,"note":"예시로 관찰 내용을 점검한 뒤, 앞으로 일어날 일과 그 근거를 한 문장 더 말하세요.","audio":[],"source":"","images":["🏪 🍎 ⚖️"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请根据图示描述主要活动，并说明你认为接下来可能发生什么。","model":"两个人在检查自行车。其中一个扶住车身，另一个用工具调节车轮旁边的部件。","exact":false,"note":"예시로 관찰 내용을 점검한 뒤, 앞으로 일어날 일과 그 근거를 한 문장 더 말하세요.","audio":[],"source":"","images":["🚲 🔧 🪛"],"minimum":0,"chart":null},
+{"type":"describe","prompt":"请根据图示描述主要活动，并说明你认为接下来可能发生什么。","model":"旅客带着箱子在站台等火车。有人看着时间，好像担心列车会晚到。","exact":false,"note":"예시로 관찰 내용을 점검한 뒤, 앞으로 일어날 일과 그 근거를 한 문장 더 말하세요.","audio":[],"source":"","images":["🧳 🚆 🕰️"],"minimum":0,"chart":null}
+]

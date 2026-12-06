@@ -17,9 +17,13 @@ const gradeNav = document.querySelector('#levels');
 const typeNav = document.querySelector('#types');
 const menu = document.querySelector('#menu');
 const mobile = matchMedia('(max-width: 760px)');
+const pageSize = 10;
+const files = new Map();
+const number = count => count.toLocaleString('ko-KR');
 let activePlayback;
 let activeRecorder;
 let reviewURLs = [];
+let renderVersion = 0;
 
 function node(tag, text, attributes = {}) {
   const element = document.createElement(tag);
@@ -225,9 +229,28 @@ function exercise(item, id, area, number) {
   return panel;
 }
 
-function render(bank) {
+async function loadJSON(path) {
+  const response = await fetch('/hsk/' + path);
+  if (!response.ok) throw new Error('Practice unavailable');
+  return response.json();
+}
+
+function pagination(route, current, pages, position) {
+  const nav = node('nav', undefined, { class: 'pages', 'aria-label': position + ' 문제 페이지 이동' });
+  if (current > 1) nav.append(link('이전', route + '/' + (current - 1)));
+  const select = node('select', undefined, { 'aria-label': '문제 페이지' });
+  for (let i = 1; i <= pages; i++) select.append(node('option', i + ' / ' + pages + '쪽', { value: i }));
+  select.value = current;
+  select.onchange = () => { location.hash = route + '/' + select.value; };
+  nav.append(select);
+  if (current < pages) nav.append(link('다음', route + '/' + (current + 1)));
+  return nav;
+}
+
+async function render(bank) {
   if (location.hash === '#content') return;
-  const [requested, area, type] = location.hash.slice(1).split('/');
+  const stamp = ++renderVersion;
+  const [requested, area, type, pageText] = location.hash.slice(1).split('/');
   const level = levels.includes(requested) ? requested : '1';
   const groups = bank[level];
   stopAudio();
@@ -243,52 +266,72 @@ function render(bank) {
     gradeNav.append(tab);
   }
   let selected;
-  for (const [key, items] of Object.entries(groups)) {
+  for (const [key, counts] of Object.entries(groups)) {
     const [areaLabel, typeLabels] = areas[key];
     const heading = node('p'), areaLink = link(areaLabel, level + '/' + key);
     if (key === area && !type) areaLink.setAttribute('aria-current', 'page');
     heading.append(areaLink);
     typeNav.append(heading);
-    for (const kind of new Set(items.map(item => item.type))) {
+    for (const [kind, count] of Object.entries(counts)) {
       const typeLink = link(typeLabels[kind], level + '/' + key + '/' + kind);
       if (key === area && kind === type) {
         typeLink.setAttribute('aria-current', 'page');
-        selected = { label: typeLabels[kind], items: items.filter(item => item.type === kind) };
+        selected = { label: typeLabels[kind], count };
       }
       typeNav.append(typeLink);
     }
   }
+  if (mobile.matches) menu.open = false;
   if (selected) {
-    content.append(node('h1', labelFor(level) + ' ' + selected.label), node('p', selected.items.length + '문항'));
-    selected.items.forEach((item, i) => content.append(exercise(item, 'answer-' + i, area, i + 1)));
+    const route = level + '/' + area + '/' + type;
+    const pages = Math.ceil(selected.count / pageSize);
+    const page = /^\d+$/.test(pageText) ? Math.max(1, Math.min(pages, Number(pageText))) : 1;
+    const start = (page - 1) * pageSize;
+    const body = node('div');
+    body.append(node('p', '문항을 불러오는 중입니다.', { role: 'status' }));
+    content.append(node('h1', labelFor(level) + ' ' + selected.label),
+      node('p', '총 ' + number(selected.count) + '문항 · 문제 ' + (start + 1) + '–' + Math.min(start + pageSize, selected.count)));
+    if (pages > 1) content.append(pagination(route, page, pages, '상단'));
+    content.append(body);
+    if (pages > 1) content.append(pagination(route, page, pages, '하단'));
+    try {
+      if (!files.has(route)) files.set(route, loadJSON('practice/' + [level, area, type].join('-') + '.json'));
+      const questions = await files.get(route);
+      if (stamp !== renderVersion) return;
+      body.replaceChildren(...questions.slice(start, start + pageSize).map((item, index) =>
+        exercise(item, 'answer-' + (start + index), area, start + index + 1)));
+    } catch {
+      files.delete(route);
+      if (stamp !== renderVersion) return;
+      body.replaceChildren(node('p', '문항을 불러오지 못했습니다. 새로고침해 주세요.', { role: 'status' }));
+    }
   } else {
     const viewingArea = Object.hasOwn(groups, area);
+    const entries = viewingArea ? [[area, groups[area]]] : Object.entries(groups);
+    const total = entries.flatMap(([,counts]) => Object.values(counts)).reduce((sum, count) => sum + count, 0);
     content.append(node('h1', 'HSK ' + labelFor(level) + (viewingArea ? ' ' + areas[area][0] : ' 연습')),
-      node('p', '영역별 10문항입니다. 연습할 출제 유형을 선택하세요.'));
-    for (const [key, items] of Object.entries(groups)) {
+      node('p', '총 ' + number(total) + '문항. 연습할 출제 유형을 선택하세요.'));
+    for (const [key, counts] of entries) {
       if (viewingArea && key !== area) continue;
       const [heading, types] = areas[key];
       const list = node('ul', undefined, { class: 'type-list' });
       content.append(node('h2', heading), list);
-      for (const kind of new Set(items.map(item => item.type))) {
+      for (const [kind, count] of Object.entries(counts)) {
         const li = node('li');
         li.append(link(types[kind], level + '/' + key + '/' + kind),
-          node('span', items.filter(item => item.type === kind).length + '문항'));
+          node('span', number(count) + '문항'));
         list.append(li);
       }
     }
-    if (!viewingArea) content.append(node('p', '듣기와 말하기 발문은 기기의 음성을 사용합니다. 말하기 녹음과 작성한 답안은 페이지를 이동하면 초기화됩니다.'),
+    if (!viewingArea) content.append(node('p', '같은 지문이나 상황에 다른 질문을 붙인 연습이 포함됩니다. 듣기와 말하기 발문은 기기의 음성을 사용합니다.'),
       node('a', 'HSK 공식 시험 구성', { href: 'https://www.chinesetest.cn/hsk' }));
   }
-  if (mobile.matches) menu.open = false;
   content.focus({ preventScroll: true });
   window.scrollTo(0, 0);
 }
 
 try {
-  const response = await fetch('/hsk/bank.json');
-  if (!response.ok) throw new Error('Practice unavailable');
-  const bank = await response.json();
+  const bank = await loadJSON('counts.json');
   mobile.addEventListener('change', ({ matches }) => { menu.open = !matches; });
   addEventListener('hashchange', () => render(bank));
   render(bank);
