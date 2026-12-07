@@ -1,0 +1,142 @@
+{
+  "1": {
+    "listening": {
+      "picture": 50,
+      "reply": 50,
+      "dialogue-picture": 50,
+      "dialogue": 50
+    },
+    "reading": {
+      "picture": 50,
+      "match": 50,
+      "fill": 50,
+      "comprehension": 50
+    }
+  },
+  "2": {
+    "listening": {
+      "picture": 50,
+      "dialogue": 100,
+      "long-dialogue": 100
+    },
+    "reading": {
+      "picture": 50,
+      "fill": 50,
+      "match": 100,
+      "comprehension": 50
+    },
+    "writing": {
+      "characters": 50,
+      "fill-characters": 50
+    }
+  },
+  "3": {
+    "listening": {
+      "picture": 100,
+      "dialogue": 100,
+      "monologue": 100
+    },
+    "reading": {
+      "match": 100,
+      "fill": 100,
+      "comprehension": 100
+    },
+    "writing": {
+      "fill-characters": 50,
+      "picture-sentence": 50
+    },
+    "speaking": {
+      "repeat": 80,
+      "describe": 50,
+      "answer": 20
+    }
+  },
+  "4": {
+    "listening": {
+      "dialogue": 140,
+      "monologue": 180
+    },
+    "reading": {
+      "fill": 100,
+      "comprehension": 150,
+      "insert": 70
+    },
+    "writing": {
+      "picture-sentence": 50,
+      "short-essay": 10
+    },
+    "speaking": {
+      "retell": 20,
+      "describe": 10,
+      "answer": 20
+    }
+  },
+  "5": {
+    "listening": {
+      "dialogue": 190,
+      "monologue": 160
+    },
+    "reading": {
+      "fill": 100,
+      "ordering": 100,
+      "comprehension": 150
+    },
+    "writing": {
+      "picture-story": 10,
+      "essay": 10
+    },
+    "speaking": {
+      "retell": 20,
+      "describe": 10,
+      "answer": 20
+    }
+  },
+  "6": {
+    "listening": {
+      "dialogue": 80,
+      "monologue": 200,
+      "interview": 120
+    },
+    "reading": {
+      "fill": 100,
+      "insert": 100,
+      "comprehension": 200
+    },
+    "writing": {
+      "practical": 10,
+      "essay": 10
+    },
+    "speaking": {
+      "retell": 20,
+      "describe": 10,
+      "answer": 20
+    }
+  },
+  "7-9": {
+    "listening": {
+      "dialogue": 100,
+      "monologue": 90,
+      "interview": 150,
+      "listen-short": 60
+    },
+    "reading": {
+      "fill": 30,
+      "comprehension": 180,
+      "insert": 50,
+      "read-short": 140
+    },
+    "writing": {
+      "chart": 10,
+      "essay": 10
+    },
+    "speaking": {
+      "read-speak": 10,
+      "listen-answer": 30,
+      "answer": 10
+    },
+    "translation": {
+      "written-translation": 20,
+      "oral-translation": 20
+    }
+  }
+}

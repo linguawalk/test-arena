@@ -1,0 +1,988 @@
+{
+  "reading": {
+    "title": "읽기",
+    "types": {
+      "complete-words": {
+        "label": "Complete the Words",
+        "ko": "단어의 빠진 글자 채우기",
+        "tip": "문단의 주제를 파악한 뒤, 왼쪽에 보이는 철자와 빈칸 주변의 문법 단서를 함께 사용하세요.",
+        "sets": [
+          {
+            "text": "Many cities plant trees along streets to reduce summer heat. The leaves prov[[0]] shade, and water released through the leaves helps cool the surrounding air. But newly planted trees req[[1]] regular watering. Without sufficient moi[[2]], their roots may not develop pro[[3]].",
+            "answers": [
+              "ide",
+              "uire",
+              "sture",
+              "perly"
+            ],
+            "notes": [
+              "provide는 복수 주어 leaves와 함께 쓰는 동사입니다.",
+              "require는 목적어 regular watering을 취합니다.",
+              "sufficient 뒤의 moisture는 수분이라는 명사입니다.",
+              "develop을 꾸미는 부사 properly가 필요합니다."
+            ],
+            "id": "complete-words-1"
+          },
+          {
+            "text": "Before an experiment begins, researchers often test their equipment on a small scale. This pre[[0]] step helps them identify problems that might otherwise affect the res[[1]]. If an instrument gives inconsistent readings, the team can adj[[2]] it before collecting the final dat[[3]].",
+            "answers": [
+              "liminary",
+              "ults",
+              "ust",
+              "a"
+            ],
+            "notes": [
+              "preliminary는 본 조사 전의 예비 단계를 가리킵니다.",
+              "the results는 실험 결과입니다.",
+              "조동사 can 뒤에는 adjust의 원형이 옵니다.",
+              "collecting the final data는 최종 자료를 수집한다는 뜻입니다."
+            ],
+            "id": "complete-words-2"
+          },
+          {
+            "text": "An old textile can reveal how people once obtained color. Some dyes came from plants, while others were extracted from minerals. To ident[[0]] a dye, a conservator may remove a tiny sam[[1]] of thread. The sample is analyzed with instruments that can det[[2]] substances invisible to the naked eye. The findings may suggest where the fabric was pro[[3]].",
+            "answers": [
+              "ify",
+              "ple",
+              "ect",
+              "duced"
+            ],
+            "notes": [
+              "to 뒤의 identify는 염료를 식별한다는 뜻입니다.",
+              "a tiny sample of thread는 실의 작은 표본입니다.",
+              "can detect는 눈에 보이지 않는 물질을 감지할 수 있다는 뜻입니다.",
+              "was produced는 직물이 생산되었다는 수동태입니다."
+            ],
+            "id": "complete-words-3"
+          }
+        ]
+      },
+      "daily-life": {
+        "label": "Read in Daily Life",
+        "ko": "일상·캠퍼스 문서 읽기",
+        "tip": "발신자, 대상, 기한과 예외를 표시하고 선택지의 재진술을 찾으세요.",
+        "sets": [
+          {
+            "text": "LIBRARY NOTICE — The east entrance will be closed for repairs on Friday. Use the west entrance between 8 a.m. and 6 p.m. Book returns can still be dropped off at the east entrance because the return slot faces the sidewalk. After 6 p.m., the building will close, but the return slot will remain available.",
+            "questions": [
+              {
+                "prompt": "What can patrons do after 6 p.m.?",
+                "options": [
+                  "Pick up an online order",
+                  "Return a book through the outside slot",
+                  "Use the west entrance",
+                  "Meet a librarian"
+                ],
+                "key": 1,
+                "note": "건물 폐관 후에도 도로 쪽 반납함은 이용 가능합니다."
+              },
+              {
+                "prompt": "Why is the east entrance closed?",
+                "options": [
+                  "The library is moving.",
+                  "Staff are preparing a tour.",
+                  "It is undergoing repairs.",
+                  "The sidewalk is being widened."
+                ],
+                "key": 2,
+                "note": "closed for repairs가 변경 이유입니다."
+              }
+            ],
+            "id": "daily-life-1"
+          },
+          {
+            "text": "To: History seminar students\nFrom: Dr. Ruiz\nOur archive visit will take place on Thursday instead of Wednesday. Meet in the archive lobby at 2:15 p.m. You don't need to print your notes, but bring your student ID. If Thursday conflicts with another course, email me by Tuesday and I will send you a short alternative assignment.",
+            "questions": [
+              {
+                "prompt": "Why does Dr. Ruiz send this message?",
+                "options": [
+                  "To change the date of a visit",
+                  "To collect printed notes",
+                  "To announce a new instructor",
+                  "To cancel the seminar"
+                ],
+                "key": 0,
+                "note": "instead of Wednesday에서 방문 요일 변경을 알 수 있습니다."
+              },
+              {
+                "prompt": "Who should email Dr. Ruiz by Tuesday?",
+                "options": [
+                  "Students without notes",
+                  "Students arriving early",
+                  "Students who have another class at the same time",
+                  "All seminar students"
+                ],
+                "key": 2,
+                "note": "Thursday가 다른 수업과 겹치는 사람에 대한 조건입니다."
+              }
+            ],
+            "id": "daily-life-2"
+          },
+          {
+            "text": "Bike Share Orientation\nNew members can attend either Saturday workshop. The 9:00 session includes a short outdoor ride; the 11:30 session takes place entirely indoors. Both sessions cover the same safety rules. Helmets are provided only for the outdoor ride. Register by 4 p.m. Friday. Walk-ins can join only if there is space.",
+            "questions": [
+              {
+                "prompt": "What is true about both workshops?",
+                "options": [
+                  "They include an outdoor ride.",
+                  "They begin at the same time.",
+                  "They provide helmets to everyone.",
+                  "They teach the same safety rules."
+                ],
+                "key": 3,
+                "note": "Both sessions cover the same safety rules가 근거입니다."
+              },
+              {
+                "prompt": "When may a person attend without registering?",
+                "options": [
+                  "When the workshop has an open place",
+                  "When they bring a helmet",
+                  "When they arrive after 11:30",
+                  "When they attend both sessions"
+                ],
+                "key": 0,
+                "note": "walk-in은 예약 없이 온 참가자이며, 빈자리가 조건입니다."
+              }
+            ],
+            "id": "daily-life-3"
+          }
+        ]
+      },
+      "academic-passage": {
+        "label": "Read an Academic Passage",
+        "ko": "학술 지문 읽기",
+        "tip": "단락의 주장과 예시를 구별하세요. 추론 정답도 지문 근거의 범위를 벗어나지 않습니다.",
+        "sets": [
+          {
+            "text": "Urban ponds are often treated as small, isolated habitats. In fact, they can form a network for insects that move between breeding sites. Ecologists tracked dragonflies at ponds of similar size and found that a pond near several others was recolonized more quickly after a dry summer. The effect was weaker when wide parking lots separated the sites. These observations suggest that planners should consider connections as well as the area of individual ponds.",
+            "questions": [
+              {
+                "prompt": "What is the main point?",
+                "options": [
+                  "Dragonflies breed only in large ponds.",
+                  "Connections among ponds affect their ecological value.",
+                  "Dry summers make all ponds permanent.",
+                  "Parking lots are ideal insect habitats."
+                ],
+                "key": 1,
+                "note": "비슷한 면적이라도 주변 수역과의 연결성이 회복 속도에 영향을 줍니다."
+              },
+              {
+                "prompt": "Why does the passage mention parking lots?",
+                "options": [
+                  "To illustrate a barrier between habitats",
+                  "To identify a source of rainfall",
+                  "To explain how researchers measured pond size",
+                  "To give an example of a breeding site"
+                ],
+                "key": 0,
+                "note": "넓은 주차장 때문에 가까운 연못의 효과가 약해졌습니다."
+              },
+              {
+                "prompt": "What can be inferred about the ponds after a dry summer?",
+                "options": [
+                  "All contained the same insects.",
+                  "Their water became warmer than parking lots.",
+                  "New individuals could arrive from other ponds.",
+                  "The nearest ponds were always the largest."
+                ],
+                "key": 2,
+                "note": "recolonized는 주변 연못에서 개체가 유입되어 다시 자리 잡는 것으로 해석할 수 있습니다."
+              }
+            ],
+            "id": "academic-passage-1"
+          },
+          {
+            "text": "Early mechanical clocks were not always used to measure precise minutes. In many medieval towns, their value lay in broadcasting shared time. A bell could tell merchants when a market opened or workers when a shift ended. People did not need to see the clock to respond to it. As clock mechanisms became more accurate, printed schedules and coordinated transportation later benefited from finer divisions of the day.",
+            "questions": [
+              {
+                "prompt": "What function of early clocks is emphasized?",
+                "options": [
+                  "They produced inexpensive printed schedules.",
+                  "They communicated a common time to many people.",
+                  "They replaced the need for market rules.",
+                  "They measured travel distance."
+                ],
+                "key": 1,
+                "note": "보이지 않는 곳에서도 종소리로 공동의 시간을 맞추는 기능이 중심입니다."
+              },
+              {
+                "prompt": "Why are merchants mentioned?",
+                "options": [
+                  "They made clock mechanisms.",
+                  "They opposed precise timekeeping.",
+                  "They kept records of local transportation.",
+                  "They illustrate how public time signals guided activities."
+                ],
+                "key": 3,
+                "note": "시장 개장 시간을 알리는 사례입니다."
+              },
+              {
+                "prompt": "What did greater accuracy eventually make easier?",
+                "options": [
+                  "Coordinating transportation",
+                  "Hearing bells at longer distances",
+                  "Building taller clocks",
+                  "Setting market prices"
+                ],
+                "key": 0,
+                "note": "후반부에 정밀한 시간 구분과 교통 일정의 조율이 연결됩니다."
+              }
+            ],
+            "id": "academic-passage-2"
+          },
+          {
+            "text": "Seeds stored in a seed bank must remain capable of growing for many years. Low temperatures help by slowing chemical reactions, but temperature is not the only factor. Moisture can damage seeds during freezing, so many species must be dried before storage. Some tropical species are an exception: their seeds die when dried. Scientists therefore preserve those plants by keeping living collections or by freezing small pieces of tissue under carefully controlled conditions.",
+            "questions": [
+              {
+                "prompt": "Why are many seeds dried?",
+                "options": [
+                  "To make them easier to count",
+                  "To prevent damage from moisture during freezing",
+                  "To begin germination",
+                  "To increase storage temperature"
+                ],
+                "key": 1,
+                "note": "수분이 동결 중 손상을 일으킬 수 있기 때문입니다."
+              },
+              {
+                "prompt": "What exception is described?",
+                "options": [
+                  "Some tropical seeds cannot survive drying.",
+                  "Some seeds cannot be kept cool.",
+                  "Tropical plants do not have tissue.",
+                  "All tropical seeds must be heated."
+                ],
+                "key": 0,
+                "note": "건조 시 죽는 열대종 종자가 예외입니다."
+              },
+              {
+                "prompt": "Why does the author mention living collections?",
+                "options": [
+                  "To explain where dried seeds are sold",
+                  "To compare different temperatures",
+                  "To provide an alternative for species that cannot be dried",
+                  "To suggest that tissue can never be frozen"
+                ],
+                "key": 2,
+                "note": "건조 보관이 어려운 식물을 보존하는 대안입니다."
+              }
+            ],
+            "id": "academic-passage-3"
+          }
+        ]
+      }
+    }
+  },
+  "listening": {
+    "title": "듣기",
+    "types": {
+      "choose-response": {
+        "label": "Listen and Choose a Response",
+        "ko": "질문에 맞는 응답 고르기",
+        "tip": "의문사와 화자의 목적을 들어 보세요. 단어가 비슷한 응답보다 말이 자연스럽게 이어지는 응답을 고릅니다.",
+        "sets": [
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "Which response best follows?",
+                "options": [
+                  "It's on the second floor.",
+                  "I thought it was due tomorrow.",
+                  "I put it in the blue folder.",
+                  "I can book it again."
+                ],
+                "key": 0,
+                "note": "Where가 묻는 접수처의 위치에 답합니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "Zira",
+                "text": "Where is the office that issues student parking permits?"
+              }
+            ],
+            "id": "choose-response-1"
+          },
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "Which response best follows?",
+                "options": [
+                  "The readings were difficult.",
+                  "Of course. I'll forward it now.",
+                  "I went to the lecture on Monday.",
+                  "It was about fifty minutes."
+                ],
+                "key": 1,
+                "note": "Could you는 슬라이드 파일을 보내 달라는 요청입니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "David",
+                "text": "Could you send me the slides from yesterday's lecture?"
+              }
+            ],
+            "id": "choose-response-2"
+          },
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "Which response best follows?",
+                "options": [
+                  "She studies chemistry.",
+                  "Yes, I have the keys.",
+                  "The front desk is still open.",
+                  "Try signing in with your university account."
+                ],
+                "key": 3,
+                "note": "로그인할 수 없다는 말에 대학 계정으로 로그인하라는 해결책이 자연스럽습니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "Mark",
+                "text": "I can't log in to the course portal."
+              }
+            ],
+            "id": "choose-response-3"
+          }
+        ]
+      },
+      "conversation": {
+        "label": "Listen to a Conversation",
+        "ko": "캠퍼스 대화 이해",
+        "tip": "대화 초반에 누가 무엇을 해결하려는지 파악하고, 마지막에 정해진 행동을 확인하세요.",
+        "sets": [
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "Why does the student speak with the employee?",
+                "options": [
+                  "To reserve an item",
+                  "To report damaged equipment",
+                  "To find an instructor",
+                  "To request a refund"
+                ],
+                "key": 0,
+                "note": "프로젝터 대여 예약을 문의합니다."
+              },
+              {
+                "prompt": "What does the employee suggest?",
+                "options": [
+                  "Buying a cable",
+                  "Picking up the projector Thursday afternoon",
+                  "Moving the presentation",
+                  "Bringing an additional form"
+                ],
+                "key": 1,
+                "note": "Thursday after two에 미리 가져가라고 합니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "Zira",
+                "text": "Hi. I need to borrow a portable projector for a presentation at nine on Friday. Can I reserve one?"
+              },
+              {
+                "speaker": "David",
+                "text": "Yes, but our desk opens at ten that morning. Could you pick it up on Thursday after two instead?"
+              },
+              {
+                "speaker": "Zira",
+                "text": "I can come at three. Do I need anything besides my student card?"
+              },
+              {
+                "speaker": "David",
+                "text": "Just the card. I’ll set aside a projector with the right cable."
+              }
+            ],
+            "id": "conversation-1"
+          },
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "What problem does the student have?",
+                "options": [
+                  "She missed a scholarship deadline.",
+                  "Two sections conflict.",
+                  "She cannot find the schedule.",
+                  "She has lost a laboratory notebook."
+                ],
+                "key": 1,
+                "note": "특강과 실험 시간이 겹치는 것이 문제입니다."
+              },
+              {
+                "prompt": "What will the student do next?",
+                "options": [
+                  "Request permission from an instructor",
+                  "Drop the course online",
+                  "Find a different lecture",
+                  "Change her major"
+                ],
+                "key": 0,
+                "note": "교수가 목요일 실험 참여를 허락하는지 먼저 확인해야 합니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "Zira",
+                "text": "My required lecture is at the same time as my Tuesday lab. The registration site won’t let me switch to Thursday."
+              },
+              {
+                "speaker": "Mark",
+                "text": "The system needs the instructor’s permission first. There’s a space in the Thursday group, so email the instructor and copy me."
+              },
+              {
+                "speaker": "Zira",
+                "text": "I’ll do that today. Should I keep attending on Tuesday until I hear back?"
+              },
+              {
+                "speaker": "Mark",
+                "text": "Yes. Keep your current place until the change is confirmed."
+              }
+            ],
+            "id": "conversation-2"
+          },
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "Why does the man visit the writing center?",
+                "options": [
+                  "To return a book",
+                  "To find out about appointments",
+                  "To ask about tuition fees",
+                  "To recruit a tutor"
+                ],
+                "key": 1,
+                "note": "어떤 방식으로 초안 상담을 신청하는지 묻습니다."
+              },
+              {
+                "prompt": "What must he do before an online appointment?",
+                "options": [
+                  "Print his draft",
+                  "Send a registration fee",
+                  "Upload a draft",
+                  "Visit the front desk"
+                ],
+                "key": 2,
+                "note": "온라인 상담 전에 초안을 업로드해야 합니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "David",
+                "text": "Can I drop in for help with a draft? I have class until four."
+              },
+              {
+                "speaker": "Zira",
+                "text": "Walk-ins end at three thirty, but you can make an online appointment for five. The tutor will need a copy of the draft beforehand."
+              },
+              {
+                "speaker": "David",
+                "text": "Do I email it directly?"
+              },
+              {
+                "speaker": "Zira",
+                "text": "Upload it to the booking form. You can also write a note about what you want to work on."
+              }
+            ],
+            "id": "conversation-3"
+          }
+        ]
+      },
+      "announcement": {
+        "label": "Listen to an Announcement",
+        "ko": "공지 방송 이해",
+        "tip": "안내의 대상, 변경 전후 정보, 청중이 해야 할 일을 구분하세요.",
+        "sets": [
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "Why was the meeting moved?",
+                "options": [
+                  "A room is being inspected.",
+                  "A speaker arrived late.",
+                  "The audience is too large.",
+                  "The equipment is missing."
+                ],
+                "key": 0,
+                "note": "inspection이 원래 강의실을 사용할 수 없는 이유입니다."
+              },
+              {
+                "prompt": "Where should attendees go?",
+                "options": [
+                  "The science lobby",
+                  "Room 114",
+                  "The main office",
+                  "Room 240"
+                ],
+                "key": 1,
+                "note": "변경 후 장소로 Room 114를 안내합니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "Zira",
+                "text": "Attention, volunteers attending today's orientation. Room two forty is closed for an electrical inspection. Please report to Room one fourteen on the ground floor instead. We will still begin at four. If you checked in upstairs, you do not need to register again."
+              }
+            ],
+            "id": "announcement-1"
+          },
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "Which service ends earlier than usual?",
+                "options": [
+                  "The campus shuttle",
+                  "The library loan desk",
+                  "The online reservation system",
+                  "The bicycle repair service"
+                ],
+                "key": 0,
+                "note": "오늘 셔틀의 막차 시각이 앞당겨집니다."
+              },
+              {
+                "prompt": "What should travelers do after 7:30?",
+                "options": [
+                  "Wait by the library.",
+                  "Use the bus on Oak Street.",
+                  "Call the registrar.",
+                  "Take the east shuttle."
+                ],
+                "key": 1,
+                "note": "막차 이후에는 Oak Street의 시내버스를 안내합니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "David",
+                "text": "The campus shuttle will make its last departure at seven thirty this evening because of road work near the east gate. After that time, please use the city buses on Oak Street. The shuttle will return to its regular schedule tomorrow morning."
+              }
+            ],
+            "id": "announcement-2"
+          },
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "Who is the announcement for?",
+                "options": [
+                  "Students starting internships",
+                  "Students taking a field trip",
+                  "Staff replacing computers",
+                  "New library employees"
+                ],
+                "key": 1,
+                "note": "현장학습 참가자에게 하는 안내입니다."
+              },
+              {
+                "prompt": "What do participants need to show?",
+                "options": [
+                  "A receipt",
+                  "A printed map",
+                  "A student ID",
+                  "A photograph"
+                ],
+                "key": 2,
+                "note": "버스 탑승 때 학생증을 보여 달라고 합니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "Mark",
+                "text": "For students joining Friday's geology field trip, the bus will wait at the north loading area from eight fifteen. Please arrive ten minutes before our eight thirty departure. Bring lunch and sturdy shoes. The driver will check your student ID as you board."
+              }
+            ],
+            "id": "announcement-3"
+          }
+        ]
+      },
+      "academic-talk": {
+        "label": "Listen to an Academic Talk",
+        "ko": "짧은 학술 강의 이해",
+        "tip": "개념과 예시의 관계를 기록하세요. 강사가 기존 설명을 수정하거나 한계를 언급하는 대목도 중요합니다.",
+        "sets": [
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "What is the talk mainly about?",
+                "options": [
+                  "Why shade from street trees differs by location",
+                  "How to tell tree species apart",
+                  "Why cities plant only young trees",
+                  "How rainfall is measured"
+                ],
+                "key": 0,
+                "note": "거리 방향과 태양의 위치가 그늘의 효과를 바꾼다는 설명입니다."
+              },
+              {
+                "prompt": "Why does the lecturer mention north-facing sidewalks?",
+                "options": [
+                  "They always have the most trees.",
+                  "They illustrate how existing shade affects a tree's benefit.",
+                  "They are expensive to maintain.",
+                  "They are the sites of temperature sensors."
+                ],
+                "key": 1,
+                "note": "건물 그늘이 이미 있는 경우 나무의 추가 효과가 작을 수 있다는 예시입니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "Zira",
+                "text": "When people compare urban trees, they often focus on the size of the canopy. But the direction of the street matters too. Take a sidewalk on the north side of a tall building. It may already spend much of the afternoon in the building's shadow. Adding a tree there can still be useful, but the reduction in sunlight may be smaller than on a nearby sidewalk that receives direct sun. That's why planners map existing shade before choosing planting sites."
+              }
+            ],
+            "id": "academic-talk-1"
+          },
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "What challenge does the speaker describe?",
+                "options": [
+                  "Recording enough birds at night",
+                  "Measuring how often a bird stops",
+                  "Separating overlapping calls in recordings",
+                  "Finding a place for an outdoor microphone"
+                ],
+                "key": 2,
+                "note": "같은 주파수에서 겹치는 울음소리를 분리하는 문제입니다."
+              },
+              {
+                "prompt": "What advantage did the second microphone provide?",
+                "options": [
+                  "It was easier to carry.",
+                  "It helped locate the source of a call.",
+                  "It ran on less power.",
+                  "It made calls louder to the birds."
+                ],
+                "key": 1,
+                "note": "도달 시간 차로 소리의 방향을 추정할 수 있습니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "Mark",
+                "text": "In a noisy wetland, a recording can contain two bird calls at nearly the same frequency. Frequency alone won't tell us which bird made which sound. Our team put a second microphone several meters away. If a call reached one microphone slightly sooner, we could estimate the direction it came from. The second recording wasn't primarily about making the sound louder. It gave us another clue about where it originated."
+              }
+            ],
+            "id": "academic-talk-2"
+          },
+          {
+            "text": "",
+            "questions": [
+              {
+                "prompt": "What distinction does the lecturer make?",
+                "options": [
+                  "Buying goods and producing them",
+                  "Measuring total distance and measuring environmental impact",
+                  "Transport by ship and transport by air only",
+                  "Paying for fuel and paying for labor"
+                ],
+                "key": 1,
+                "note": "이동 거리와 영향은 같지 않다고 설명합니다."
+              },
+              {
+                "prompt": "Why does the speaker give the example of local fruit?",
+                "options": [
+                  "To suggest that local fruit is always cheaper",
+                  "To show that packaging is unnecessary",
+                  "To show that transport mode and load size matter",
+                  "To recommend replacing trucks with bicycles"
+                ],
+                "key": 2,
+                "note": "거리는 짧아도 소량 운송은 단위당 연료 소비가 커질 수 있다는 사례입니다."
+              }
+            ],
+            "lines": [
+              {
+                "speaker": "David",
+                "text": "The phrase food miles describes the distance food travels before it reaches a buyer. Distance is easy to measure, but it isn't a complete measure of impact. Imagine a local farmer making several trips in a nearly empty van, and a distant supplier sending one full truck. The local food has fewer miles, yet its fuel use per box might be higher. To compare the two, we need to know the mode of transport and how full the vehicles are."
+              }
+            ],
+            "id": "academic-talk-3"
+          }
+        ]
+      }
+    }
+  },
+  "speaking": {
+    "title": "말하기",
+    "types": {
+      "repeat": {
+        "label": "Listen and Repeat",
+        "ko": "듣고 그대로 따라 말하기",
+        "tip": "중요 단어만 되풀이하지 말고 관사, 전치사, 어미까지 순서대로 재현하세요. 녹음 후 원문과 비교해 빠진 부분을 찾으세요.",
+        "sets": [
+          {
+            "text": "도서관 견학 중 들리는 안내 문장을 듣고, 들은 그대로 말하세요.",
+            "model": "Please leave your bags in the lockers near the entrance.",
+            "check": [
+              "leave your bags의 목적어와 lockers의 복수형을 재현했나요?",
+              "near the entrance의 위치 정보까지 말했나요?"
+            ],
+            "lines": [
+              {
+                "speaker": "Zira",
+                "text": "Please leave your bags in the lockers near the entrance."
+              }
+            ],
+            "id": "repeat-1"
+          },
+          {
+            "text": "과학 실험실 안전 안내를 듣고, 들은 그대로 말하세요.",
+            "model": "Before you open the container, check that the label matches your worksheet.",
+            "check": [
+              "Before 절이 문장 처음에 나왔나요?",
+              "check that과 matches your worksheet를 빠뜨리지 않았나요?"
+            ],
+            "lines": [
+              {
+                "speaker": "David",
+                "text": "Before you open the container, check that the label matches your worksheet."
+              }
+            ],
+            "id": "repeat-2"
+          },
+          {
+            "text": "캠퍼스 셔틀 음성을 듣고, 들은 그대로 말하세요.",
+            "model": "The shuttle that stops outside the museum also goes to the science building.",
+            "check": [
+              "that stops outside the museum을 정확한 위치에서 말했나요?",
+              "also goes의 순서와 science building을 유지했나요?"
+            ],
+            "lines": [
+              {
+                "speaker": "Mark",
+                "text": "The shuttle that stops outside the museum also goes to the science building."
+              }
+            ],
+            "id": "repeat-3"
+          }
+        ]
+      },
+      "interview": {
+        "label": "Take an Interview",
+        "ko": "인터뷰 질문에 답하기",
+        "tip": "질문의 초점을 먼저 답하고, 한 가지 이유를 구체적인 경험이나 예로 뒷받침하세요.",
+        "sets": [
+          {
+            "text": "대학 학습 습관을 조사하는 인터뷰입니다. 질문을 듣고 개인 경험을 들어 답하세요.",
+            "model": "I usually study with one classmate before a science exam. At our last review session, we took turns explaining the steps of an experiment. When I couldn't explain one step clearly, I knew which page to review. That made the session more useful than rereading my notes alone.",
+            "check": [
+              "혼자 공부하는지 함께 공부하는지 먼저 밝혔나요?",
+              "경험에서 어떤 점이 도움이 됐는지 설명했나요?"
+            ],
+            "lines": [
+              {
+                "speaker": "Zira",
+                "text": "Do you prefer to study alone or with other students? Describe a time when your preferred approach helped you."
+              }
+            ],
+            "id": "interview-1"
+          },
+          {
+            "text": "캠퍼스 서비스의 접근성을 묻는 인터뷰입니다. 개선안 한 가지와 그 이유를 말하세요.",
+            "model": "I would keep one advising desk open later on Wednesdays. Some students work during the day and cannot visit before five. A later session would give them access to the same advice without having to miss a shift or a class.",
+            "check": [
+              "구체적인 개선안을 한 가지 골랐나요?",
+              "누구에게 어떤 이점이 있는지 연결했나요?"
+            ],
+            "lines": [
+              {
+                "speaker": "Mark",
+                "text": "If you could make one campus service easier to use, what would you change and why?"
+              }
+            ],
+            "id": "interview-2"
+          },
+          {
+            "text": "온라인 협업 경험에 관한 인터뷰입니다. 문제가 무엇이었고 어떻게 대응했는지 설명하세요.",
+            "model": "My group once discovered that two people were editing different versions of the same slide deck. I suggested using one shared file and assigning a section to each person. We compared our drafts, kept the best examples, and finished the presentation that afternoon.",
+            "check": [
+              "발생한 문제와 내가 한 행동을 분리해 설명했나요?",
+              "결과를 한 문장으로 덧붙였나요?"
+            ],
+            "lines": [
+              {
+                "speaker": "David",
+                "text": "Tell me about a problem you faced while working online with others. What did you do to solve it?"
+              }
+            ],
+            "id": "interview-3"
+          }
+        ]
+      }
+    }
+  },
+  "writing": {
+    "title": "쓰기",
+    "types": {
+      "build-sentence": {
+        "label": "Build a Sentence",
+        "ko": "어구를 배열해 문장 만들기",
+        "tip": "먼저 문장의 뼈대를 구성한 뒤 목적어, 장소·시간, 종속절을 채우세요. 어구는 한 번씩 사용합니다.",
+        "sets": [
+          {
+            "text": "A classmate asks: Where did you leave the journal article?",
+            "tokens": [
+              "near the entrance",
+              "it",
+              "I",
+              "on the table",
+              "left"
+            ],
+            "answer": "I left it on the table near the entrance.",
+            "note": "I left it이 주어·동사·목적어이며, on the table near the entrance가 장소를 설명합니다.",
+            "id": "build-sentence-1"
+          },
+          {
+            "text": "Ask a librarian whether the study room is free tomorrow.",
+            "tokens": [
+              "if",
+              "Could you tell me",
+              "tomorrow",
+              "the study room",
+              "is available"
+            ],
+            "answer": "Could you tell me if the study room is available tomorrow?",
+            "note": "if가 이끄는 간접의문문에서는 주어 the study room 뒤에 is를 둡니다.",
+            "id": "build-sentence-2"
+          },
+          {
+            "text": "A friend asks: Why didn't Nina attend the workshop?",
+            "tokens": [
+              "because",
+              "she",
+              "the workshop",
+              "She missed",
+              "had a chemistry exam"
+            ],
+            "answer": "She missed the workshop because she had a chemistry exam.",
+            "note": "because 뒤에 이유를 나타내는 완전한 절이 이어집니다.",
+            "id": "build-sentence-3"
+          },
+          {
+            "text": "Tell your adviser when you expect to finish the report.",
+            "tokens": [
+              "by Friday",
+              "that",
+              "the report",
+              "I expect",
+              "I will finish"
+            ],
+            "answer": "I expect that I will finish the report by Friday.",
+            "note": "expect 뒤의 that절이 기대하는 내용을 담고, by Friday가 기한입니다.",
+            "id": "build-sentence-4"
+          },
+          {
+            "text": "Ask whether the course materials may be downloaded.",
+            "tokens": [
+              "be downloaded",
+              "Can",
+              "from the portal",
+              "the course materials"
+            ],
+            "answer": "Can the course materials be downloaded from the portal?",
+            "note": "Can 다음에 주어를 넣고, 수동태 be downloaded를 연결합니다.",
+            "id": "build-sentence-5"
+          },
+          {
+            "text": "Tell a classmate how the library changed its hours.",
+            "tokens": [
+              "than it did",
+              "opens earlier",
+              "The library",
+              "last semester"
+            ],
+            "answer": "The library opens earlier than it did last semester.",
+            "note": "earlier than이 현재와 지난 학기의 개관 시각을 비교합니다.",
+            "id": "build-sentence-6"
+          }
+        ]
+      },
+      "email": {
+        "label": "Write an Email",
+        "ko": "상황에 맞는 이메일 쓰기",
+        "tip": "수신자와 목적을 첫 문단에서 분명히 밝히고, 각 요청에 답한 뒤 상대가 취할 행동으로 마무리하세요.",
+        "sets": [
+          {
+            "text": "You signed up to present at a student research event on Friday, but your lab has been rescheduled. Write to the event coordinator. Explain the conflict, request a specific alternative, and offer a way to keep your presentation materials available.",
+            "model": "Dear Ms. Lee,\n\nI'm scheduled to present at Friday's research event at 2 p.m. My chemistry lab was moved to that afternoon, so I won't be able to arrive until 3:30. Is there an opening after 4 p.m.? If the schedule is already full, I can send my poster as a PDF for the event page.\n\nThank you for considering my request.\nJordan",
+            "check": [
+              "일정 충돌과 원래 발표 시각을 설명했나요?",
+              "구체적인 대체 시각과 자료 전달 대안을 제시했나요?",
+              "담당자에게 적절한 말투인가요?"
+            ],
+            "id": "email-1"
+          },
+          {
+            "text": "The library sent you a notice for a book you returned yesterday. Write to the circulation desk. Identify the book, explain how and when you returned it, and ask what you should do next.",
+            "model": "Hello,\n\nI received a reminder for Coastal Cities, which I borrowed last week. I returned it yesterday around 5 p.m. using the outside return slot by the east entrance. Could you check whether it has been processed? Please let me know if you need my student ID or if I should visit the desk in person.\n\nThank you,\nSam Rivera",
+            "check": [
+              "도서 제목, 반납 시각과 방법이 들어갔나요?",
+              "확인 요청과 다음 단계 문의를 포함했나요?"
+            ],
+            "id": "email-2"
+          },
+          {
+            "text": "A campus club plans to advertise a weekend workshop. You noticed the club's draft announcement does not mention wheelchair access. Write to the club leader. Explain what is missing, propose wording, and offer to confirm the information.",
+            "model": "Hi Priya,\n\nI noticed that the workshop announcement doesn't say how participants can enter with a wheelchair. Could we add a line such as, 'A step-free entrance is available on the east side of the building'? I can check the entrance and send you the exact location before the announcement goes out.\n\nThanks,\nTaylor",
+            "check": [
+              "누락된 정보와 그 중요성이 드러나나요?",
+              "실제로 공지에 넣을 한 문장을 제안했나요?",
+              "확인하겠다는 다음 행동을 적었나요?"
+            ],
+            "id": "email-3"
+          }
+        ]
+      },
+      "discussion": {
+        "label": "Write for an Academic Discussion",
+        "ko": "학술 토론에 글 남기기",
+        "tip": "한 입장을 명확히 밝힌 뒤, 다른 학생의 의견을 인정하거나 발전시키고 자신의 이유와 예시를 덧붙이세요.",
+        "sets": [
+          {
+            "text": "Professor: Should a university require every first-year student to complete a community project?\nLeah: Yes. Working outside campus can help students see why course concepts matter.\nMin: It should be optional. Students with jobs may not have time for an additional commitment.\nWrite a contribution that responds to the discussion and adds a reason or example of your own.",
+            "model": "I agree with Leah that community projects can make course concepts more concrete, but Min raises an important issue about time. I would require a small project only if students could complete it during regular class hours. For example, a statistics class might spend one session analyzing survey results for a local library. Students would contribute something useful and practice a course skill without having to reserve an extra evening.",
+            "check": [
+              "다른 학생의 의견을 구체적으로 받아 썼나요?",
+              "개인 입장과 새로운 예시를 연결했나요?"
+            ],
+            "id": "discussion-1"
+          },
+          {
+            "text": "Professor: Would making large lecture recordings available improve learning?\nDevin: Yes. Students can return to explanations they missed.\nAna: Recordings might encourage students to skip class.\nAdd your own perspective to the discussion.",
+            "model": "I would make recordings available, but I would use in-person time for tasks that a video cannot reproduce. A professor could post the explanation of a theory and then ask students in class to apply it to a case in groups. That would preserve Devin's benefit while giving students a reason to attend. It would also help classmates who need to pause and review difficult terminology.",
+            "check": [
+              "찬반이나 조건부 입장이 선명한가요?",
+              "앞선 의견을 반복하는 것 외에 새 전략을 제시했나요?"
+            ],
+            "id": "discussion-2"
+          },
+          {
+            "text": "Professor: Should campus cafeterias charge a small fee for disposable containers?\nEmma: A fee might encourage students to bring reusable boxes.\nSoo: It could hurt students who cannot afford to buy reusable containers.\nWrite an academic discussion response that moves the conversation forward.",
+            "model": "A fee could reduce waste, but only if students have a convenient alternative. I would start with a free container loan program. Students could use their ID to borrow a box and return it at any cafeteria. After the loan system becomes familiar, a small fee could encourage fuller participation. This approach takes Soo's concern seriously while still pursuing the waste reduction Emma describes.",
+            "check": [
+              "수수료에 대한 자신의 조건을 밝혔나요?",
+              "토론에 새로 기여한 아이디어를 구체화했나요?"
+            ],
+            "id": "discussion-3"
+          }
+        ]
+      }
+    }
+  }
+}

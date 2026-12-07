@@ -1,0 +1,41 @@
+# Topic|specific example from the field|distinguishing qualification
+Night trains|The last feeder train sometimes stands outside the junction while a freight service passes|Operators must decide whether holding the connection is better than delaying passengers already on board
+Traditional orchards|Labels on older trees have faded, so volunteers compare fruit and leaf shapes with nursery records|A surviving graft does not prove that a variety will produce a reliable crop
+River ferries|After heavy rain the lower landing becomes unusable even if the boat can still operate|Extra departures at one landing may leave passengers waiting longer at another
+Second-hand textbooks|Students often discover that an apparently cheap copy lacks the access code needed for an online exercise|A sales count does not show whether buyers received the edition they needed
+Street markets|Two stalls can sell identical-looking apples from farms on opposite sides of the country|Food grown nearby is not necessarily transported by the least energy-intensive route
+Indoor air in schools|A room used for afternoon science lessons often has the highest reading just before the final bell|Opening windows may help air circulation but also admit noise from the street
+Local radio archives|A recording of a local election survives on a tape whose handwritten label gives only the month|A clear digital copy cannot restore names or dates that were never documented
+Pedestrian routes|People arriving from the station often cross where the pedestrian signal is hidden behind a column|Temporary signs that help regular users may still confuse people visiting for the first time
+Rainwater tanks|The roof fills the tank during a storm, but much of the water can overflow before anyone needs it|A large tank uses more space and is useful only if the extra water is later drawn down
+Clothing repair|Visitors bring stretch fabric to the clinic and discover that an ordinary straight stitch can break again|Returning for advice is not the same as being able to complete the next repair independently
+Museum access|During school visits several children listen to the same recording at different speeds|Evidence from people who borrowed a device cannot describe the experience of people who never found the loan desk
+Food donations|A donor can release chilled products only once its stock count has been completed in the evening|A higher volume of donations may increase waste if there is insufficient cold storage
+Marsh restoration|Plants beside the barrier remain upright after moderate water flow while plants in open channels bend flat|Water released around the ends of the barrier may create new erosion elsewhere
+Workplace training|Trainees often copy the demonstrated sequence but pause when a component is missing from the usual shelf|An accurate immediate performance does not guarantee recall after several weeks
+Parcel lockers|Residents who collect parcels on foot often choose the lockers nearest the bus stop|A full locker bank can force drivers to make the same repeat trips that the scheme was designed to avoid
+Open-air performances|Spectators under the roof remain seated during light rain while people in exposed rows move indoors|A covered area may reduce the clear sight lines that attracted some ticket buyers
+School travel|The supervised route takes longer than a direct path because it avoids a blind corner|Parents with early work shifts may still need to leave before the walking group starts
+Coastal warning signs|Visitors on the beach sometimes hear the incoming water before they can see it covering the lower path|A safe return may depend on knowing both the tide time and how long the walk takes
+Digital receipts|Customers entering a partial product name find that the archive indexes some purchases by product code only|People using a shared account may want to keep some purchases private
+Urban beekeeping|The first spring flowers are abundant but there is often a gap before summer herbs begin flowering|A longer flowering season does not reveal which insects benefit from the change
+Bicycle sharing|The station near the offices fills early while the station next to the evening market empties late|Moving too many bikes away from the offices can create a shortage when workers leave
+Flood records|One photograph appears to show a flooded road, but a later image reveals that it was a car park|A location can flood repeatedly without being photographed on every occasion
+Library lending|Borrowers sometimes receive a notice while travelling and cannot get back before the hold expires|A reminder may raise collection rates even if it does not improve availability for people still waiting
+Winter road maintenance|A bridge cools faster than an adjacent stretch of road, despite serving the same traffic|Salt reduction should be considered alongside the number and severity of slippery-road reports
+Public drinking water|Visitors can see the refill sign but reach the tap only by entering a building that closes early|A visit count at each tap does not include people who gave up after finding it inaccessible
+Historic buildings|A timber roof contains both original beams and new supports made to look similar|A label that simplifies the story may omit uncertainty about the age of some individual materials
+Urban sound records|The recorder captures early buses but misses most deliveries, which occur between sampling windows|An average can conceal brief noises that are particularly disruptive to residents
+Community sports|A new participant can practise serving successfully but may still lose confidence during a competitive game|An attendance record cannot explain why a person who was absent decided to stop coming
+Woodland trails|A muddy bend encourages walkers to step around puddles even where the official path is clearly signed|A barrier may protect one patch of soil while moving trampling to the next gap
+Office waste|Items with mixed materials are frequently left beside bins because staff cannot determine which photo applies|Correct sorting at the desk does not guarantee that materials are kept separate after collection
+Translation at clinics|Patients can use the translated sheet to find the booking number, but the recorded phone menu is in another language|Translated instructions matter most when people can also complete the action they describe
+Remote workspaces|Booths are fully booked before lunchtime even though several afternoon slots remain empty|A booking count includes reservations that users never take up unless attendance is recorded separately
+Warehouse safety|The painted route becomes difficult to follow where pallets are left temporarily across the marked line|A separate route requires enforcement as well as a clearly visible boundary
+Vacant shopfronts|A short pop-up shop attracts regular visitors during its first week and fewer customers once the initial interest fades|Temporary occupancy does not necessarily indicate that a long-term business is viable
+Waterborne litter|The boom catches floating bottles, while waterlogged material can pass underneath|The amount collected depends on how much litter arrives upstream as well as how well the barrier works
+Community choirs|New singers use the practice files but find that the recording omits an instruction given during rehearsal|A first rehearsal visit is easier to measure than lasting confidence or participation
+Local journalism|Readers follow links to a council vote but struggle to find a revised version of the document after the meeting|A source link supports verification only if the source remains publicly accessible
+Tree nurseries|Trays near the greenhouse door dry out earlier than trays on an inner bench|A single moisture reading may not describe trays exposed to very different amounts of sunlight
+Public clocks|Clocks inside the ticket hall agree with each other, but a platform clock loses time after servicing|Agreement between displays cannot reveal whether all of them are wrong by the same amount
+Mobile exhibits|Staff can rebuild the folding display rapidly in a hall but have difficulty turning the largest section through a narrow door|Transport cost may fall even while the time needed to prepare an unusual venue rises

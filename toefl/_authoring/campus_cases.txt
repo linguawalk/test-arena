@@ -1,0 +1,41 @@
+# Event|place|staff name|day|start|alternate|item|reason to move or adjust|topic
+lab safety orientation|Science Room 214|Dr. Lane|Monday|9:15 a.m.|11:30 a.m.|safety checklist|a ventilation inspection|laboratory safety
+library research workshop|West Library Room 8|Maya Patel|Tuesday|10:30 a.m.|1:15 p.m.|citation guide|a network upgrade|finding credible sources
+student club fair|Union Hall B|Theo Kim|Wednesday|11:00 a.m.|2:30 p.m.|floor plan|a damaged display panel|student organizations
+geology field trip briefing|Earth Sciences Center|Dr. Neri|Thursday|8:45 a.m.|12:30 p.m.|route map|a bus schedule change|field observations
+peer tutoring session|Learning Commons Desk 3|Sara Bell|Friday|1:30 p.m.|4:00 p.m.|practice booklet|a tutor's course conflict|shared problem solving
+careers panel|Oak Auditorium|Alex Rivera|Monday|2:15 p.m.|4:45 p.m.|speaker list|a delayed guest speaker|internship preparation
+campus garden tour|Greenhouse Entrance C|Nora Lee|Tuesday|10:00 a.m.|3:30 p.m.|plant guide|an irrigation repair|campus planting
+statistics review|North Hall 102|Dr. Vega|Wednesday|9:30 a.m.|11:15 a.m.|data worksheet|a projector fault|interpreting graphs
+campus housing briefing|Maple Lounge|Jin Park|Thursday|12:15 p.m.|3:15 p.m.|housing brochure|a scheduled building inspection|shared housing
+museum volunteer training|Gallery Studio 2|Inez Santos|Friday|10:45 a.m.|2:15 p.m.|visitor handbook|a gallery installation|visitor assistance
+oral history practice|Archives Room A|Dr. Reed|Monday|11:45 a.m.|3:00 p.m.|consent form|a recording equipment repair|interview techniques
+photography society meeting|Media Lab 4|Omar Shah|Tuesday|1:45 p.m.|4:30 p.m.|equipment inventory|a camera checkout delay|visual documentation
+student finance seminar|Cedar Conference Room|Helen Cho|Wednesday|10:15 a.m.|2:45 p.m.|budget worksheet|a speaker's travel delay|budget planning
+research poster clinic|Design Studio B|Dr. Lin|Thursday|9:00 a.m.|11:45 a.m.|poster outline|a printer maintenance appointment|visual presentations
+campus recycling tour|Sustainability Office|Pia Morgan|Friday|12:45 p.m.|3:00 p.m.|recycling chart|a collection schedule change|waste sorting
+language exchange kickoff|International Center Room 5|Nina Cruz|Monday|10:00 a.m.|2:00 p.m.|participant list|a room booking conflict|language practice
+campus cycling lesson|East Gate Plaza|Luis Costa|Tuesday|8:30 a.m.|12:00 p.m.|route card|heavy morning rain|bicycle commuting
+water testing demonstration|Chemistry Lab 9|Dr. Wells|Wednesday|9:45 a.m.|1:00 p.m.|sample log|a delayed supply delivery|water sampling
+theater lighting workshop|Arts Building Stage 2|Ari James|Thursday|11:30 a.m.|2:30 p.m.|lighting chart|a stage rehearsal|stage lighting
+computer account clinic|Technology Center Desk A|Eva Roy|Friday|10:15 a.m.|1:45 p.m.|setup guide|a security update|network access
+department mentoring meeting|Birch Hall 3|Dr. Allen|Monday|9:45 a.m.|12:45 p.m.|mentoring agreement|a faculty meeting|academic mentoring
+student radio tour|Broadcast Studio 1|Sam Hale|Tuesday|1:15 p.m.|3:45 p.m.|broadcast schedule|a live program change|audio broadcasting
+bookbinding demonstration|Craft Lab 7|Jo Quinn|Wednesday|9:30 a.m.|11:00 a.m.|materials list|a tool repair|working with paper
+study abroad question session|Globe Center Room D|Lena Wu|Thursday|10:45 a.m.|2:00 p.m.|application timeline|a visiting adviser delay|international study
+accessible design workshop|Studio 306|Dr. Shah|Friday|11:00 a.m.|3:00 p.m.|accessibility checklist|an elevator service visit|accessible design
+food co-op introduction|North Cafe Alcove|Mira Dean|Monday|1:00 p.m.|4:15 p.m.|supplier sheet|a change to a delivery route|campus food sourcing
+campus first aid class|Health Center Room 10|Ken Ito|Tuesday|9:00 a.m.|12:15 p.m.|training manual|an equipment check|basic first aid
+film editing clinic|Screening Room 6|Rae Holt|Wednesday|10:00 a.m.|2:15 p.m.|editing notes|a software installation|editing short films
+exam planning workshop|Advising Suite 2|Amal Ross|Thursday|10:30 a.m.|3:15 p.m.|revision calendar|an adviser schedule conflict|exam preparation
+senior project showcase|Innovation Hall A|Dr. Kent|Friday|12:00 p.m.|3:45 p.m.|project program|a stage sound check|presenting research
+headphone checkout briefing|Music Annex 4|Min Brooks|Monday|10:00 a.m.|1:45 p.m.|loan form|an inventory count|borrowing equipment
+campus history walk|Clock Tower Steps|Elsa Tran|Tuesday|9:15 a.m.|12:00 p.m.|campus map|a temporary path closure|historic buildings
+student data clinic|Analytics Lab 11|Dr. Khan|Wednesday|11:30 a.m.|4:00 p.m.|sample dataset|a database maintenance window|data organization
+residence hall preparation|Pine Commons|Jo Stone|Thursday|10:15 a.m.|1:30 p.m.|move-in checklist|a furniture delivery|moving into a residence
+student budget meeting|Aspen Hall 205|Lea Olsen|Friday|9:30 a.m.|12:45 p.m.|proposed budget|a committee vote|club finances
+archival scanning session|Digitization Room 3|Dr. Duan|Monday|11:45 a.m.|3:15 p.m.|image log|a scanner calibration|preserving documents
+library access tour|Library South Desk|Rui Ahmad|Tuesday|10:00 a.m.|2:00 p.m.|access card|a front desk relocation|library services
+engineering club demonstration|Maker Space 12|Tess Bae|Wednesday|1:30 p.m.|4:30 p.m.|test report|a replacement part delay|testing a prototype
+community volunteering briefing|River Center Room 2|Milo Chen|Thursday|9:30 a.m.|1:15 p.m.|volunteer handbook|an outdoor work delay|volunteer projects
+end-of-term student forum|Summit Meeting Room|Dr. Hart|Friday|11:15 a.m.|3:30 p.m.|agenda|a campus security drill|student feedback
