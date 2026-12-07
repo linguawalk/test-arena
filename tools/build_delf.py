@@ -1,29 +1,69 @@
-"""Build the DELF/DALF study pages from the authored exercise bank."""
-
+"""Build DELF/DALF level indexes and practice pages grouped by question type."""
 import json
+from collections import defaultdict
+from dataclasses import dataclass, field
 from html import escape
 from pathlib import Path
+
+from delf_comprehension import ADDITIONAL, ADVANCED, BASIC, FORMATS, analysis, groups
+from delf_production import corpus, integrated_prompts, production_prompts
 from delf_scenarios import develop
 
 OUTPUT = Path(__file__).resolve().parents[1] / "delf"
 BANK = json.loads((OUTPUT / "exercises.json").read_text(encoding="utf-8"))
 SCENARIOS = json.loads((OUTPUT / "scenarios.json").read_text(encoding="utf-8"))
-SET_COUNT = 1 + len(SCENARIOS)
-TOTAL_SETS = SET_COUNT * sum(len(unit) - 1 for unit in BANK.values())
-SKILLS = {
-    "listen": "듣기",
-    "read": "읽기",
-    "write": "쓰기",
-    "speak": "말하기",
-    "oral": "구술 통합",
-    "written": "서면 통합",
+TOPICS = (*SCENARIOS, ADDITIONAL)
+AREAS = {
+    "listen": "듣기", "read": "읽기", "write": "쓰기", "speak": "말하기",
+    "oral": "구술 통합", "written": "서면 통합",
 }
-OFFICIAL = "https://www.france-education-international.fr/hub/diplomes-tests?langue=fr"
+COMPREHENSION_TYPES = {
+    "practical": "시간·장소·비용 찾기", "instructions": "준비물·절차 확인",
+    "changes": "변경 이유·대안 파악", "main": "주제·목적·핵심 정보",
+    "evidence": "근거·세부 정보 파악", "contrast": "조건·반론·관점 비교",
+    "decision": "제안·판단 기준 파악", "inference": "함의와 논지 추론",
+    "source-check": "자료 이해 종합",
+}
+BASIC_KEYS = {
+    2: "practical", 3: "practical", 4: "practical", 5: "instructions",
+    6: "instructions", 7: "changes", 8: "changes",
+}
+ADVANCED_KEYS = {
+    9: "main", 10: "main", 11: "main", 15: "evidence", 16: "contrast",
+    12: "contrast", 13: "decision", 14: "decision", 17: "decision",
+}
+QUESTION_TYPES = {prompt: BASIC_KEYS[key] for key, prompt in BASIC}
+QUESTION_TYPES.update({prompt: ADVANCED_KEYS[key] for key, prompt in ADVANCED})
+PRODUCTION_TYPES = {
+    "A1": (("form", "양식 작성"), ("invite", "초대 메시지"),
+           ("introduce", "자기소개"), ("ask", "질문 주고받기"), ("roleplay", "신청 역할극")),
+    "A2": (("experience", "경험 서술"), ("reply", "메시지 답장"),
+           ("introduce", "자기소개"), ("monologue", "경험 독백"), ("roleplay", "일정 변경 역할극")),
+    "B1": (("opinion", "의견과 제안 쓰기"), ("interview", "안내 질문에 답하기"),
+           ("negotiate", "상황 협상"), ("viewpoint", "관점 발표")),
+    "B2": (("argument", "논증문 작성"), ("presentation", "자료 기반 발표"), ("debate", "반론 대응")),
+    "C1": (("synthesis", "자료 종합문"), ("argument", "자료 기반 논증문"),
+           ("presentation", "자료 기반 발표"), ("discussion", "심사위원 질문 대응")),
+    "C2": (("restate", "음성 자료 재진술"), ("viewpoint", "개인 논지 전개"),
+           ("debate", "심사위원과 토론"), ("dossier", "자료 기반 보고서·기고문")),
+}
 
 
-def link(path, label, active=None):
-    current = ' aria-current="page"' if path == active else ""
-    return f'<a href="{escape(path)}"{current}>{escape(label)}</a>'
+@dataclass
+class Practice:
+    label: str
+    items: list = field(default_factory=list)
+    count: int = 0
+
+    def add(self, html, count=1):
+        self.items.append(html)
+        self.count += count
+
+
+def link(href, label, active=None, class_name=None):
+    current = ' aria-current="page"' if href == active else ""
+    classes = f' class="{class_name}"' if class_name else ""
+    return f'<a href="{escape(href)}"{current}{classes}>{escape(label)}</a>'
 
 
 def diploma(level):
@@ -31,163 +71,204 @@ def diploma(level):
 
 
 def paragraphs(value):
-    return "".join(f'<p lang="fr">{escape(block)}</p>' for block in value.split("\n\n"))
+    return "".join(f'<p lang="fr">{escape(text)}</p>' for text in value.split("\n\n"))
 
 
-def reveal(title, content):
-    return f"<details><summary>{title}</summary>{content}</details>"
+def reveal(label, html):
+    return f"<details><summary>{label}</summary>{html}</details>"
 
 
 def audio(script):
-    return f"""<div data-listening>
-<button type="button" data-play hidden>프랑스어 음성 재생</button>
-<button type="button" data-stop hidden>정지</button>
-<p role="status"></p>
-{reveal("프랑스어 스크립트 보기", f'<div data-script>{paragraphs(script)}</div>')}
-</div>"""
+    transcript = reveal("프랑스어 스크립트 보기", f'<div data-script>{paragraphs(script)}</div>')
+    return ('<div data-listening><button type="button" data-play hidden>프랑스어 음성 재생</button> '
+            '<button type="button" data-stop hidden>정지</button><p role="status"></p>'
+            f'{transcript}</div>')
 
 
-def comprehension(kind, exercise):
-    source, *questions = exercise
-    passage = audio(source) if kind == "listen" else f"<blockquote>{paragraphs(source)}</blockquote>"
-    body = [passage, "<h2>확인 문제</h2>"]
-    for number, item in enumerate(questions, 1):
-        question, answer, reason = map(escape, item.split("|"))
-        body.append(f'<section class="bank-question"><h4>{number}. {question}</h4>'
-                    + reveal("정답과 해설", f"<p><strong>{answer}</strong></p><p>{reason}</p>")
-                    + "</section>")
-    return "".join(body)
+def material(key, source):
+    return audio(source) if key in ("listen", "oral") else f'<blockquote class="passage">{paragraphs(source)}</blockquote>'
 
 
-def production(kind, exercise, level, number):
-    prompt, model, criteria = exercise
-    body = []
-    if kind in ("oral", "written"):
-        source, prompt = prompt.split("|", 1)
-        body.append(audio(source) if kind == "oral" else f"<blockquote>{paragraphs(source)}</blockquote>")
-    if level == "C1":
-        body.append(f'<p>{link(set_path(level, "read", number), "이 세트의 C1 읽기 자료 열기")}</p>')
-    body.extend([
-        "<h2>과제</h2>",
-        paragraphs(prompt),
-        "<h2>자기 점검</h2>",
-        "<ul>" + "".join(f"<li>{escape(item)}</li>" for item in criteria.split("|")) + "</ul>",
-        reveal("축약 답변 예시", paragraphs(model)),
-    ])
-    return "".join(body)
+def questions_html(source, questions):
+    items, answers = [], []
+    for index, (prompt, choices, solution) in enumerate(questions, 1):
+        options = "".join(f'<label class="choice"><input type="radio" name="q{index}" value="{i}"><span>{escape(choice)}</span></label>'
+                          for i, choice in enumerate(choices))
+        items.append(f'<fieldset class="exam-question" lang="fr"><legend>{index}. {escape(prompt)}</legend>{options}</fieldset>')
+        answers.append(f'<li data-correct="{solution}" lang="fr">{escape(choices[solution])}</li>')
+    answer_key = reveal("정답표 열기", "<ol>" + "".join(answers) + "</ol>")
+    return (source + '<form data-comprehension>' + "".join(items)
+            + '<button class="primary" type="submit">채점하기</button><p class="status" role="status"></p>'
+            + answer_key + "</form>")
 
 
-def set_path(level, skill, number=1):
-    stem = f"{level.lower()}-{skill}"
-    return f"{stem}.html" if number == 1 else f"{stem}-{number:02}.html"
+def task_html(key, prompt, target="", source="", example=None):
+    html = source + paragraphs(prompt)
+    if key in ("write", "written"):
+        info = f"<p>{escape(target)}</p>" if target else ""
+        html += (info + '<label class="exam-draft">답안 작성'
+                 '<textarea lang="fr" rows="8" data-draft></textarea></label>'
+                 '<p role="status" data-word-count>0 mots</p>')
+    if example:
+        criteria = escape(example[2].replace("|", " · "))
+        html += reveal("자기 점검과 답변 예시", f"<p>{criteria}</p>{paragraphs(example[1])}")
+    return html
 
 
-def set_links(level, skill, active):
-    return "".join(
-        f'<li>{link(set_path(level, skill, number), f"{number:02} 세트", active)}</li>'
-        for number in range(1, SET_COUNT + 1)
-    )
+def add_comprehension(table, level, number):
+    for key, counts in zip(("listen", "read"), FORMATS[level][:2]):
+        for documents in groups(level, counts, TOPICS, number, key == "listen"):
+            for source, questions in documents:
+                by_type = defaultdict(list)
+                for item in questions:
+                    by_type[QUESTION_TYPES.get(item[0], "inference")].append(item)
+                for slug, items in by_type.items():
+                    practice = table[key].setdefault(slug, Practice(COMPREHENSION_TYPES[slug]))
+                    practice.add(questions_html(material(key, source), items), len(items))
 
 
-def menu(active):
-    items = [link("index.html", "교재 안내", active)]
-    for level, unit in BANK.items():
-        code = level.lower()
-        items.append(link(f"{code}.html", diploma(level), active))
-        if active.startswith(f"mock-{code}-"):
-            items.append('<ul class="drill-links">' + "".join(
-                f'<li>{link(f"mock-{code}-{number:02}.html", f"모의시험 {number:02}회", active)}</li>'
-                for number in range(1, 13)
-            ) + "</ul>")
-            continue
-        skills = []
-        for skill, label in SKILLS.items():
-            if skill not in unit:
+def add_production(table, level, examples, topic, other):
+    if level == "C2":
+        oral, written = integrated_prompts(topic)
+        buckets = (
+            ("oral", oral, audio("\n\n".join(analysis(topic)))),
+            ("written", written, corpus(topic, other, "written")),
+        )
+    else:
+        write, speak = production_prompts(level, topic, other, examples)
+        buckets = (("write", write, corpus(topic, other, "write") if level == "C1" else ""),
+                   ("speak", speak, corpus(topic, other, "speak") if level == "C1" else ""))
+    types = iter(PRODUCTION_TYPES[level])
+    for area, prompts, source in buckets:
+        for prompt, target in prompts:
+            slug, label = next(types)
+            table[area].setdefault(slug, Practice(label)).add(
+                task_html(area, prompt, target, source, None if area == "written" else examples[area])
+            )
+
+
+def add_short(table, level):
+    initial = BANK[level]
+    topics = [(initial, "자료 A·B")] + [(develop(level, row), "자료 A·B·C") for row in SCENARIOS]
+    for unit, documents in topics:
+        for key, exercise in unit.items():
+            if key == "intro":
                 continue
-            first = set_path(level, skill)
-            sets = ""
-            if active == first or active.startswith(first.removesuffix(".html") + "-"):
-                sets = '<ul class="drill-links">' + set_links(level, skill, active) + "</ul>"
-            skills.append(f"<li>{link(first, label, active if not sets else None)}{sets}</li>")
-        items.append('<ul class="drill-links">' + "".join(skills) + "</ul>")
-    return "\n".join(items)
+            if key in ("listen", "read"):
+                source, *questions = exercise
+                html = [material(key, source)]
+                for number, item in enumerate(questions, 1):
+                    question, answer, reason = map(escape, item.split("|"))
+                    html.extend([f"<h4>{number}. {question}</h4>",
+                                 reveal("정답과 해설", f"<p><strong>{answer}</strong></p><p>{reason}</p>")])
+                table[key].setdefault("source-check", Practice(COMPREHENSION_TYPES["source-check"])).add(
+                    "".join(html), len(questions)
+                )
+            else:
+                prompt = exercise[0]
+                supporting = ""
+                if key in ("oral", "written"):
+                    source, prompt = prompt.split("|", 1)
+                    supporting = material(key, source)
+                if level == "C1":
+                    supporting = f'<h4>{documents}</h4>{material("read", unit["read"][0])}'
+                table[key].setdefault("mixed", Practice("표현 종합 연습")).add(
+                    task_html(key, prompt, source=supporting, example=exercise)
+                )
 
 
-def page(filename, title, body, listening=False):
-    script = '<script src="listening.js" defer></script>' if listening else ""
+def collect(level):
+    skills = ("oral", "written") if level == "C2" else ("listen", "read", "write", "speak")
+    table = {skill: {} for skill in skills}
+    for number, topic in enumerate(TOPICS, 1):
+        add_comprehension(table, level, number)
+        add_production(table, level, develop(level, topic), topic, TOPICS[(number + 4) % len(TOPICS)])
+    add_short(table, level)
+    return table
+
+
+def type_path(level, area, slug):
+    return f"{level.lower()}-{area}-{slug}.html"
+
+
+def quantity(area, count):
+    return f"{count:,}{'문항' if area in ('listen', 'read') else '과제'}"
+
+
+def page(level, title, body, table=None, active=None, audio_enabled=False):
+    levels = "".join(link(code.lower() + ".html", diploma(code), level.lower() + ".html" if level else None)
+                     for code in BANK)
+    if table:
+        nav = []
+        for area, types in table.items():
+            nav.append(f"<p>{AREAS[area]}</p>")
+            nav.extend(link(type_path(level, area, slug), practice.label, active)
+                       for slug, practice in types.items())
+        sidebar = ('<aside><details open><summary>출제 유형</summary>'
+                   f'<nav id="types" aria-label="영역별 출제 유형">{"".join(nav)}</nav></details></aside>')
+        interior = f'<div class="wrap layout">{sidebar}<main id="learning-content" tabindex="-1"><h1>{title}</h1>{body}</main></div>'
+    else:
+        interior = f'<main id="learning-content" class="wrap landing" tabindex="-1"><h1>{title}</h1>{body}</main>'
+    listening = '<script src="listening.js" defer></script>' if audio_enabled else ""
     return f"""<!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)} · Lingua Arena</title>
-<link rel="stylesheet" href="../toeic/study-layout.css">
-{script}
-</head>
-<body>
-<a class="skip-link" href="#learning-content">학습 내용으로 건너뛰기</a>
-<header><nav class="wrap header-nav" aria-label="상위 메뉴">
-<a class="brand" href="https://lingua-arena.org/" lang="en">Lingua Arena</a>
-<div class="header-links">{link("index.html", "DELF/DALF")}{link("../index.html", "TOEIC")}</div>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · Lingua Arena</title>
+<link rel="stylesheet" href="../hsk/study.css"><link rel="stylesheet" href="exam.css">
+{listening}<script src="exam.js" defer></script>
+</head><body>
+<a class="skip" href="#learning-content">학습 내용으로 건너뛰기</a>
+<header><nav class="wrap top" aria-label="상위 메뉴">
+{link("https://lingua-arena.org/", "Lingua Arena")}{link("index.html", "DELF/DALF")}
 </nav></header>
-<div class="wrap study-layout">
-<aside class="sidebar" aria-label="DELF/DALF 교재 탐색"><div class="sidebar-panel" id="lesson-menu">
-<p class="sidebar-heading">학습 메뉴</p>
-<button type="button" class="menu-toggle" aria-controls="lesson-navigation" aria-expanded="false">학습 메뉴 펼치기</button>
-<nav class="lesson-nav" id="lesson-navigation" aria-label="레벨 및 시험 영역">
-{menu(filename)}
-</nav></div></aside>
-<main id="learning-content" tabindex="-1">
-<h1>{escape(title)}</h1>
-{body}
-</main></div>
-<script src="../toeic/study-menu.js"></script>
+<div class="wrap level-bar"><nav id="levels" aria-label="레벨">{levels}</nav></div>
+{interior}
 </body></html>
 """
 
 
+def overview(level, table):
+    sections = []
+    for area, types in table.items():
+        cards = "".join(f'<li>{link(type_path(level, area, slug), practice.label)}'
+                        f'<span>{quantity(area, practice.count)}</span></li>'
+                        for slug, practice in types.items())
+        sections.append(f'<section><h2>{AREAS[area]}</h2><ul class="type-list">{cards}</ul></section>')
+    totals = " · ".join(f"{AREAS[area]} {quantity(area, sum(p.count for p in items.values()))}"
+                        for area, items in table.items())
+    return f'<p>{totals}</p><p>{escape(BANK[level]["intro"])}</p>' + "".join(sections)
+
+
+def type_body(level, area, practice):
+    entries = "".join(f'<article class="exercise"><h2>연습 {index}</h2>{html}</article>'
+                      for index, html in enumerate(practice.items, 1))
+    return (f'<p>{link(level.lower() + ".html", diploma(level) + " 연습")} · {AREAS[area]} · '
+            f'{quantity(area, practice.count)}</p>{entries}')
+
+
 def build():
-    levels = "".join(
-        f'<li>{link(level.lower() + ".html", diploma(level))} · {escape(unit["intro"])}</li>'
-        for level, unit in BANK.items()
-    )
-    home = f"""<p>일반 응시자용 DELF A1~B2와 DALF C1~C2 모의시험을 레벨마다 12회, 총 72회 제공합니다.</p>
-<p>한 회차에 해당 레벨의 전 영역이 들어 있습니다. 레벨을 선택하면 01~12회 목록이 나옵니다.</p>
-<h2>레벨별 모의시험</h2><ul>{levels}</ul>
-<h2>학습 순서</h2>
-<ol><li>듣기·읽기 문제에 답한 뒤 정답과 근거를 대조합니다.</li>
-<li>쓰기·말하기는 답을 먼저 작성하거나 소리 내어 말한 뒤 자기 점검표와 예시를 확인합니다.</li>
-<li>C2는 자료 이해와 표현을 묶은 구술 통합, 서면 통합 과제를 풉니다.</li></ol>
-<p>문제와 축약 답변은 교재용으로 자체 제작했습니다. 공식 시험 시간과 채점 기준은 {link(OFFICIAL, "France Éducation international")}에서 확인하세요.</p>"""
-    (OUTPUT / "index.html").write_text(page("index.html", "DELF/DALF", home), encoding="utf-8")
-    for level, unit in BANK.items():
-        code = level.lower()
-        sections = [skill for skill in SKILLS if skill in unit]
-        items = "".join(f'<li>{link(set_path(level, skill), SKILLS[skill])} · {SET_COUNT}세트</li>' for skill in sections)
-        identity = f"{code}.html"
-        mocks = "".join(
-            f'<li>{link(f"mock-{code}-{number:02}.html", f"모의시험 {number:02}회")}</li>'
-            for number in range(1, 13)
-        )
-        overview = (f'<p>{escape(unit["intro"])}</p><h2>전 영역 모의시험 12회</h2><ol>{mocks}</ol>'
-                    f'<h2>영역별 짧은 연습</h2><ul>{items}</ul>')
-        (OUTPUT / identity).write_text(page(identity, diploma(level), overview), encoding="utf-8")
-        sets = [("기본 연습", unit)] + [(row[0], develop(level, row)) for row in SCENARIOS]
-        for number, (theme, exercises) in enumerate(sets, 1):
-            for skill in sections:
-                filename = set_path(level, skill, number)
-                title = f"{diploma(level)} {SKILLS[skill]} · {number:02} 세트"
-                exercise = exercises[skill]
-                rendered = comprehension(skill, exercise) if skill in ("listen", "read") else production(skill, exercise, level, number)
-                controls = [link(identity, diploma(level) + " 안내")]
-                if number > 1:
-                    controls.append(link(set_path(level, skill, number - 1), "이전 세트"))
-                if number < SET_COUNT:
-                    controls.append(link(set_path(level, skill, number + 1), "다음 세트"))
-                theme_lang = ' lang="fr"' if number > 1 else ""
-                body = f'<p>{" · ".join(controls)}</p><p{theme_lang}><strong>{escape(theme)}</strong></p>{rendered}'
-                (OUTPUT / filename).write_text(page(filename, title, body, skill in ("listen", "oral")), encoding="utf-8")
+    counts = {}
+    for level in BANK:
+        table = collect(level)
+        counts[level] = {area: sum(item.count for item in types.values()) for area, types in table.items()}
+        (OUTPUT / f"{level.lower()}.html").write_text(
+            page(level, diploma(level) + " 연습", overview(level, table), table), encoding="utf-8")
+        for area, types in table.items():
+            for slug, practice in types.items():
+                filename = type_path(level, area, slug)
+                heading = f"{diploma(level)} {AREAS[area]} · {practice.label}"
+                (OUTPUT / filename).write_text(page(level, heading, type_body(level, area, practice), table,
+                                                    filename, area in ("listen", "oral")), encoding="utf-8")
+    links = "".join(f'<li>{link(level.lower() + ".html", diploma(level))}<span>'
+                    + " · ".join(quantity(area, n) for area, n in areas.items()) + "</span></li>"
+                    for level, areas in counts.items())
+    intro = ('<p>프랑스어 시험 대비 교재입니다. 레벨을 고른 뒤 영역과 출제 유형을 선택하세요.</p>'
+             f'<h2>레벨별 연습</h2><ul class="type-list">{links}</ul>'
+             '<p>같은 자료에 서로 다른 유형의 질문을 붙인 연습이 포함됩니다. 듣기는 기기의 프랑스어 음성을 사용합니다.</p>')
+    (OUTPUT / "index.html").write_text(page(None, "DELF/DALF 연습", intro), encoding="utf-8")
+    return counts
 
 
 if __name__ == "__main__":
-    build()
+    for level, counts in build().items():
+        print(level, counts)
