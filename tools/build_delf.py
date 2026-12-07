@@ -3,9 +3,13 @@
 import json
 from html import escape
 from pathlib import Path
+from delf_scenarios import develop
 
 OUTPUT = Path(__file__).resolve().parents[1] / "delf"
 BANK = json.loads((OUTPUT / "exercises.json").read_text(encoding="utf-8"))
+SCENARIOS = json.loads((OUTPUT / "scenarios.json").read_text(encoding="utf-8"))
+SET_COUNT = 1 + len(SCENARIOS)
+TOTAL_SETS = SET_COUNT * sum(len(unit) - 1 for unit in BANK.values())
 SKILLS = {
     "listen": "듣기",
     "read": "읽기",
@@ -55,14 +59,14 @@ def comprehension(kind, exercise):
     return "".join(body)
 
 
-def production(kind, exercise, level):
+def production(kind, exercise, level, number):
     prompt, model, criteria = exercise
     body = []
     if kind in ("oral", "written"):
         source, prompt = prompt.split("|", 1)
         body.append(audio(source) if kind == "oral" else f"<blockquote>{paragraphs(source)}</blockquote>")
     if level == "C1":
-        body.append(f'<p>{link("c1-read.html", "C1 공통 자료 A·B 열기")}</p>')
+        body.append(f'<p>{link(set_path(level, "read", number), "이 세트의 C1 읽기 자료 열기")}</p>')
     body.extend([
         "<h2>과제</h2>",
         paragraphs(prompt),
@@ -73,15 +77,33 @@ def production(kind, exercise, level):
     return "".join(body)
 
 
+def set_path(level, skill, number=1):
+    stem = f"{level.lower()}-{skill}"
+    return f"{stem}.html" if number == 1 else f"{stem}-{number:02}.html"
+
+
+def set_links(level, skill, active):
+    return "".join(
+        f'<li>{link(set_path(level, skill, number), f"{number:02} 세트", active)}</li>'
+        for number in range(1, SET_COUNT + 1)
+    )
+
+
 def menu(active):
     items = [link("index.html", "교재 안내", active)]
     for level, unit in BANK.items():
         code = level.lower()
         items.append(link(f"{code}.html", diploma(level), active))
-        items.append('<ul class="drill-links">' + "".join(
-            f"<li>{link(f'{code}-{skill}.html', label, active)}</li>"
-            for skill, label in SKILLS.items() if skill in unit
-        ) + "</ul>")
+        skills = []
+        for skill, label in SKILLS.items():
+            if skill not in unit:
+                continue
+            first = set_path(level, skill)
+            sets = ""
+            if active == first or active.startswith(first.removesuffix(".html") + "-"):
+                sets = '<ul class="drill-links">' + set_links(level, skill, active) + "</ul>"
+            skills.append(f"<li>{link(first, label, active if not sets else None)}{sets}</li>")
+        items.append('<ul class="drill-links">' + "".join(skills) + "</ul>")
     return "\n".join(items)
 
 
@@ -123,7 +145,8 @@ def build():
         f'<li>{link(level.lower() + ".html", diploma(level))} · {escape(unit["intro"])}</li>'
         for level, unit in BANK.items()
     )
-    home = f"""<p>일반 응시자용 DELF A1~B2와 DALF C1~C2를 준비합니다. 왼쪽 메뉴에서 레벨과 영역을 선택하세요.</p>
+    home = f"""<p>일반 응시자용 DELF A1~B2와 DALF C1~C2를 준비합니다. 영역마다 {SET_COUNT}세트, 총 {TOTAL_SETS}세트입니다.</p>
+<p>각 세트는 해당 영역의 짧은 연습입니다. 왼쪽 메뉴에서 레벨·영역·세트를 선택하세요.</p>
 <h2>레벨별 연습</h2><ul>{levels}</ul>
 <h2>학습 순서</h2>
 <ol><li>듣기·읽기 문제에 답한 뒤 정답과 근거를 대조합니다.</li>
@@ -134,17 +157,25 @@ def build():
     for level, unit in BANK.items():
         code = level.lower()
         sections = [skill for skill in SKILLS if skill in unit]
-        items = "".join(f'<li>{link(f"{code}-{skill}.html", SKILLS[skill])}</li>' for skill in sections)
+        items = "".join(f'<li>{link(set_path(level, skill), SKILLS[skill])} · {SET_COUNT}세트</li>' for skill in sections)
         identity = f"{code}.html"
         overview = f'<p>{escape(unit["intro"])}</p><h2>학습 영역</h2><ul>{items}</ul>'
         (OUTPUT / identity).write_text(page(identity, diploma(level), overview), encoding="utf-8")
-        for skill in sections:
-            filename = f"{code}-{skill}.html"
-            title = f"{diploma(level)} {SKILLS[skill]}"
-            exercise = unit[skill]
-            rendered = comprehension(skill, exercise) if skill in ("listen", "read") else production(skill, exercise, level)
-            body = f'<p>{link(identity, diploma(level) + " 안내")}</p>{rendered}'
-            (OUTPUT / filename).write_text(page(filename, title, body, skill in ("listen", "oral")), encoding="utf-8")
+        sets = [("기본 연습", unit)] + [(row[0], develop(level, row)) for row in SCENARIOS]
+        for number, (theme, exercises) in enumerate(sets, 1):
+            for skill in sections:
+                filename = set_path(level, skill, number)
+                title = f"{diploma(level)} {SKILLS[skill]} · {number:02} 세트"
+                exercise = exercises[skill]
+                rendered = comprehension(skill, exercise) if skill in ("listen", "read") else production(skill, exercise, level, number)
+                controls = [link(identity, diploma(level) + " 안내")]
+                if number > 1:
+                    controls.append(link(set_path(level, skill, number - 1), "이전 세트"))
+                if number < SET_COUNT:
+                    controls.append(link(set_path(level, skill, number + 1), "다음 세트"))
+                theme_lang = ' lang="fr"' if number > 1 else ""
+                body = f'<p>{" · ".join(controls)}</p><p{theme_lang}><strong>{escape(theme)}</strong></p>{rendered}'
+                (OUTPUT / filename).write_text(page(filename, title, body, skill in ("listen", "oral")), encoding="utf-8")
 
 
 if __name__ == "__main__":
