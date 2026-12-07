@@ -7,7 +7,7 @@ for (const form of document.querySelectorAll('[data-comprehension]')) {
       selections.get(`q${index + 1}`) === answer.dataset.correct).length;
     form.querySelector('[role="status"]').textContent =
       `정답 ${correct}/${answers.length}문항 · 미응답 ${answers.length - [...selections.keys()].length}문항`;
-    form.querySelector('details:last-child').open = true;
+    form.querySelector(':scope > details').open = true;
   });
 }
 
