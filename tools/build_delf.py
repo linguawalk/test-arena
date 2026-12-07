@@ -94,6 +94,12 @@ def menu(active):
     for level, unit in BANK.items():
         code = level.lower()
         items.append(link(f"{code}.html", diploma(level), active))
+        if active.startswith(f"mock-{code}-"):
+            items.append('<ul class="drill-links">' + "".join(
+                f'<li>{link(f"mock-{code}-{number:02}.html", f"모의시험 {number:02}회", active)}</li>'
+                for number in range(1, 13)
+            ) + "</ul>")
+            continue
         skills = []
         for skill, label in SKILLS.items():
             if skill not in unit:
@@ -145,9 +151,9 @@ def build():
         f'<li>{link(level.lower() + ".html", diploma(level))} · {escape(unit["intro"])}</li>'
         for level, unit in BANK.items()
     )
-    home = f"""<p>일반 응시자용 DELF A1~B2와 DALF C1~C2를 준비합니다. 영역마다 {SET_COUNT}세트, 총 {TOTAL_SETS}세트입니다.</p>
-<p>각 세트는 해당 영역의 짧은 연습입니다. 왼쪽 메뉴에서 레벨·영역·세트를 선택하세요.</p>
-<h2>레벨별 연습</h2><ul>{levels}</ul>
+    home = f"""<p>일반 응시자용 DELF A1~B2와 DALF C1~C2 모의시험을 레벨마다 12회, 총 72회 제공합니다.</p>
+<p>한 회차에 해당 레벨의 전 영역이 들어 있습니다. 레벨을 선택하면 01~12회 목록이 나옵니다.</p>
+<h2>레벨별 모의시험</h2><ul>{levels}</ul>
 <h2>학습 순서</h2>
 <ol><li>듣기·읽기 문제에 답한 뒤 정답과 근거를 대조합니다.</li>
 <li>쓰기·말하기는 답을 먼저 작성하거나 소리 내어 말한 뒤 자기 점검표와 예시를 확인합니다.</li>
@@ -159,7 +165,12 @@ def build():
         sections = [skill for skill in SKILLS if skill in unit]
         items = "".join(f'<li>{link(set_path(level, skill), SKILLS[skill])} · {SET_COUNT}세트</li>' for skill in sections)
         identity = f"{code}.html"
-        overview = f'<p>{escape(unit["intro"])}</p><h2>학습 영역</h2><ul>{items}</ul>'
+        mocks = "".join(
+            f'<li>{link(f"mock-{code}-{number:02}.html", f"모의시험 {number:02}회")}</li>'
+            for number in range(1, 13)
+        )
+        overview = (f'<p>{escape(unit["intro"])}</p><h2>전 영역 모의시험 12회</h2><ol>{mocks}</ol>'
+                    f'<h2>영역별 짧은 연습</h2><ul>{items}</ul>')
         (OUTPUT / identity).write_text(page(identity, diploma(level), overview), encoding="utf-8")
         sets = [("기본 연습", unit)] + [(row[0], develop(level, row)) for row in SCENARIOS]
         for number, (theme, exercises) in enumerate(sets, 1):
