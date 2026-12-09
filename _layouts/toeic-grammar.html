@@ -39,8 +39,8 @@
         <nav class="lesson-nav" id="lesson-navigation" aria-label="단원 및 연습">
           {% unless page.url contains "/toeic/listening" %}
             <a href="/toeic-grammar.html"{% if page.url == "/toeic-grammar.html" %} aria-current="page"{% endif %}>문법 교재</a>
-            <p class="nav-label">듣기</p>
           {% endunless %}
+          {% if page.url contains "/toeic/listening" %}
           <ul>
             <li><a href="/toeic/listening.html"{% if page.url == "/toeic/listening.html" %} aria-current="page"{% endif %}>듣기 안내</a></li>
             {% for item in site.data.listening %}
@@ -48,6 +48,7 @@
               <li><a href="{{ lc_url }}"{% if page.url == lc_url %} aria-current="page"{% elsif page.lc_part == item[0] %} aria-current="location"{% endif %}>{{ item[1].title | escape }}</a></li>
             {% endfor %}
           </ul>
+          {% endif %}
           {% unless page.url contains "/toeic/listening" %}
           <p class="nav-label">문법 단원</p>
           <ul>
